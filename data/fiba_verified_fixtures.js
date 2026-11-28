@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-11-27",
+  "verifiedOn": "2026-11-28",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -25,7 +25,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "2027 World Cup Qualifiers — Americas",
       "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "parsed_fixtures": 9,
+      "parsed_fixtures": 6,
       "status": "FIXTURES_VERIFIED"
     },
     {
@@ -72,48 +72,6 @@ window.LJ_FIBA_FIXTURES={
     }
   ],
   "events": [
-    {
-      "id": "FIBA-2026-11-27-2027WORLDCUPQUALIFIERSAMERICAS-CHI-MEX",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-27",
-      "publishedTime": "22:40",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "CHI",
-      "away": "MEX",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-27-2027WORLDCUPQUALIFIERSAMERICAS-BRA-USA",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-27",
-      "publishedTime": "23:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "BRA",
-      "away": "USA",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-28-2027WORLDCUPQUALIFIERSAMERICAS-COL-DOM",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-28",
-      "publishedTime": "01:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "COL",
-      "away": "DOM",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
     {
       "id": "FIBA-2026-11-29-2027WORLDCUPQUALIFIERSASIA-SYR-NZL",
       "track": "men",
