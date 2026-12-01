@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-11-29",
+  "verifiedOn": "2026-11-30",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -25,8 +25,8 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "2027 World Cup Qualifiers — Americas",
       "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "parsed_fixtures": 6,
-      "status": "FIXTURES_VERIFIED"
+      "parsed_fixtures": 0,
+      "status": "NO_UPCOMING_FIXTURES_PARSED"
     },
     {
       "competition": "2027 World Cup Qualifiers — Asia",
@@ -37,8 +37,8 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "2027 World Cup Qualifiers — Europe",
       "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "parsed_fixtures": 6,
-      "status": "FIXTURES_VERIFIED"
+      "parsed_fixtures": 0,
+      "status": "NO_UPCOMING_FIXTURES_PARSED"
     },
     {
       "competition": "Basketball Champions League",
@@ -72,174 +72,6 @@ window.LJ_FIBA_FIXTURES={
     }
   ],
   "events": [
-    {
-      "id": "FIBA-2026-11-29-2027WORLDCUPQUALIFIERSAMERICAS-ARG-CAN",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-29",
-      "publishedTime": "21:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "ARG",
-      "away": "CAN",
-      "group": "F",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-29-2027WORLDCUPQUALIFIERSAMERICAS-PAN-BAH",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-29",
-      "publishedTime": "23:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "PAN",
-      "away": "BAH",
-      "group": "F",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSAMERICAS-PUR-URU",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-30",
-      "publishedTime": "00:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "PUR",
-      "away": "URU",
-      "group": "F",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-FIN-EST",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "16:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "FIN",
-      "away": "EST",
-      "group": "L",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-HUN-SLO",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "HUN",
-      "away": "SLO",
-      "group": "L",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-ISR-LAT",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "17:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "ISR",
-      "away": "LAT",
-      "group": "K",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-GER-POL",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "18:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "GER",
-      "away": "POL",
-      "group": "K",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-CRO-NED",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "19:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "CRO",
-      "away": "NED",
-      "group": "K",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSEUROPE-FRA-SWE",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Europe",
-      "date": "2026-11-30",
-      "publishedTime": "19:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "FRA",
-      "away": "SWE",
-      "group": "L",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-european-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSAMERICAS-CHI-DOM",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-30",
-      "publishedTime": "22:40",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "CHI",
-      "away": "DOM",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-11-30-2027WORLDCUPQUALIFIERSAMERICAS-BRA-MEX",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-11-30",
-      "publishedTime": "23:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "BRA",
-      "away": "MEX",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-01-2027WORLDCUPQUALIFIERSAMERICAS-COL-USA",
-      "track": "men",
-      "competition": "2027 World Cup Qualifiers — Americas",
-      "date": "2026-12-01",
-      "publishedTime": "01:10",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "COL",
-      "away": "USA",
-      "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-basketball-world-cup-2027-americas-qualifiers",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
     {
       "id": "FIBA-2026-12-01-EUROCUPWOMEN-UCJ-RML",
       "track": "women",
@@ -1501,6 +1333,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2026-12-16-FIBAEUROPECUP-SCP-GEN",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2026-12-16",
+      "publishedTime": "18:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "SCP",
+      "away": "GEN",
+      "group": "C",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2026-12-16-BASKETBALLCHAMPIONSLEAGUE-BONN-AJB",
       "track": "men",
       "competition": "Basketball Champions League",
@@ -1567,20 +1413,6 @@ window.LJ_FIBA_FIXTURES={
       "away": "HERZ",
       "group": "H",
       "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-16-FIBAEUROPECUP-SCP-GEN",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-16",
-      "publishedTime": "19:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "SCP",
-      "away": "GEN",
-      "group": "C",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
     },
