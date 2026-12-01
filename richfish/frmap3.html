@@ -59,7 +59,7 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="water-opportunity.js?v=20261125-nearshore"></script>
 <script src="bait-intelligence.js"></script>
-<script>
+<script src="frmap3-marine.js?v=1"></script><script>
 (function(){
 "use strict";
 var SPECIES=["striped bass","california halibut","surfperch","english sole","starry flounder","largemouth bass","smallmouth bass","rainbow trout","channel catfish","bluegill"];
@@ -180,7 +180,7 @@ div.querySelector("button").onclick=function(){displaySpecies=x.s;el("species").
 async function init(){
 if(!window.L){el("mapstatus").textContent="Mapping library unavailable";return}
 map=L.map("map",{zoomControl:true,preferCanvas:true}).setView([37.918,-122.359],12);if(window.ResizeObserver)new ResizeObserver(function(){map.invalidateSize({pan:false})}).observe(el("map"));
-var street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap contributors"});var nautical=L.tileLayer("https://gis.charttools.noaa.gov/arcgis/rest/services/MarineChart_Services/NOAACharts/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:16,maxZoom:19,attribution:"NOAA Office of Coast Survey · not for navigation"});base=nautical.addTo(map);L.control.layers({"NOAA nautical chart":nautical,"Street map":street},{},{position:"topright"}).addTo(map);var failures=0;nautical.on("tileerror",function(){if(++failures>=3&&map.hasLayer(nautical)){map.removeLayer(nautical);street.addTo(map);document.getElementById("chart-state").textContent="NOAA chart unavailable — street fallback; no chart depths inferred.";}});nautical.on("tileload",function(){failures=0;});
+var street=L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap contributors"});var nautical=L.tileLayer("https://encdirect.noaa.gov/arcgis/rest/services/MarineChart_Services/NOAACharts/MapServer/tile/{z}/{y}/{x}",{maxNativeZoom:16,maxZoom:19,attribution:"NOAA Office of Coast Survey · not for navigation"});base=nautical.addTo(map);L.control.layers({"NOAA nautical chart":nautical,"Street map":street},{},{position:"topright"}).addTo(map);if(window.RFMarine)window.RFMarine.attach(map);var failures=0;nautical.on("tileerror",function(){if(++failures>=3&&map.hasLayer(nautical)){map.removeLayer(nautical);street.addTo(map);document.getElementById("chart-state").textContent="NOAA chart unavailable — street fallback; no chart depths inferred.";}});nautical.on("tileload",function(){failures=0;});
 var baseFailures=0;base.on("tileerror",function(){baseFailures++;if(baseFailures===4){el("mapstatus").textContent="Basemap tiles unavailable; try refresh or network connection"}});base.on("tileload",function(){el("mapstatus").innerHTML='<span class="dot"></span>Map background loaded'});
 heatLayer=L.layerGroup();markerLayer=L.layerGroup().addTo(map);
 if(window.RichFishBaitIntelligence){RichFishBaitIntelligence.load("data/bait-intelligence.json").then(function(){renderBaitTip()}).catch(function(e){el("bait-knowledge-status").textContent="Source unavailable";console.warn("FRI bait knowledge:",e.message)})}
