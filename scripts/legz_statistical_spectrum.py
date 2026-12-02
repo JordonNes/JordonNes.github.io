@@ -9,6 +9,7 @@ from __future__ import annotations
 import csv, gzip, hashlib, json, math, os, re, statistics
 from collections import defaultdict
 from datetime import datetime, timezone
+from itertools import zip_longest
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -1327,9 +1328,65 @@ def spectrum(prop, history, contexts, cache, tournament_ctx=None, game_contexts=
       "evaluation_reason":"LEGZ first estimates the player’s expected next-game output from an L5-primary statistical spectrum, stabilized by L10/full-L15 evidence, then evaluates the exact offered threshold against that shared forecast distribution. Executable POM price is the preferred bounded market prior; when a DFS/pick’em POM has no native straight-bet price, independently verified SportsGameOdds no-vig fair probability may supply the secondary market prior. Cross-book consensus, exact-book confirmations and line disagreement remain market evidence and never mint LJPC without player-performance evidence. JINX challenges the forecast with attributable role, availability, opponent, injury, weather, game-plan and Analyst Desk evidence. JINX also applies a bounded anti-recency/mean-reversion caution when a pick simply extends a materially displaced L5 hot/cold streak; this is not a claim that a player is due. Narrative reporting never creates a directional adjustment without structured evidence. The LSI Signal Fabric may recognize sequence, correlation, conditional-recipe and regime-change patterns, but newly discovered recipe adjustments remain shadow-only until empirical learning-gate promotion authorizes live influence."
     }
 
+def limit_live_qc_inventory(payload, now, per_event=144, total=6000):
+    """Bound the live model workload while keeping external quote history intact."""
+    def stamp(value):
+        try:
+            result=datetime.fromisoformat(str(value).replace("Z","+00:00"))
+        except ValueError:
+            return None
+        return result if result.tzinfo is not None else None
+
+    active=[]
+    expired=0
+    external=0
+    for event in payload.get("events") or []:
+        start=stamp(event.get("commence_time") or event.get("event_start_pt"))
+        if not start or start<=now:
+            expired+=1
+            continue
+        props=event.get("props") or []
+        synthetic=[p for p in props if p.get("synthetic") or p.get("model_generated")]
+        offered=[p for p in props if not (p.get("synthetic") or p.get("model_generated"))]
+        external+=len(offered)
+
+        def quote_rank(prop):
+            seen=stamp(prop.get("retrieved_at") or prop.get("collected_at_pt") or prop.get("market_observed_at_pt"))
+            return (bool(prop.get("source_snapshot_ids")), seen.timestamp() if seen else 0,
+                    num(prop.get("market_source_count")) or 0)
+
+        by_player=defaultdict(list)
+        for prop in sorted(offered,key=quote_rank,reverse=True):
+            by_player[player_norm(prop.get("participant"))].append(prop)
+        ranked=[]
+        for group in zip_longest(*by_player.values()):
+            ranked.extend(prop for prop in group if prop is not None)
+            if len(ranked)>=per_event:
+                break
+        event["props"]=synthetic
+        active.append((start,event,ranked[:per_event]))
+
+    active.sort(key=lambda row:row[0])
+    published=0
+    # Budget one round for every matchup before assigning more lines to a game.
+    for group in zip_longest(*(rows for _,_,rows in active)):
+        for (_,event,_), entry in zip(active,group):
+            if entry is not None and published<total:
+                event["props"].append(entry)
+                published+=1
+        if published>=total:
+            break
+    payload["events"]=[event for _,event,_ in active]
+    return {"expired_or_undated_events":expired,"external_offers":external,
+            "external_evaluation_candidates":published,"external_deferred":external-published}
+
+
 def main():
     if not BOARD.exists(): raise SystemExit("Missing data/qc_prop_board.json")
     payload=json.loads(BOARD.read_text(encoding="utf-8"))
+    inventory=limit_live_qc_inventory(payload,datetime.now(timezone.utc))
+    payload["live_inventory_summary"]=inventory
+    print(f"Live QC inventory: {inventory}",flush=True)
     history=historical_results()
     contexts=context_index()
     game_contexts=player_game_context_index()

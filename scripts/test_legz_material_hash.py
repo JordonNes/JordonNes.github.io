@@ -5,6 +5,26 @@ import unittest
 import legz_statistical_spectrum as spec
 
 
+class LiveQcInventoryTests(unittest.TestCase):
+    def test_expired_events_and_dense_ladders_do_not_displace_other_games(self):
+        now=spec.datetime.fromisoformat("2026-12-02T20:00:00+00:00")
+        old={"commence_time":"2026-12-02T19:00:00Z","props":[{"participant":"Old"}]}
+        first={"commence_time":"2026-12-02T21:00:00Z","props":[
+            {"participant":"Busy Player","threshold":1},
+            {"participant":"Busy Player","threshold":2,"source_snapshot_ids":["quote"]},
+            {"participant":"Other Player","threshold":3},
+            {"participant":"Shadow","synthetic":True},
+        ]}
+        second={"event_start_pt":"2026-12-02T22:00:00Z","props":[{"participant":"Next Game"}]}
+        board={"events":[old,second,first]}
+        summary=spec.limit_live_qc_inventory(board,now,per_event=2,total=3)
+        self.assertEqual(board["events"],[first,second])
+        self.assertEqual([p.get("threshold") for p in first["props"]],[None,2,3])
+        self.assertEqual(second["props"],[{"participant":"Next Game"}])
+        self.assertEqual(summary,{"expired_or_undated_events":1,"external_offers":4,
+                                  "external_evaluation_candidates":3,"external_deferred":1})
+
+
 class MaterialHashTests(unittest.TestCase):
     def setUp(self):
         self.prop = {
