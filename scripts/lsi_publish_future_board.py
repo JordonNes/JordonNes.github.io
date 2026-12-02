@@ -79,14 +79,21 @@ def annotate_market_freshness(payload, snapshots=None):
                 for row in csv.DictReader(fh):
                     if row.get("snapshot_id") in wanted:snapshots[row["snapshot_id"]]=row
     def name(v):return "".join(c for c in str(v or "").lower() if c.isalnum())
+    def quote_book(value):
+        # Kalshi's immutable history uses a provider ID while the offer uses
+        # its display book name. Keep other source names exact after unwrapping
+        # provider prefixes such as PROPLINE:DraftKings.
+        book=name(str(value or "").rsplit(":",1)[-1])
+        return "kalshi" if book=="kalshipublic" else book
+
     for p in props:
-        book=name(str(p.get("best_book") or p.get("book") or "").rsplit(":",1)[-1])
+        book=quote_book(p.get("best_book") or p.get("book"))
         price=number(p.get("best_price") if p.get("best_price") is not None else p.get("price"))
         matches=[]
         for sid in p.get("source_snapshot_ids") or []:
             row=snapshots.get(sid) or {};observed=parse(row.get("collected_at_pt"))
             if observed is None:continue
-            if name(str(row.get("source") or "").rsplit(":",1)[-1])!=book:continue
+            if not book or quote_book(row.get("source"))!=book:continue
             if number(row.get("price"))!=price:continue
             if name(row.get("participant"))!=name(p.get("participant")):continue
             if number(row.get("threshold"))!=number(p.get("threshold")):continue
