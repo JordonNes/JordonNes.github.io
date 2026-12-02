@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-11-30",
+  "verifiedOn": "2026-12-02",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -61,7 +61,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "EuroCup Women",
       "source": "https://www.fiba.basketball/en/events/eurocup-women-26-27",
-      "parsed_fixtures": 24,
+      "parsed_fixtures": 22,
       "status": "FIXTURES_VERIFIED"
     },
     {
@@ -72,34 +72,6 @@ window.LJ_FIBA_FIXTURES={
     }
   ],
   "events": [
-    {
-      "id": "FIBA-2026-12-01-EUROCUPWOMEN-UCJ-RML",
-      "track": "women",
-      "competition": "EuroCup Women",
-      "date": "2026-12-01",
-      "publishedTime": "15:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "UCJ",
-      "away": "RML",
-      "group": "F",
-      "source": "https://www.fiba.basketball/en/events/eurocup-women-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-01-EUROCUPWOMEN-MONT-OVA",
-      "track": "women",
-      "competition": "EuroCup Women",
-      "date": "2026-12-01",
-      "publishedTime": "17:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "MONT",
-      "away": "OVA",
-      "group": "K",
-      "source": "https://www.fiba.basketball/en/events/eurocup-women-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
     {
       "id": "FIBA-2026-12-02-EUROCUPWOMEN-PANS-DME",
       "track": "women",
