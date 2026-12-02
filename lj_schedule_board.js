@@ -65,6 +65,27 @@ export function scheduleBoard(board, snapshot, league, now=Date.now()){
   return {...board,events:[...(board.events||[]).filter(e=>e.league!==league),...events]};
 }
 
+const DAY_MS=86400000;
+
+// Historical targets are display-only. They never enter the verified market board.
+export function forecastTargets(samples, quantile, avoid=new Set()){
+  const targets=samples.map(sample=>{
+    const {values}=sample;
+    const goal=Math.floor(values[Math.round((values.length-1)*quantile)]);
+    return {...sample,goal,hits:values.filter(value=>value>=goal).length};
+  }).filter(target=>target.goal>0&&!avoid.has(target.name));
+  targets.sort((a,b)=>b.hits/b.count-a.hits/a.count||b.count-a.count
+    ||b.date.localeCompare(a.date));
+  const players=new Set();
+  const teams=new Set();
+  return targets.filter(target=>{
+    if(players.has(target.name)||teams.has(target.code)) return false;
+    players.add(target.name);
+    teams.add(target.code);
+    return true;
+  });
+}
+
 if(typeof document!=="undefined"){
   const league=document.documentElement.dataset.scheduleLeague;
   const json=async url=>{
@@ -105,7 +126,10 @@ if(typeof document!=="undefined"){
   window.renderLJSport(league);
   const forecasts=await forecastRequest;
   if(routes[league]){
-    const teams=Date.now()-Date.parse(forecasts?.generated_at)<3*86400000?forecasts.teams:{};
+    const now=Date.now();
+    const extendedQc=["NBA","NCAA_Basketball","NCAA_Football"].includes(league);
+    const age=now-Date.parse(forecasts?.generated_at);
+    const teams=age>=0&&age<(extendedQc?7:3)*DAY_MS?(forecasts.teams||{}):{};
     const byId=new Map(fixtures.filter(e=>e.league===league).map(e=>[String(e.event_id),e]));
     const labels={pass_yards:"passing yards",rush_yards:"rushing yards",receiving_yards:"receiving yards",
       threes_made:"threes",shots_on_goal:"shots on goal"};
@@ -135,10 +159,13 @@ if(typeof document!=="undefined"){
         }
         for(const [metric,players] of Object.entries(metrics||{})){
           for(const [name,mean,count,date,values] of players){
-            if(Array.isArray(values)&&values.length===count&&count>=3&&values.every(Number.isFinite)){
+            const sampleAge=now-Date.parse(date);
+            if(Array.isArray(values)&&values.length===count&&count>=3&&values.every(Number.isFinite)
+              &&(!extendedQc||(sampleAge>=0&&sampleAge<=14*DAY_MS))){
               samples.push({name,mean,count,date,values:[...values].sort((a,b)=>a-b),metric:labels[metric]||metric,code});
             }
           }
+          if(!players.length) continue;
           const [name,mean,count,date]=players[0];
           const line=document.createElement("div");
           line.textContent=code+" · "+name+" · "+mean+" "+(labels[metric]||metric)+" (last "+count+" games through "+date+")";
@@ -160,31 +187,26 @@ if(typeof document!=="undefined"){
       }
       if(panel.childElementCount>1) row.append(panel);
       const modes=[["qc-sns1",0.25],["qc-sns2",0.25],["qc-normal",0.5],["qc-demon",0.75]];
+      if(extendedQc) modes.unshift(["qc-hot",0.5],["qc-troll",0]);
       const usedGoblin=new Set();
       for(const [selector,quantile] of modes){
         const cell=row.querySelector("."+selector+".qc-pending");
         if(!cell) continue;
-        const chosen=new Set();
+        const goblin=selector.startsWith("qc-sns");
+        const targets=forecastTargets(samples,quantile,goblin?usedGoblin:undefined);
+        if(!targets.length) continue;
         const list=document.createElement("ul");
-        for(const team of fixture.teams){
-          for(const sample of samples.filter(s=>s.code===team.abbreviation)){
-            const {name,values,metric}=sample;
-            const goal=Math.floor(values[Math.round((values.length-1)*quantile)]);
-            if(goal<1||chosen.has(name)||(quantile===0.25&&usedGoblin.has(name))) continue;
-            const hits=values.filter(v=>v>=goal).length;
-            const item=document.createElement("li");
-            item.textContent=name+" · "+goal+"+ "+metric+" · reached in "+hits+"/"+values.length+" recent games";
-            list.append(item);
-            chosen.add(name);
-            if(quantile===0.25) usedGoblin.add(name);
-            break;
-          }
+        list.className="pom-list";
+        for(const {name,goal,metric,hits,count} of targets){
+          const item=document.createElement("li");
+          item.textContent=name+" · "+goal+"+ "+metric+" · reached in "+hits+"/"+count+" recent games";
+          list.append(item);
+          if(goblin) usedGoblin.add(name);
         }
-        if(list.children.length){
-          cell.querySelector(".qc-foot").textContent="Historical target · unpriced forecast";
-          cell.append(list);
-          cell.classList.remove("qc-pending");
-        }
+        const note=cell.querySelector(".qc-hot-list, .qc-foot");
+        note.textContent="Historical targets · unpriced forecasts";
+        cell.append(list);
+        cell.classList.remove("qc-pending");
       }
       watchlist.push(...samples);
     }

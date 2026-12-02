@@ -746,12 +746,11 @@
         && !/AWAITING L&J EVALUATION|MARKET BASELINE|PROVISIONAL HIT ESTIMATE/i.test(s)
         && /(?:LJPC|L&J)\s*\d+(?:\.\d+)?%/i.test(s);
     });
-    const lockedHot=durablePublished(q.hot);
+    const lockedHot=durablePublished(q.hot).filter(x=>!(/\b(?:TROLL|GOBLIN)\b/i.test(x)));
     const lockedSns1=durablePublished(q.sns1);
     const lockedSns2=durablePublished(q.sns2);
     const lockedNormal=durablePublished(q.normal);
     const lockedDemon=durablePublished(q.demon);
-    const manual=lockedHot.map(manualCandidate).filter(Boolean);
     const board=(event?.props||[]).map(p=>boardCandidate({...p,_league:league})).filter(Boolean);
     // Upcoming QC execution is rebuilt only from the CURRENT exact external board.
     // Previously published/manual legs remain historical evidence, but they may not
@@ -777,9 +776,12 @@
     q._propEventId=event?.source_event_id||null;
     q._propEventStartPt=event?.commence_time||event?.event_start_pt||null;
 
+    q.hot=lockedHot;
     if(!pool.length) return;
 
-    const hot=diverseTake([...evaluatedPool].sort((a,b)=>b.confidence-a.confidence),6,0);
+    const hot=diverseTake(actionablePool.filter(c=>c.pomType!=="GOBLIN"
+      && !["TROLL","GOBLIN"].includes(c.lineProfile))
+      .sort((a,b)=>(b.confidence-a.confidence)||(b.pomValue-a.pomValue)),6,0);
 
     // SNS1: prioritize Goblin POMs carrying >=77% LJPC.
     // If fewer than six qualify, backfill only with the strongest remaining Goblins.
@@ -876,8 +878,9 @@
     const nextSns2=asStrings(finalSns2);
     const nextNormal=asStrings(finalNormal);
     const nextDemon=asStrings(finalDemon);
-    if(league==="NBA"){
-      const troll=diverseTake(actionablePool.filter(c=>c.lineProfile==="TROLL"),6,0);
+    if(["NBA","NCAA_Basketball","NCAA_Football"].includes(league)){
+      const troll=diverseTake(actionablePool.filter(c=>c.lineProfile==="TROLL")
+        .sort((a,b)=>b.confidence-a.confidence),6,0);
       q.troll=troll.length>=MIN_QC_LEGS?asStrings(troll):[];
     }
     q.hot=nextHot.length?nextHot:lockedHot;

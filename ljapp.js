@@ -490,7 +490,7 @@
     const placeholder=(label,kind,extraClass)=>`<div class="qc-cell qc-ticket ${extraClass} qc-pending"><div class="qc-ticket-h ${kind}">${esc(label)}</div><div class="qc-foot">No qualified executable POM parlay currently meets this mode's publication gate.</div></div>`;
     if(hot.length) cells.push(`<div class="qc-cell qc-hot"><h4>LEGZ PLAYER HOT TOP</h4><div class="qc-hot-list">${hot.map((x,i)=>`<p class="pom-row ${isWatch(x)?"qc-watch":""}">${renderQcLeg(x,i+1)}</p>`).join("")}</div></div>`);
     else if(pregame) cells.push(`<div class="qc-cell qc-hot qc-pending"><h4>LEGZ PLAYER HOT TOP</h4><div class="qc-hot-list"><p>Awaiting qualified evaluated POMs.</p></div></div>`);
-    if(ACTIVE_SPORT_KEY==="NBA"&&pregame){
+    if(["NBA","NCAA_Basketball","NCAA_Football"].includes(ACTIVE_SPORT_KEY)&&pregame){
       cells.push(qcTicketCell("TROLL","sns sns1",r.troll,"qc-troll")||placeholder("TROLL","sns sns1","qc-troll"));
     }
     const s1=qcTicketCell("SNS / GOBLIN 1","sns sns1",sns1,"qc-sns1"); cells.push(s1||placeholder("SNS / GOBLIN 1","sns sns1","qc-sns1"));
