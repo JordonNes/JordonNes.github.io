@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-12-07",
+  "verifiedOn": "2026-12-08",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -43,7 +43,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "Basketball Champions League",
       "source": "https://www.championsleague.basketball/en",
-      "parsed_fixtures": 32,
+      "parsed_fixtures": 28,
       "status": "FIXTURES_VERIFIED"
     },
     {
@@ -55,7 +55,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "FIBA Europe Cup",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "parsed_fixtures": 72,
+      "parsed_fixtures": 69,
       "status": "FIXTURES_VERIFIED"
     },
     {
@@ -72,104 +72,6 @@ window.LJ_FIBA_FIXTURES={
     }
   ],
   "events": [
-    {
-      "id": "FIBA-2026-12-08-BASKETBALLCHAMPIONSLEAGUE-SKS-SBB",
-      "track": "men",
-      "competition": "Basketball Champions League",
-      "date": "2026-12-08",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "SKS",
-      "away": "SBB",
-      "group": "G",
-      "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-FIBAEUROPECUP-DBSC-BCO",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-08",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "DBSC",
-      "away": "BCO",
-      "group": "B",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-BASKETBALLCHAMPIONSLEAGUE-PERI-UCAM",
-      "track": "men",
-      "competition": "Basketball Champions League",
-      "date": "2026-12-08",
-      "publishedTime": "17:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "PERI",
-      "away": "UCAM",
-      "group": "D",
-      "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-BASKETBALLCHAMPIONSLEAGUE-VEC-CHO",
-      "track": "men",
-      "competition": "Basketball Champions League",
-      "date": "2026-12-08",
-      "publishedTime": "18:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "VEC",
-      "away": "CHO",
-      "group": "F",
-      "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-FIBAEUROPECUP-BCPD-SLB",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-08",
-      "publishedTime": "18:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "BCPD",
-      "away": "SLB",
-      "group": "G",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-FIBAEUROPECUP-BCV-PARNU",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-08",
-      "publishedTime": "18:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "BCV",
-      "away": "PARNU",
-      "group": "D",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-08-BASKETBALLCHAMPIONSLEAGUE-IGO-ALBA",
-      "track": "men",
-      "competition": "Basketball Champions League",
-      "date": "2026-12-08",
-      "publishedTime": "19:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "IGO",
-      "away": "ALBA",
-      "group": "G",
-      "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
     {
       "id": "FIBA-2026-12-09-FIBAEUROPECUP-LANL-BEARS",
       "track": "men",
