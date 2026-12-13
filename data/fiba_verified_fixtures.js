@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-12-11",
+  "verifiedOn": "2026-12-12",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -67,7 +67,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "EuroLeague Women",
       "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
-      "parsed_fixtures": 24,
+      "parsed_fixtures": 26,
       "status": "FIXTURES_VERIFIED"
     }
   ],
@@ -1411,6 +1411,34 @@ window.LJ_FIBA_FIXTURES={
       "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
       "home": "TBB",
       "away": "FENER",
+      "group": "F",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-26-EUROLEAGUEWOMEN-FENER-EKSK",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-26",
+      "publishedTime": "17:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "FENER",
+      "away": "EKSK",
+      "group": "F",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-26-EUROLEAGUEWOMEN-VBC-USK",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-26",
+      "publishedTime": "18:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "VBC",
+      "away": "USK",
       "group": "F",
       "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
