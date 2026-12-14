@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-12-12",
+  "verifiedOn": "2026-12-13",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -67,7 +67,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "EuroLeague Women",
       "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
-      "parsed_fixtures": 26,
+      "parsed_fixtures": 30,
       "status": "FIXTURES_VERIFIED"
     }
   ],
@@ -1440,6 +1440,62 @@ window.LJ_FIBA_FIXTURES={
       "home": "VBC",
       "away": "USK",
       "group": "F",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-27-EUROLEAGUEWOMEN-KIB-SCH",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-27",
+      "publishedTime": "17:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KIB",
+      "away": "SCH",
+      "group": "E",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-27-EUROLEAGUEWOMEN-BLA-KKZCZ",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-27",
+      "publishedTime": "18:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "BLA",
+      "away": "KKZCZ",
+      "group": "E",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-27-EUROLEAGUEWOMEN-FCB-TBB",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-27",
+      "publishedTime": "18:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "FCB",
+      "away": "TBB",
+      "group": "F",
+      "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-27-EUROLEAGUEWOMEN-ZARAG-GALA",
+      "track": "women",
+      "competition": "EuroLeague Women",
+      "date": "2027-01-27",
+      "publishedTime": "19:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "ZARAG",
+      "away": "GALA",
+      "group": "E",
       "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
