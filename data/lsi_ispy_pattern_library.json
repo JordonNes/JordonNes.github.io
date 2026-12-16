@@ -1,6 +1,6 @@
 {
   "schema_version": "LJ-ISPY-PATTERN-LIBRARY-2",
-  "generated_at_utc": "2026-12-15T21:47:25.611809+00:00",
+  "generated_at_utc": "2026-12-16T01:19:52.861320+00:00",
   "policy": "Validated recurring analog patterns persist independently of current sportsbook availability.",
   "patterns": [
     {
@@ -2428,6 +2428,93 @@
       "times_observed": 1
     },
     {
+      "pattern_key": "40eb8801df315b89",
+      "league": "NFL",
+      "title": "IND — finishes at least 10% above its entering passing-yard form",
+      "outcome": "finishes at least 10% above its entering passing-yard form",
+      "outcome_code": "PASS_SURGE",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "low",
+          "value": -3.694255316712384,
+          "display": "-3.69"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "direction": "low",
+          "value": 168.0,
+          "display": "168.0 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "direction": "high",
+          "value": 294.2,
+          "display": "294.20"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "low",
+          "value": 2.8099999999999996,
+          "display": "2.81"
+        },
+        {
+          "feature": "opp_win_pct",
+          "label": "opponent win rate",
+          "direction": "low",
+          "value": 0.15384615384615385,
+          "display": "15%"
+        },
+        {
+          "feature": "division_game",
+          "label": "division game",
+          "direction": "yes",
+          "value": 1,
+          "display": "yes"
+        }
+      ],
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
+      "last_signal_id": "ISPY-B28FA772B2E427A7E5",
+      "last_evidence": {
+        "observed_rate_pct": 67.42,
+        "baseline_rate_pct": 33.3,
+        "lift_pp": 34.13,
+        "effective_sample_size": 24.71,
+        "mean_similarity_pct": 72.47,
+        "stability_score": 1.0
+      },
+      "max_lift_pp": 34.13,
+      "max_abs_lift_pp": 34.13,
+      "observed_event_ids": [
+        "2026_15_IND_TEN"
+      ],
+      "distinct_current_events": 1,
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "first_seen_utc": "2026-12-14T11:20:02.498938+00:00",
+      "times_observed": 1
+    },
+    {
       "pattern_key": "1ff4cce71bc88aea",
       "league": "NFL",
       "title": "KC — wins the game",
@@ -3272,14 +3359,14 @@
           "display": "7.50"
         }
       ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
       "last_signal_id": "ISPY-32FEB0AACD02288927",
       "last_evidence": {
-        "observed_rate_pct": 24.47,
+        "observed_rate_pct": 24.5,
         "baseline_rate_pct": 54.13,
-        "lift_pp": -29.66,
-        "effective_sample_size": 24.6,
-        "mean_similarity_pct": 75.9,
+        "lift_pp": -29.64,
+        "effective_sample_size": 24.62,
+        "mean_similarity_pct": 75.94,
         "stability_score": 1.0
       },
       "max_lift_pp": -29.58,
@@ -4516,6 +4603,86 @@
       "times_observed": 1
     },
     {
+      "pattern_key": "41656c775ebcdd13",
+      "league": "NFL",
+      "title": "SEA — wins the game",
+      "outcome": "wins the game",
+      "outcome_code": "WIN",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "high",
+          "value": 6.177220177977622,
+          "display": "6.18"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "high",
+          "value": 0.025812118207266133,
+          "display": "0.03"
+        },
+        {
+          "feature": "focus_pass_attempts_l5",
+          "label": "pass volume",
+          "direction": "low",
+          "value": 21.2,
+          "display": "21.2"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "focus_pass_allowed_l5",
+          "label": "pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        }
+      ],
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
+      "last_signal_id": "ISPY-81A7DACC4EFC8F3DCA",
+      "last_evidence": {
+        "observed_rate_pct": 77.42,
+        "baseline_rate_pct": 45.75,
+        "lift_pp": 31.67,
+        "effective_sample_size": 24.61,
+        "mean_similarity_pct": 72.23,
+        "stability_score": 1.0
+      },
+      "max_lift_pp": 31.67,
+      "max_abs_lift_pp": 31.67,
+      "observed_event_ids": [
+        "2026_15_SEA_PHI"
+      ],
+      "distinct_current_events": 1,
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "first_seen_utc": "2026-12-14T11:20:02.498938+00:00",
+      "times_observed": 1
+    },
+    {
       "pattern_key": "99cbcb447331232d",
       "league": "NFL",
       "title": "BUF — wins the game",
@@ -4909,86 +5076,6 @@
         }
       ],
       "first_seen_utc": "2026-11-02T02:32:20.542975+00:00",
-      "times_observed": 1
-    },
-    {
-      "pattern_key": "41656c775ebcdd13",
-      "league": "NFL",
-      "title": "SEA — wins the game",
-      "outcome": "wins the game",
-      "outcome_code": "WIN",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "high",
-          "value": 6.177220177977622,
-          "display": "6.18"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "high",
-          "value": 0.025812118207266133,
-          "display": "0.03"
-        },
-        {
-          "feature": "focus_pass_attempts_l5",
-          "label": "pass volume",
-          "direction": "low",
-          "value": 21.2,
-          "display": "21.2"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        }
-      ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
-      "last_signal_id": "ISPY-81A7DACC4EFC8F3DCA",
-      "last_evidence": {
-        "observed_rate_pct": 74.3,
-        "baseline_rate_pct": 45.75,
-        "lift_pp": 28.55,
-        "effective_sample_size": 24.56,
-        "mean_similarity_pct": 72.16,
-        "stability_score": 1.0
-      },
-      "max_lift_pp": 31.43,
-      "max_abs_lift_pp": 31.43,
-      "observed_event_ids": [
-        "2026_15_SEA_PHI"
-      ],
-      "distinct_current_events": 1,
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        },
-        {
-          "source": "OPEN_METEO",
-          "detail": "current event-hour weather measurements"
-        }
-      ],
-      "first_seen_utc": "2026-12-14T11:20:02.498938+00:00",
       "times_observed": 1
     },
     {
@@ -6924,93 +7011,6 @@
         }
       ],
       "first_seen_utc": "2026-11-30T02:20:19.976462+00:00",
-      "times_observed": 1
-    },
-    {
-      "pattern_key": "40eb8801df315b89",
-      "league": "NFL",
-      "title": "IND — finishes at least 10% above its entering passing-yard form",
-      "outcome": "finishes at least 10% above its entering passing-yard form",
-      "outcome_code": "PASS_SURGE",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "low",
-          "value": -3.694255316712384,
-          "display": "-3.69"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "direction": "low",
-          "value": 168.0,
-          "display": "168.0 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "direction": "high",
-          "value": 294.2,
-          "display": "294.20"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "direction": "low",
-          "value": 2.8099999999999996,
-          "display": "2.81"
-        },
-        {
-          "feature": "opp_win_pct",
-          "label": "opponent win rate",
-          "direction": "low",
-          "value": 0.15384615384615385,
-          "display": "15%"
-        },
-        {
-          "feature": "division_game",
-          "label": "division game",
-          "direction": "yes",
-          "value": 1,
-          "display": "yes"
-        }
-      ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
-      "last_signal_id": "ISPY-B28FA772B2E427A7E5",
-      "last_evidence": {
-        "observed_rate_pct": 63.44,
-        "baseline_rate_pct": 33.3,
-        "lift_pp": 30.14,
-        "effective_sample_size": 24.7,
-        "mean_similarity_pct": 72.45,
-        "stability_score": 1.0
-      },
-      "max_lift_pp": 30.27,
-      "max_abs_lift_pp": 30.27,
-      "observed_event_ids": [
-        "2026_15_IND_TEN"
-      ],
-      "distinct_current_events": 1,
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        },
-        {
-          "source": "OPEN_METEO",
-          "detail": "current event-hour weather measurements"
-        }
-      ],
-      "first_seen_utc": "2026-12-14T11:20:02.498938+00:00",
       "times_observed": 1
     },
     {
@@ -8962,14 +8962,14 @@
           "display": "140.0 yds"
         }
       ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
       "last_signal_id": "ISPY-131288555ACDD6BDF5",
       "last_evidence": {
-        "observed_rate_pct": 23.77,
+        "observed_rate_pct": 19.95,
         "baseline_rate_pct": 41.68,
-        "lift_pp": -17.91,
-        "effective_sample_size": 24.83,
-        "mean_similarity_pct": 74.29,
+        "lift_pp": -21.72,
+        "effective_sample_size": 24.8,
+        "mean_similarity_pct": 74.28,
         "stability_score": 1.0
       },
       "max_lift_pp": -17.91,
@@ -12446,14 +12446,14 @@
           "display": "80.6 yds"
         }
       ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
       "last_signal_id": "ISPY-4DA7A392ED03492E99",
       "last_evidence": {
-        "observed_rate_pct": 22.46,
+        "observed_rate_pct": 18.64,
         "baseline_rate_pct": 45.75,
-        "lift_pp": -23.3,
-        "effective_sample_size": 24.43,
-        "mean_similarity_pct": 73.79,
+        "lift_pp": -27.11,
+        "effective_sample_size": 24.59,
+        "mean_similarity_pct": 74.28,
         "stability_score": 1.0
       },
       "max_lift_pp": -23.3,
@@ -15258,6 +15258,93 @@
       "times_observed": 1
     },
     {
+      "pattern_key": "37381dc22437e8f0",
+      "league": "NFL",
+      "title": "IND — finishes at least 10% above its entering rushing-yard form",
+      "outcome": "finishes at least 10% above its entering rushing-yard form",
+      "outcome_code": "RUSH_SURGE",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "low",
+          "value": -3.694255316712384,
+          "display": "-3.69"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "direction": "low",
+          "value": 168.0,
+          "display": "168.0 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "direction": "high",
+          "value": 294.2,
+          "display": "294.20"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "low",
+          "value": 2.8099999999999996,
+          "display": "2.81"
+        },
+        {
+          "feature": "opp_win_pct",
+          "label": "opponent win rate",
+          "direction": "low",
+          "value": 0.15384615384615385,
+          "display": "15%"
+        },
+        {
+          "feature": "division_game",
+          "label": "division game",
+          "direction": "yes",
+          "value": 1,
+          "display": "yes"
+        }
+      ],
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
+      "last_signal_id": "ISPY-974D1B40ABA361F10D",
+      "last_evidence": {
+        "observed_rate_pct": 11.5,
+        "baseline_rate_pct": 38.05,
+        "lift_pp": -26.55,
+        "effective_sample_size": 24.71,
+        "mean_similarity_pct": 72.47,
+        "stability_score": 1.0
+      },
+      "max_lift_pp": -26.55,
+      "max_abs_lift_pp": 26.55,
+      "observed_event_ids": [
+        "2026_15_IND_TEN"
+      ],
+      "distinct_current_events": 1,
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "first_seen_utc": "2026-12-16T01:19:52.861320+00:00",
+      "times_observed": 1
+    },
+    {
       "pattern_key": "ec4b7fe02218e486",
       "league": "NFL",
       "title": "SEA — finishes at least 10% above its entering rushing-yard form",
@@ -15300,17 +15387,17 @@
           "display": "182.60"
         }
       ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
+      "last_seen_utc": "2026-12-16T01:19:52.861320+00:00",
       "last_signal_id": "ISPY-AF70DDC3D1D088A498",
       "last_evidence": {
-        "observed_rate_pct": 11.71,
+        "observed_rate_pct": 14.81,
         "baseline_rate_pct": 38.05,
-        "lift_pp": -26.34,
-        "effective_sample_size": 24.56,
-        "mean_similarity_pct": 72.16,
+        "lift_pp": -23.24,
+        "effective_sample_size": 24.61,
+        "mean_similarity_pct": 72.23,
         "stability_score": 1.0
       },
-      "max_lift_pp": -23.33,
+      "max_lift_pp": -23.24,
       "max_abs_lift_pp": 26.53,
       "observed_event_ids": [
         "2026_15_SEA_PHI"
@@ -16163,93 +16250,6 @@
         }
       ],
       "first_seen_utc": "2026-10-25T23:13:17.757229+00:00",
-      "times_observed": 1
-    },
-    {
-      "pattern_key": "dd03d83b5f747320",
-      "league": "NFL",
-      "title": "TEN — finishes at least 10% above its entering rushing-attempt form",
-      "outcome": "finishes at least 10% above its entering rushing-attempt form",
-      "outcome_code": "RUSH_VOLUME_SURGE",
-      "conditions": [
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "high",
-          "value": 1.480089482337245,
-          "display": "1.48"
-        },
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "high",
-          "value": 1.637098124550738,
-          "display": "1.64"
-        },
-        {
-          "feature": "opp_pass_yards_l5",
-          "label": "opponent passing form",
-          "direction": "low",
-          "value": 168.0,
-          "display": "168.0 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "direction": "low",
-          "value": 2.8099999999999996,
-          "display": "2.81"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "high",
-          "value": 294.2,
-          "display": "294.20"
-        },
-        {
-          "feature": "division_game",
-          "label": "division game",
-          "direction": "yes",
-          "value": 1,
-          "display": "yes"
-        }
-      ],
-      "last_seen_utc": "2026-12-15T21:47:25.611809+00:00",
-      "last_signal_id": "ISPY-88C24F87CD7ED603CD",
-      "last_evidence": {
-        "observed_rate_pct": 64.9,
-        "baseline_rate_pct": 38.51,
-        "lift_pp": 26.39,
-        "effective_sample_size": 24.64,
-        "mean_similarity_pct": 72.17,
-        "stability_score": 1.0
-      },
-      "max_lift_pp": 26.39,
-      "max_abs_lift_pp": 26.39,
-      "observed_event_ids": [
-        "2026_15_IND_TEN"
-      ],
-      "distinct_current_events": 1,
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        },
-        {
-          "source": "OPEN_METEO",
-          "detail": "current event-hour weather measurements"
-        }
-      ],
-      "first_seen_utc": "2026-12-15T21:47:25.611809+00:00",
       "times_observed": 1
     }
   ]
