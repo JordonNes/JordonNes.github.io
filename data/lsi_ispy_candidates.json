@@ -1,6 +1,6 @@
 {
   "schema_version": "LJ-ISPY-CANDIDATES-2",
-  "generated_at_utc": "2026-12-16T07:20:15.460671+00:00",
+  "generated_at_utc": "2026-12-16T08:30:37.353944+00:00",
   "engine": "JINX_COMBINED_DISCOVERY_2",
   "candidate_count": 66,
   "signals": [
@@ -136,8 +136,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -234,6 +234,254 @@
       "recommended_poms": [],
       "actionable_now": false,
       "interpretation": "Across the closest historical analogs, this outcome occurred 67.4% of the time versus a 33.3% contextual baseline. The top-25 analog neighborhood averages 72.5% similarity with effective sample 24.7. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "method": {
+        "similarity": "weighted mixed-feature Gower-like distance",
+        "neighborhood": "top 25 of top 50 historical analogs",
+        "raw_sample_gate": false,
+        "effective_sample_required": true
+      }
+    },
+    {
+      "signal_id": "ISPY-81A7DACC4EFC8F3DCA",
+      "pattern_key": "41656c775ebcdd13",
+      "status": "VALIDATED",
+      "direction": "SUPPORT",
+      "league": "NFL",
+      "focus_team": "SEA",
+      "opponent": "PHI",
+      "title": "SEA — wins the game",
+      "outcome_code": "WIN",
+      "outcome": "wins the game",
+      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "high",
+          "value": 6.177220177977622,
+          "display": "6.18"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "high",
+          "value": 0.025812118207266133,
+          "display": "0.03"
+        },
+        {
+          "feature": "focus_pass_attempts_l5",
+          "label": "pass volume",
+          "direction": "low",
+          "value": 21.2,
+          "display": "21.2"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "focus_pass_allowed_l5",
+          "label": "pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        }
+      ],
+      "current_state": [
+        {
+          "feature": "focus_rush_yards_l5",
+          "label": "team rushing form",
+          "value": 145.0,
+          "display": "145.0 yds"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "value": 199.4,
+          "display": "199.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "value": 248.2,
+          "display": "248.20"
+        },
+        {
+          "feature": "opp_rush_yards_l5",
+          "label": "opponent rushing form",
+          "value": 90.8,
+          "display": "90.8 yds"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "value": 7.88,
+          "display": "7.88"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "postseason_pressure_proxy",
+          "label": "postseason-pressure proxy",
+          "value": 0.7209049773755656,
+          "display": "72%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
+        }
+      ],
+      "sample_size": 25,
+      "effective_sample_size": 24.6,
+      "mean_similarity_pct": 72.22,
+      "closest_similarity_pct": 75.62,
+      "observed_rate_pct": 77.38,
+      "baseline_rate_pct": 45.75,
+      "baseline_sample_size": 883,
+      "lift_pp": 31.63,
+      "stability_score": 1.0,
+      "neighborhoods": {
+        "5": {
+          "rate_pct": 100.0,
+          "lift_pp": 54.25,
+          "n": 5
+        },
+        "10": {
+          "rate_pct": 90.62,
+          "lift_pp": 44.86,
+          "n": 10
+        },
+        "25": {
+          "rate_pct": 77.38,
+          "lift_pp": 31.63,
+          "n": 25
+        },
+        "50": {
+          "rate_pct": 70.13,
+          "lift_pp": 24.38,
+          "n": 50
+        }
+      },
+      "analogs": [
+        {
+          "game_id": "2026_14_NYG_SEA",
+          "label": "2026-12-13 SEA vs NYG",
+          "similarity_pct": 75.6,
+          "outcome_occurred": true,
+          "focus_score": 38.0,
+          "opp_score": 10.0,
+          "pass_yards": 234.0,
+          "rush_yards": 136.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 SEA vs ATL",
+          "similarity_pct": 74.8,
+          "outcome_occurred": true,
+          "focus_score": 37.0,
+          "opp_score": 9.0,
+          "pass_yards": 249.0,
+          "rush_yards": 129.0
+        },
+        {
+          "game_id": "2022_05_SF_CAR",
+          "label": "2022-10-09 SF vs CAR",
+          "similarity_pct": 74.0,
+          "outcome_occurred": true,
+          "focus_score": 37.0,
+          "opp_score": 15.0,
+          "pass_yards": 253.0,
+          "rush_yards": 153.0
+        },
+        {
+          "game_id": "2025_12_SEA_TEN",
+          "label": "2025-11-23 SEA vs TEN",
+          "similarity_pct": 74.0,
+          "outcome_occurred": true,
+          "focus_score": 30.0,
+          "opp_score": 24.0,
+          "pass_yards": 244.0,
+          "rush_yards": 114.0
+        },
+        {
+          "game_id": "2025_13_MIN_SEA",
+          "label": "2025-11-30 SEA vs MIN",
+          "similarity_pct": 73.6,
+          "outcome_occurred": true,
+          "focus_score": 26.0,
+          "opp_score": 0.0,
+          "pass_yards": 128.0,
+          "rush_yards": 125.0
+        }
+      ],
+      "current_matches": [
+        {
+          "event_id": "2026_15_SEA_PHI",
+          "label": "Seattle Seahawks @ Philadelphia Eagles",
+          "focus_team": "SEA",
+          "opponent": "PHI"
+        }
+      ],
+      "recommended_poms": [],
+      "actionable_now": false,
+      "interpretation": "Across the closest historical analogs, this outcome occurred 77.4% of the time versus a 45.8% contextual baseline. The top-25 analog neighborhood averages 72.2% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
       "provenance": [
         {
           "source": "NFLVERSE_SCHEDULES",
@@ -391,8 +639,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -639,8 +887,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -753,422 +1001,6 @@
         {
           "source": "OPEN_METEO",
           "detail": "current event-hour weather measurements"
-        }
-      ],
-      "method": {
-        "similarity": "weighted mixed-feature Gower-like distance",
-        "neighborhood": "top 25 of top 50 historical analogs",
-        "raw_sample_gate": false,
-        "effective_sample_required": true
-      }
-    },
-    {
-      "signal_id": "ISPY-81A7DACC4EFC8F3DCA",
-      "pattern_key": "41656c775ebcdd13",
-      "status": "VALIDATED",
-      "direction": "SUPPORT",
-      "league": "NFL",
-      "focus_team": "SEA",
-      "opponent": "PHI",
-      "title": "SEA — wins the game",
-      "outcome_code": "WIN",
-      "outcome": "wins the game",
-      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "high",
-          "value": 6.177220177977622,
-          "display": "6.18"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "high",
-          "value": 0.025812118207266133,
-          "display": "0.03"
-        },
-        {
-          "feature": "focus_pass_attempts_l5",
-          "label": "pass volume",
-          "direction": "low",
-          "value": 21.2,
-          "display": "21.2"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        }
-      ],
-      "current_state": [
-        {
-          "feature": "focus_rush_yards_l5",
-          "label": "team rushing form",
-          "value": 145.0,
-          "display": "145.0 yds"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "value": 199.4,
-          "display": "199.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "value": 248.2,
-          "display": "248.20"
-        },
-        {
-          "feature": "opp_rush_yards_l5",
-          "label": "opponent rushing form",
-          "value": 90.8,
-          "display": "90.8 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "value": 7.88,
-          "display": "7.88"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "postseason_pressure_proxy",
-          "label": "postseason-pressure proxy",
-          "value": 0.7209049773755656,
-          "display": "72%"
-        }
-      ],
-      "sample_size": 25,
-      "effective_sample_size": 24.59,
-      "mean_similarity_pct": 72.09,
-      "closest_similarity_pct": 75.62,
-      "observed_rate_pct": 73.62,
-      "baseline_rate_pct": 45.75,
-      "baseline_sample_size": 883,
-      "lift_pp": 27.87,
-      "stability_score": 1.0,
-      "neighborhoods": {
-        "5": {
-          "rate_pct": 100.0,
-          "lift_pp": 54.25,
-          "n": 5
-        },
-        "10": {
-          "rate_pct": 81.69,
-          "lift_pp": 35.94,
-          "n": 10
-        },
-        "25": {
-          "rate_pct": 73.62,
-          "lift_pp": 27.87,
-          "n": 25
-        },
-        "50": {
-          "rate_pct": 68.46,
-          "lift_pp": 22.71,
-          "n": 50
-        }
-      },
-      "analogs": [
-        {
-          "game_id": "2026_14_NYG_SEA",
-          "label": "2026-12-13 SEA vs NYG",
-          "similarity_pct": 75.6,
-          "outcome_occurred": true,
-          "focus_score": 38.0,
-          "opp_score": 10.0,
-          "pass_yards": 234.0,
-          "rush_yards": 136.0
-        },
-        {
-          "game_id": "2025_16_BUF_CLE",
-          "label": "2025-12-21 BUF vs CLE",
-          "similarity_pct": 75.0,
-          "outcome_occurred": true,
-          "focus_score": 23.0,
-          "opp_score": 20.0,
-          "pass_yards": 130.0,
-          "rush_yards": 164.0
-        },
-        {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 SEA vs ATL",
-          "similarity_pct": 74.8,
-          "outcome_occurred": true,
-          "focus_score": 37.0,
-          "opp_score": 9.0,
-          "pass_yards": 249.0,
-          "rush_yards": 129.0
-        },
-        {
-          "game_id": "2022_05_SF_CAR",
-          "label": "2022-10-09 SF vs CAR",
-          "similarity_pct": 74.0,
-          "outcome_occurred": true,
-          "focus_score": 37.0,
-          "opp_score": 15.0,
-          "pass_yards": 253.0,
-          "rush_yards": 153.0
-        },
-        {
-          "game_id": "2025_12_SEA_TEN",
-          "label": "2025-11-23 SEA vs TEN",
-          "similarity_pct": 73.9,
-          "outcome_occurred": true,
-          "focus_score": 30.0,
-          "opp_score": 24.0,
-          "pass_yards": 244.0,
-          "rush_yards": 114.0
-        }
-      ],
-      "current_matches": [
-        {
-          "event_id": "2026_15_SEA_PHI",
-          "label": "Seattle Seahawks @ Philadelphia Eagles",
-          "focus_team": "SEA",
-          "opponent": "PHI"
-        }
-      ],
-      "recommended_poms": [],
-      "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 73.6% of the time versus a 45.8% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        }
-      ],
-      "method": {
-        "similarity": "weighted mixed-feature Gower-like distance",
-        "neighborhood": "top 25 of top 50 historical analogs",
-        "raw_sample_gate": false,
-        "effective_sample_required": true
-      }
-    },
-    {
-      "signal_id": "ISPY-AF70DDC3D1D088A498",
-      "pattern_key": "ec4b7fe02218e486",
-      "status": "VALIDATED",
-      "direction": "CHALLENGE",
-      "league": "NFL",
-      "focus_team": "SEA",
-      "opponent": "PHI",
-      "title": "SEA — finishes at least 10% above its entering rushing-yard form",
-      "outcome_code": "RUSH_SURGE",
-      "outcome": "finishes at least 10% above its entering rushing-yard form",
-      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "high",
-          "value": 6.177220177977622,
-          "display": "6.18"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "high",
-          "value": 0.025812118207266133,
-          "display": "0.03"
-        },
-        {
-          "feature": "focus_pass_attempts_l5",
-          "label": "pass volume",
-          "direction": "low",
-          "value": 21.2,
-          "display": "21.2"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        }
-      ],
-      "current_state": [
-        {
-          "feature": "focus_rush_yards_l5",
-          "label": "team rushing form",
-          "value": 145.0,
-          "display": "145.0 yds"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "value": 199.4,
-          "display": "199.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "value": 248.2,
-          "display": "248.20"
-        },
-        {
-          "feature": "opp_rush_yards_l5",
-          "label": "opponent rushing form",
-          "value": 90.8,
-          "display": "90.8 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "value": 7.88,
-          "display": "7.88"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "postseason_pressure_proxy",
-          "label": "postseason-pressure proxy",
-          "value": 0.7209049773755656,
-          "display": "72%"
-        }
-      ],
-      "sample_size": 25,
-      "effective_sample_size": 24.59,
-      "mean_similarity_pct": 72.09,
-      "closest_similarity_pct": 75.62,
-      "observed_rate_pct": 11.55,
-      "baseline_rate_pct": 38.05,
-      "baseline_sample_size": 883,
-      "lift_pp": -26.5,
-      "stability_score": 1.0,
-      "neighborhoods": {
-        "5": {
-          "rate_pct": 17.55,
-          "lift_pp": -20.51,
-          "n": 5
-        },
-        "10": {
-          "rate_pct": 18.46,
-          "lift_pp": -19.59,
-          "n": 10
-        },
-        "25": {
-          "rate_pct": 11.55,
-          "lift_pp": -26.5,
-          "n": 25
-        },
-        "50": {
-          "rate_pct": 20.96,
-          "lift_pp": -17.09,
-          "n": 50
-        }
-      },
-      "analogs": [
-        {
-          "game_id": "2026_14_NYG_SEA",
-          "label": "2026-12-13 SEA vs NYG",
-          "similarity_pct": 75.6,
-          "outcome_occurred": false,
-          "focus_score": 38.0,
-          "opp_score": 10.0,
-          "pass_yards": 234.0,
-          "rush_yards": 136.0
-        },
-        {
-          "game_id": "2025_16_BUF_CLE",
-          "label": "2025-12-21 BUF vs CLE",
-          "similarity_pct": 75.0,
-          "outcome_occurred": false,
-          "focus_score": 23.0,
-          "opp_score": 20.0,
-          "pass_yards": 130.0,
-          "rush_yards": 164.0
-        },
-        {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 SEA vs ATL",
-          "similarity_pct": 74.8,
-          "outcome_occurred": false,
-          "focus_score": 37.0,
-          "opp_score": 9.0,
-          "pass_yards": 249.0,
-          "rush_yards": 129.0
-        },
-        {
-          "game_id": "2022_05_SF_CAR",
-          "label": "2022-10-09 SF vs CAR",
-          "similarity_pct": 74.0,
-          "outcome_occurred": true,
-          "focus_score": 37.0,
-          "opp_score": 15.0,
-          "pass_yards": 253.0,
-          "rush_yards": 153.0
-        },
-        {
-          "game_id": "2025_12_SEA_TEN",
-          "label": "2025-11-23 SEA vs TEN",
-          "similarity_pct": 73.9,
-          "outcome_occurred": false,
-          "focus_score": 30.0,
-          "opp_score": 24.0,
-          "pass_yards": 244.0,
-          "rush_yards": 114.0
-        }
-      ],
-      "current_matches": [
-        {
-          "event_id": "2026_15_SEA_PHI",
-          "label": "Seattle Seahawks @ Philadelphia Eagles",
-          "focus_team": "SEA",
-          "opponent": "PHI"
-        }
-      ],
-      "recommended_poms": [],
-      "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 11.6% of the time versus a 38.1% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
         }
       ],
       "method": {
@@ -1310,8 +1142,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -1773,8 +1605,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -2105,16 +1937,16 @@
       }
     },
     {
-      "signal_id": "ISPY-ABFA24D67AA6916C10",
-      "pattern_key": "1b3a41666ad2329a",
+      "signal_id": "ISPY-670FBBD30DEEEA886D",
+      "pattern_key": "3a502b0c0430aa37",
       "status": "VALIDATED",
-      "direction": "CHALLENGE",
+      "direction": "SUPPORT",
       "league": "NFL",
       "focus_team": "PHI",
       "opponent": "SEA",
-      "title": "PHI — wins the game",
-      "outcome_code": "WIN",
-      "outcome": "wins the game",
+      "title": "PHI — finishes at least 10% above its entering rushing-attempt form",
+      "outcome_code": "RUSH_VOLUME_SURGE",
+      "outcome": "finishes at least 10% above its entering rushing-attempt form",
       "cohort_definition": "Games most similar to this measured state: passing efficiency -4.97, rushing efficiency -1.31, team passing form 182.4 yds, opponent pass-defense allowance 182.60.",
       "conditions": [
         {
@@ -2195,36 +2027,72 @@
           "label": "postseason-pressure proxy",
           "value": 0.6524886877828054,
           "display": "65%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
         }
       ],
       "sample_size": 25,
-      "effective_sample_size": 24.58,
-      "mean_similarity_pct": 72.14,
+      "effective_sample_size": 24.57,
+      "mean_similarity_pct": 72.31,
       "closest_similarity_pct": 76.82,
-      "observed_rate_pct": 30.4,
-      "baseline_rate_pct": 54.13,
+      "observed_rate_pct": 63.05,
+      "baseline_rate_pct": 38.51,
       "baseline_sample_size": 883,
-      "lift_pp": -23.74,
+      "lift_pp": 24.54,
       "stability_score": 1.0,
       "neighborhoods": {
         "5": {
-          "rate_pct": 0.0,
-          "lift_pp": -54.13,
+          "rate_pct": 61.14,
+          "lift_pp": 22.64,
           "n": 5
         },
         "10": {
-          "rate_pct": 17.6,
-          "lift_pp": -36.54,
+          "rate_pct": 50.65,
+          "lift_pp": 12.15,
           "n": 10
         },
         "25": {
-          "rate_pct": 30.4,
-          "lift_pp": -23.74,
+          "rate_pct": 63.05,
+          "lift_pp": 24.54,
           "n": 25
         },
         "50": {
-          "rate_pct": 36.14,
-          "lift_pp": -17.99,
+          "rate_pct": 55.84,
+          "lift_pp": 17.34,
           "n": 50
         }
       },
@@ -2233,7 +2101,7 @@
           "game_id": "2026_07_CLE_TEN",
           "label": "2026-10-25 TEN vs CLE",
           "similarity_pct": 76.8,
-          "outcome_occurred": false,
+          "outcome_occurred": true,
           "focus_score": 24.0,
           "opp_score": 27.0,
           "pass_yards": 181.0,
@@ -2250,34 +2118,34 @@
           "rush_yards": 64.0
         },
         {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 ATL vs SEA",
-          "similarity_pct": 73.9,
-          "outcome_occurred": false,
-          "focus_score": 9.0,
-          "opp_score": 37.0,
-          "pass_yards": 162.0,
-          "rush_yards": 120.0
-        },
-        {
-          "game_id": "2023_14_MIN_LV",
-          "label": "2023-12-10 LV vs MIN",
-          "similarity_pct": 73.7,
-          "outcome_occurred": false,
-          "focus_score": 0.0,
-          "opp_score": 3.0,
-          "pass_yards": 171.0,
-          "rush_yards": 56.0
+          "game_id": "2023_12_CLE_DEN",
+          "label": "2023-11-26 DEN vs CLE",
+          "similarity_pct": 74.5,
+          "outcome_occurred": true,
+          "focus_score": 29.0,
+          "opp_score": 12.0,
+          "pass_yards": 134.0,
+          "rush_yards": 169.0
         },
         {
           "game_id": "2025_13_MIN_SEA",
           "label": "2025-11-30 MIN vs SEA",
-          "similarity_pct": 73.4,
+          "similarity_pct": 74.2,
           "outcome_occurred": false,
           "focus_score": 0.0,
           "opp_score": 26.0,
           "pass_yards": 126.0,
           "rush_yards": 66.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 ATL vs SEA",
+          "similarity_pct": 73.9,
+          "outcome_occurred": true,
+          "focus_score": 9.0,
+          "opp_score": 37.0,
+          "pass_yards": 162.0,
+          "rush_yards": 120.0
         }
       ],
       "current_matches": [
@@ -2290,7 +2158,7 @@
       ],
       "recommended_poms": [],
       "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 30.4% of the time versus a 54.1% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "interpretation": "Across the closest historical analogs, this outcome occurred 63.0% of the time versus a 38.5% contextual baseline. The top-25 analog neighborhood averages 72.3% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
       "provenance": [
         {
           "source": "NFLVERSE_SCHEDULES",
@@ -2303,6 +2171,258 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "method": {
+        "similarity": "weighted mixed-feature Gower-like distance",
+        "neighborhood": "top 25 of top 50 historical analogs",
+        "raw_sample_gate": false,
+        "effective_sample_required": true
+      }
+    },
+    {
+      "signal_id": "ISPY-AF70DDC3D1D088A498",
+      "pattern_key": "ec4b7fe02218e486",
+      "status": "VALIDATED",
+      "direction": "CHALLENGE",
+      "league": "NFL",
+      "focus_team": "SEA",
+      "opponent": "PHI",
+      "title": "SEA — finishes at least 10% above its entering rushing-yard form",
+      "outcome_code": "RUSH_SURGE",
+      "outcome": "finishes at least 10% above its entering rushing-yard form",
+      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "high",
+          "value": 6.177220177977622,
+          "display": "6.18"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "high",
+          "value": 0.025812118207266133,
+          "display": "0.03"
+        },
+        {
+          "feature": "focus_pass_attempts_l5",
+          "label": "pass volume",
+          "direction": "low",
+          "value": 21.2,
+          "display": "21.2"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "focus_pass_allowed_l5",
+          "label": "pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        }
+      ],
+      "current_state": [
+        {
+          "feature": "focus_rush_yards_l5",
+          "label": "team rushing form",
+          "value": 145.0,
+          "display": "145.0 yds"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "value": 199.4,
+          "display": "199.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "value": 248.2,
+          "display": "248.20"
+        },
+        {
+          "feature": "opp_rush_yards_l5",
+          "label": "opponent rushing form",
+          "value": 90.8,
+          "display": "90.8 yds"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "value": 7.88,
+          "display": "7.88"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "postseason_pressure_proxy",
+          "label": "postseason-pressure proxy",
+          "value": 0.7209049773755656,
+          "display": "72%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
+        }
+      ],
+      "sample_size": 25,
+      "effective_sample_size": 24.6,
+      "mean_similarity_pct": 72.22,
+      "closest_similarity_pct": 75.62,
+      "observed_rate_pct": 14.8,
+      "baseline_rate_pct": 38.05,
+      "baseline_sample_size": 883,
+      "lift_pp": -23.25,
+      "stability_score": 1.0,
+      "neighborhoods": {
+        "5": {
+          "rate_pct": 17.8,
+          "lift_pp": -20.25,
+          "n": 5
+        },
+        "10": {
+          "rate_pct": 18.38,
+          "lift_pp": -19.67,
+          "n": 10
+        },
+        "25": {
+          "rate_pct": 14.8,
+          "lift_pp": -23.25,
+          "n": 25
+        },
+        "50": {
+          "rate_pct": 22.92,
+          "lift_pp": -15.13,
+          "n": 50
+        }
+      },
+      "analogs": [
+        {
+          "game_id": "2026_14_NYG_SEA",
+          "label": "2026-12-13 SEA vs NYG",
+          "similarity_pct": 75.6,
+          "outcome_occurred": false,
+          "focus_score": 38.0,
+          "opp_score": 10.0,
+          "pass_yards": 234.0,
+          "rush_yards": 136.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 SEA vs ATL",
+          "similarity_pct": 74.8,
+          "outcome_occurred": false,
+          "focus_score": 37.0,
+          "opp_score": 9.0,
+          "pass_yards": 249.0,
+          "rush_yards": 129.0
+        },
+        {
+          "game_id": "2022_05_SF_CAR",
+          "label": "2022-10-09 SF vs CAR",
+          "similarity_pct": 74.0,
+          "outcome_occurred": true,
+          "focus_score": 37.0,
+          "opp_score": 15.0,
+          "pass_yards": 253.0,
+          "rush_yards": 153.0
+        },
+        {
+          "game_id": "2025_12_SEA_TEN",
+          "label": "2025-11-23 SEA vs TEN",
+          "similarity_pct": 74.0,
+          "outcome_occurred": false,
+          "focus_score": 30.0,
+          "opp_score": 24.0,
+          "pass_yards": 244.0,
+          "rush_yards": 114.0
+        },
+        {
+          "game_id": "2025_13_MIN_SEA",
+          "label": "2025-11-30 SEA vs MIN",
+          "similarity_pct": 73.6,
+          "outcome_occurred": false,
+          "focus_score": 26.0,
+          "opp_score": 0.0,
+          "pass_yards": 128.0,
+          "rush_yards": 125.0
+        }
+      ],
+      "current_matches": [
+        {
+          "event_id": "2026_15_SEA_PHI",
+          "label": "Seattle Seahawks @ Philadelphia Eagles",
+          "focus_team": "SEA",
+          "opponent": "PHI"
+        }
+      ],
+      "recommended_poms": [],
+      "actionable_now": false,
+      "interpretation": "Across the closest historical analogs, this outcome occurred 14.8% of the time versus a 38.1% contextual baseline. The top-25 analog neighborhood averages 72.2% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "method": {
@@ -2437,8 +2557,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -2776,214 +2896,6 @@
       }
     },
     {
-      "signal_id": "ISPY-58B5C496A033BF3A8B",
-      "pattern_key": "f9e2d3029e80cebb",
-      "status": "VALIDATED",
-      "direction": "CHALLENGE",
-      "league": "NFL",
-      "focus_team": "SEA",
-      "opponent": "PHI",
-      "title": "SEA — finishes at least 10% above its entering rushing-attempt form",
-      "outcome_code": "RUSH_VOLUME_SURGE",
-      "outcome": "finishes at least 10% above its entering rushing-attempt form",
-      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "high",
-          "value": 6.177220177977622,
-          "display": "6.18"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "high",
-          "value": 0.025812118207266133,
-          "display": "0.03"
-        },
-        {
-          "feature": "focus_pass_attempts_l5",
-          "label": "pass volume",
-          "direction": "low",
-          "value": 21.2,
-          "display": "21.2"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        }
-      ],
-      "current_state": [
-        {
-          "feature": "focus_rush_yards_l5",
-          "label": "team rushing form",
-          "value": 145.0,
-          "display": "145.0 yds"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "value": 199.4,
-          "display": "199.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "value": 248.2,
-          "display": "248.20"
-        },
-        {
-          "feature": "opp_rush_yards_l5",
-          "label": "opponent rushing form",
-          "value": 90.8,
-          "display": "90.8 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "value": 7.88,
-          "display": "7.88"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "postseason_pressure_proxy",
-          "label": "postseason-pressure proxy",
-          "value": 0.7209049773755656,
-          "display": "72%"
-        }
-      ],
-      "sample_size": 25,
-      "effective_sample_size": 24.59,
-      "mean_similarity_pct": 72.09,
-      "closest_similarity_pct": 75.62,
-      "observed_rate_pct": 14.28,
-      "baseline_rate_pct": 36.81,
-      "baseline_sample_size": 883,
-      "lift_pp": -22.52,
-      "stability_score": 1.0,
-      "neighborhoods": {
-        "5": {
-          "rate_pct": 0.0,
-          "lift_pp": -36.81,
-          "n": 5
-        },
-        "10": {
-          "rate_pct": 9.18,
-          "lift_pp": -27.63,
-          "n": 10
-        },
-        "25": {
-          "rate_pct": 14.28,
-          "lift_pp": -22.52,
-          "n": 25
-        },
-        "50": {
-          "rate_pct": 18.67,
-          "lift_pp": -18.13,
-          "n": 50
-        }
-      },
-      "analogs": [
-        {
-          "game_id": "2026_14_NYG_SEA",
-          "label": "2026-12-13 SEA vs NYG",
-          "similarity_pct": 75.6,
-          "outcome_occurred": false,
-          "focus_score": 38.0,
-          "opp_score": 10.0,
-          "pass_yards": 234.0,
-          "rush_yards": 136.0
-        },
-        {
-          "game_id": "2025_16_BUF_CLE",
-          "label": "2025-12-21 BUF vs CLE",
-          "similarity_pct": 75.0,
-          "outcome_occurred": false,
-          "focus_score": 23.0,
-          "opp_score": 20.0,
-          "pass_yards": 130.0,
-          "rush_yards": 164.0
-        },
-        {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 SEA vs ATL",
-          "similarity_pct": 74.8,
-          "outcome_occurred": false,
-          "focus_score": 37.0,
-          "opp_score": 9.0,
-          "pass_yards": 249.0,
-          "rush_yards": 129.0
-        },
-        {
-          "game_id": "2022_05_SF_CAR",
-          "label": "2022-10-09 SF vs CAR",
-          "similarity_pct": 74.0,
-          "outcome_occurred": false,
-          "focus_score": 37.0,
-          "opp_score": 15.0,
-          "pass_yards": 253.0,
-          "rush_yards": 153.0
-        },
-        {
-          "game_id": "2025_12_SEA_TEN",
-          "label": "2025-11-23 SEA vs TEN",
-          "similarity_pct": 73.9,
-          "outcome_occurred": false,
-          "focus_score": 30.0,
-          "opp_score": 24.0,
-          "pass_yards": 244.0,
-          "rush_yards": 114.0
-        }
-      ],
-      "current_matches": [
-        {
-          "event_id": "2026_15_SEA_PHI",
-          "label": "Seattle Seahawks @ Philadelphia Eagles",
-          "focus_team": "SEA",
-          "opponent": "PHI"
-        }
-      ],
-      "recommended_poms": [],
-      "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 14.3% of the time versus a 36.8% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        }
-      ],
-      "method": {
-        "similarity": "weighted mixed-feature Gower-like distance",
-        "neighborhood": "top 25 of top 50 historical analogs",
-        "raw_sample_gate": false,
-        "effective_sample_required": true
-      }
-    },
-    {
       "signal_id": "ISPY-9BD9D263EB39B4C29B",
       "pattern_key": "f4305f1219b0e992",
       "status": "VALIDATED",
@@ -3108,8 +3020,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -3363,8 +3275,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -3826,8 +3738,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -4504,8 +4416,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -4752,8 +4664,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -5000,8 +4912,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -5248,8 +5160,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -5496,8 +5408,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -5594,6 +5506,254 @@
       "recommended_poms": [],
       "actionable_now": false,
       "interpretation": "Across the closest historical analogs, this outcome occurred 28.7% of the time versus a 48.1% contextual baseline. The top-25 analog neighborhood averages 74.1% similarity with effective sample 24.8. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "method": {
+        "similarity": "weighted mixed-feature Gower-like distance",
+        "neighborhood": "top 25 of top 50 historical analogs",
+        "raw_sample_gate": false,
+        "effective_sample_required": true
+      }
+    },
+    {
+      "signal_id": "ISPY-58B5C496A033BF3A8B",
+      "pattern_key": "f9e2d3029e80cebb",
+      "status": "VALIDATED",
+      "direction": "CHALLENGE",
+      "league": "NFL",
+      "focus_team": "SEA",
+      "opponent": "PHI",
+      "title": "SEA — finishes at least 10% above its entering rushing-attempt form",
+      "outcome_code": "RUSH_VOLUME_SURGE",
+      "outcome": "finishes at least 10% above its entering rushing-attempt form",
+      "cohort_definition": "Games most similar to this measured state: passing efficiency 6.18, rushing efficiency 0.03, pass volume 21.2, opponent front-seven activity proxy 8.08.",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "high",
+          "value": 6.177220177977622,
+          "display": "6.18"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "high",
+          "value": 0.025812118207266133,
+          "display": "0.03"
+        },
+        {
+          "feature": "focus_pass_attempts_l5",
+          "label": "pass volume",
+          "direction": "low",
+          "value": 21.2,
+          "display": "21.2"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "focus_pass_allowed_l5",
+          "label": "pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        }
+      ],
+      "current_state": [
+        {
+          "feature": "focus_rush_yards_l5",
+          "label": "team rushing form",
+          "value": 145.0,
+          "display": "145.0 yds"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "value": 199.4,
+          "display": "199.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "value": 248.2,
+          "display": "248.20"
+        },
+        {
+          "feature": "opp_rush_yards_l5",
+          "label": "opponent rushing form",
+          "value": 90.8,
+          "display": "90.8 yds"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "value": 7.88,
+          "display": "7.88"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "postseason_pressure_proxy",
+          "label": "postseason-pressure proxy",
+          "value": 0.7209049773755656,
+          "display": "72%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
+        }
+      ],
+      "sample_size": 25,
+      "effective_sample_size": 24.6,
+      "mean_similarity_pct": 72.22,
+      "closest_similarity_pct": 75.62,
+      "observed_rate_pct": 17.76,
+      "baseline_rate_pct": 36.81,
+      "baseline_sample_size": 883,
+      "lift_pp": -19.05,
+      "stability_score": 1.0,
+      "neighborhoods": {
+        "5": {
+          "rate_pct": 0.0,
+          "lift_pp": -36.81,
+          "n": 5
+        },
+        "10": {
+          "rate_pct": 9.09,
+          "lift_pp": -27.71,
+          "n": 10
+        },
+        "25": {
+          "rate_pct": 17.76,
+          "lift_pp": -19.05,
+          "n": 25
+        },
+        "50": {
+          "rate_pct": 19.02,
+          "lift_pp": -17.79,
+          "n": 50
+        }
+      },
+      "analogs": [
+        {
+          "game_id": "2026_14_NYG_SEA",
+          "label": "2026-12-13 SEA vs NYG",
+          "similarity_pct": 75.6,
+          "outcome_occurred": false,
+          "focus_score": 38.0,
+          "opp_score": 10.0,
+          "pass_yards": 234.0,
+          "rush_yards": 136.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 SEA vs ATL",
+          "similarity_pct": 74.8,
+          "outcome_occurred": false,
+          "focus_score": 37.0,
+          "opp_score": 9.0,
+          "pass_yards": 249.0,
+          "rush_yards": 129.0
+        },
+        {
+          "game_id": "2022_05_SF_CAR",
+          "label": "2022-10-09 SF vs CAR",
+          "similarity_pct": 74.0,
+          "outcome_occurred": false,
+          "focus_score": 37.0,
+          "opp_score": 15.0,
+          "pass_yards": 253.0,
+          "rush_yards": 153.0
+        },
+        {
+          "game_id": "2025_12_SEA_TEN",
+          "label": "2025-11-23 SEA vs TEN",
+          "similarity_pct": 74.0,
+          "outcome_occurred": false,
+          "focus_score": 30.0,
+          "opp_score": 24.0,
+          "pass_yards": 244.0,
+          "rush_yards": 114.0
+        },
+        {
+          "game_id": "2025_13_MIN_SEA",
+          "label": "2025-11-30 SEA vs MIN",
+          "similarity_pct": 73.6,
+          "outcome_occurred": false,
+          "focus_score": 26.0,
+          "opp_score": 0.0,
+          "pass_yards": 128.0,
+          "rush_yards": 125.0
+        }
+      ],
+      "current_matches": [
+        {
+          "event_id": "2026_15_SEA_PHI",
+          "label": "Seattle Seahawks @ Philadelphia Eagles",
+          "focus_team": "SEA",
+          "opponent": "PHI"
+        }
+      ],
+      "recommended_poms": [],
+      "actionable_now": false,
+      "interpretation": "Across the closest historical analogs, this outcome occurred 17.8% of the time versus a 36.8% contextual baseline. The top-25 analog neighborhood averages 72.2% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
       "provenance": [
         {
           "source": "NFLVERSE_SCHEDULES",
@@ -5744,8 +5904,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -5858,422 +6018,6 @@
         {
           "source": "OPEN_METEO",
           "detail": "current event-hour weather measurements"
-        }
-      ],
-      "method": {
-        "similarity": "weighted mixed-feature Gower-like distance",
-        "neighborhood": "top 25 of top 50 historical analogs",
-        "raw_sample_gate": false,
-        "effective_sample_required": true
-      }
-    },
-    {
-      "signal_id": "ISPY-670FBBD30DEEEA886D",
-      "pattern_key": "3a502b0c0430aa37",
-      "status": "VALIDATED",
-      "direction": "SUPPORT",
-      "league": "NFL",
-      "focus_team": "PHI",
-      "opponent": "SEA",
-      "title": "PHI — finishes at least 10% above its entering rushing-attempt form",
-      "outcome_code": "RUSH_VOLUME_SURGE",
-      "outcome": "finishes at least 10% above its entering rushing-attempt form",
-      "cohort_definition": "Games most similar to this measured state: passing efficiency -4.97, rushing efficiency -1.31, team passing form 182.4 yds, opponent pass-defense allowance 182.60.",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "low",
-          "value": -4.970995918734131,
-          "display": "-4.97"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "low",
-          "value": -1.311755281578878,
-          "display": "-1.31"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "direction": "low",
-          "value": 182.4,
-          "display": "182.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        }
-      ],
-      "current_state": [
-        {
-          "feature": "focus_rush_yards_l5",
-          "label": "team rushing form",
-          "value": 90.8,
-          "display": "90.8 yds"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "value": 182.4,
-          "display": "182.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "value": 182.6,
-          "display": "182.60"
-        },
-        {
-          "feature": "opp_rush_yards_l5",
-          "label": "opponent rushing form",
-          "value": 145.0,
-          "display": "145.0 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "value": 7.88,
-          "display": "7.88"
-        },
-        {
-          "feature": "postseason_pressure_proxy",
-          "label": "postseason-pressure proxy",
-          "value": 0.6524886877828054,
-          "display": "65%"
-        }
-      ],
-      "sample_size": 25,
-      "effective_sample_size": 24.58,
-      "mean_similarity_pct": 72.14,
-      "closest_similarity_pct": 76.82,
-      "observed_rate_pct": 57.1,
-      "baseline_rate_pct": 38.51,
-      "baseline_sample_size": 883,
-      "lift_pp": 18.59,
-      "stability_score": 1.0,
-      "neighborhoods": {
-        "5": {
-          "rate_pct": 43.34,
-          "lift_pp": 4.83,
-          "n": 5
-        },
-        "10": {
-          "rate_pct": 69.93,
-          "lift_pp": 31.43,
-          "n": 10
-        },
-        "25": {
-          "rate_pct": 57.1,
-          "lift_pp": 18.59,
-          "n": 25
-        },
-        "50": {
-          "rate_pct": 56.09,
-          "lift_pp": 17.58,
-          "n": 50
-        }
-      },
-      "analogs": [
-        {
-          "game_id": "2026_07_CLE_TEN",
-          "label": "2026-10-25 TEN vs CLE",
-          "similarity_pct": 76.8,
-          "outcome_occurred": true,
-          "focus_score": 24.0,
-          "opp_score": 27.0,
-          "pass_yards": 181.0,
-          "rush_yards": 141.0
-        },
-        {
-          "game_id": "2022_05_SF_CAR",
-          "label": "2022-10-09 CAR vs SF",
-          "similarity_pct": 75.8,
-          "outcome_occurred": false,
-          "focus_score": 15.0,
-          "opp_score": 37.0,
-          "pass_yards": 275.0,
-          "rush_yards": 64.0
-        },
-        {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 ATL vs SEA",
-          "similarity_pct": 73.9,
-          "outcome_occurred": true,
-          "focus_score": 9.0,
-          "opp_score": 37.0,
-          "pass_yards": 162.0,
-          "rush_yards": 120.0
-        },
-        {
-          "game_id": "2023_14_MIN_LV",
-          "label": "2023-12-10 LV vs MIN",
-          "similarity_pct": 73.7,
-          "outcome_occurred": false,
-          "focus_score": 0.0,
-          "opp_score": 3.0,
-          "pass_yards": 171.0,
-          "rush_yards": 56.0
-        },
-        {
-          "game_id": "2025_13_MIN_SEA",
-          "label": "2025-11-30 MIN vs SEA",
-          "similarity_pct": 73.4,
-          "outcome_occurred": false,
-          "focus_score": 0.0,
-          "opp_score": 26.0,
-          "pass_yards": 126.0,
-          "rush_yards": 66.0
-        }
-      ],
-      "current_matches": [
-        {
-          "event_id": "2026_15_SEA_PHI",
-          "label": "Seattle Seahawks @ Philadelphia Eagles",
-          "focus_team": "PHI",
-          "opponent": "SEA"
-        }
-      ],
-      "recommended_poms": [],
-      "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 57.1% of the time versus a 38.5% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        }
-      ],
-      "method": {
-        "similarity": "weighted mixed-feature Gower-like distance",
-        "neighborhood": "top 25 of top 50 historical analogs",
-        "raw_sample_gate": false,
-        "effective_sample_required": true
-      }
-    },
-    {
-      "signal_id": "ISPY-7AB4BFF4A8E2823466",
-      "pattern_key": "d67f99eaa52f9e8f",
-      "status": "VALIDATED",
-      "direction": "SUPPORT",
-      "league": "NFL",
-      "focus_team": "PHI",
-      "opponent": "SEA",
-      "title": "PHI — finishes at least 10% below its entering passing-yard form",
-      "outcome_code": "PASS_BELOW_FORM",
-      "outcome": "finishes at least 10% below its entering passing-yard form",
-      "cohort_definition": "Games most similar to this measured state: passing efficiency -4.97, rushing efficiency -1.31, team passing form 182.4 yds, opponent pass-defense allowance 182.60.",
-      "conditions": [
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "low",
-          "value": -4.970995918734131,
-          "display": "-4.97"
-        },
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "low",
-          "value": -1.311755281578878,
-          "display": "-1.31"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "direction": "low",
-          "value": 182.4,
-          "display": "182.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "direction": "low",
-          "value": 182.6,
-          "display": "182.60"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "direction": "high",
-          "value": 8.08,
-          "display": "8.08"
-        }
-      ],
-      "current_state": [
-        {
-          "feature": "focus_rush_yards_l5",
-          "label": "team rushing form",
-          "value": 90.8,
-          "display": "90.8 yds"
-        },
-        {
-          "feature": "focus_pass_yards_l5",
-          "label": "team passing form",
-          "value": 182.4,
-          "display": "182.4 yds"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "value": 182.6,
-          "display": "182.60"
-        },
-        {
-          "feature": "opp_rush_yards_l5",
-          "label": "opponent rushing form",
-          "value": 145.0,
-          "display": "145.0 yds"
-        },
-        {
-          "feature": "focus_front7_activity_l5",
-          "label": "front-seven activity proxy",
-          "value": 8.08,
-          "display": "8.08"
-        },
-        {
-          "feature": "opp_front7_activity_l5",
-          "label": "opponent front-seven activity proxy",
-          "value": 7.88,
-          "display": "7.88"
-        },
-        {
-          "feature": "postseason_pressure_proxy",
-          "label": "postseason-pressure proxy",
-          "value": 0.6524886877828054,
-          "display": "65%"
-        }
-      ],
-      "sample_size": 25,
-      "effective_sample_size": 24.58,
-      "mean_similarity_pct": 72.14,
-      "closest_similarity_pct": 76.82,
-      "observed_rate_pct": 56.05,
-      "baseline_rate_pct": 37.49,
-      "baseline_sample_size": 883,
-      "lift_pp": 18.57,
-      "stability_score": 1.0,
-      "neighborhoods": {
-        "5": {
-          "rate_pct": 56.73,
-          "lift_pp": 19.24,
-          "n": 5
-        },
-        "10": {
-          "rate_pct": 57.31,
-          "lift_pp": 19.83,
-          "n": 10
-        },
-        "25": {
-          "rate_pct": 56.05,
-          "lift_pp": 18.57,
-          "n": 25
-        },
-        "50": {
-          "rate_pct": 46.6,
-          "lift_pp": 9.11,
-          "n": 50
-        }
-      },
-      "analogs": [
-        {
-          "game_id": "2026_07_CLE_TEN",
-          "label": "2026-10-25 TEN vs CLE",
-          "similarity_pct": 76.8,
-          "outcome_occurred": false,
-          "focus_score": 24.0,
-          "opp_score": 27.0,
-          "pass_yards": 181.0,
-          "rush_yards": 141.0
-        },
-        {
-          "game_id": "2022_05_SF_CAR",
-          "label": "2022-10-09 CAR vs SF",
-          "similarity_pct": 75.8,
-          "outcome_occurred": false,
-          "focus_score": 15.0,
-          "opp_score": 37.0,
-          "pass_yards": 275.0,
-          "rush_yards": 64.0
-        },
-        {
-          "game_id": "2025_14_SEA_ATL",
-          "label": "2025-12-07 ATL vs SEA",
-          "similarity_pct": 73.9,
-          "outcome_occurred": true,
-          "focus_score": 9.0,
-          "opp_score": 37.0,
-          "pass_yards": 162.0,
-          "rush_yards": 120.0
-        },
-        {
-          "game_id": "2023_14_MIN_LV",
-          "label": "2023-12-10 LV vs MIN",
-          "similarity_pct": 73.7,
-          "outcome_occurred": true,
-          "focus_score": 0.0,
-          "opp_score": 3.0,
-          "pass_yards": 171.0,
-          "rush_yards": 56.0
-        },
-        {
-          "game_id": "2025_13_MIN_SEA",
-          "label": "2025-11-30 MIN vs SEA",
-          "similarity_pct": 73.4,
-          "outcome_occurred": true,
-          "focus_score": 0.0,
-          "opp_score": 26.0,
-          "pass_yards": 126.0,
-          "rush_yards": 66.0
-        }
-      ],
-      "current_matches": [
-        {
-          "event_id": "2026_15_SEA_PHI",
-          "label": "Seattle Seahawks @ Philadelphia Eagles",
-          "focus_team": "PHI",
-          "opponent": "SEA"
-        }
-      ],
-      "recommended_poms": [],
-      "actionable_now": false,
-      "interpretation": "Across the closest historical analogs, this outcome occurred 56.1% of the time versus a 37.5% contextual baseline. The top-25 analog neighborhood averages 72.1% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
         }
       ],
       "method": {
@@ -6408,8 +6152,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -6506,6 +6250,254 @@
       "recommended_poms": [],
       "actionable_now": false,
       "interpretation": "Across the closest historical analogs, this outcome occurred 19.0% of the time versus a 37.3% contextual baseline. The top-25 analog neighborhood averages 72.3% similarity with effective sample 24.7. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "method": {
+        "similarity": "weighted mixed-feature Gower-like distance",
+        "neighborhood": "top 25 of top 50 historical analogs",
+        "raw_sample_gate": false,
+        "effective_sample_required": true
+      }
+    },
+    {
+      "signal_id": "ISPY-7AB4BFF4A8E2823466",
+      "pattern_key": "d67f99eaa52f9e8f",
+      "status": "VALIDATED",
+      "direction": "SUPPORT",
+      "league": "NFL",
+      "focus_team": "PHI",
+      "opponent": "SEA",
+      "title": "PHI — finishes at least 10% below its entering passing-yard form",
+      "outcome_code": "PASS_BELOW_FORM",
+      "outcome": "finishes at least 10% below its entering passing-yard form",
+      "cohort_definition": "Games most similar to this measured state: passing efficiency -4.97, rushing efficiency -1.31, team passing form 182.4 yds, opponent pass-defense allowance 182.60.",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "low",
+          "value": -4.970995918734131,
+          "display": "-4.97"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "low",
+          "value": -1.311755281578878,
+          "display": "-1.31"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "direction": "low",
+          "value": 182.4,
+          "display": "182.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        }
+      ],
+      "current_state": [
+        {
+          "feature": "focus_rush_yards_l5",
+          "label": "team rushing form",
+          "value": 90.8,
+          "display": "90.8 yds"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "value": 182.4,
+          "display": "182.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "value": 182.6,
+          "display": "182.60"
+        },
+        {
+          "feature": "opp_rush_yards_l5",
+          "label": "opponent rushing form",
+          "value": 145.0,
+          "display": "145.0 yds"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "value": 7.88,
+          "display": "7.88"
+        },
+        {
+          "feature": "postseason_pressure_proxy",
+          "label": "postseason-pressure proxy",
+          "value": 0.6524886877828054,
+          "display": "65%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
+        }
+      ],
+      "sample_size": 25,
+      "effective_sample_size": 24.57,
+      "mean_similarity_pct": 72.31,
+      "closest_similarity_pct": 76.82,
+      "observed_rate_pct": 55.56,
+      "baseline_rate_pct": 37.49,
+      "baseline_sample_size": 883,
+      "lift_pp": 18.08,
+      "stability_score": 1.0,
+      "neighborhoods": {
+        "5": {
+          "rate_pct": 57.45,
+          "lift_pp": 19.96,
+          "n": 5
+        },
+        "10": {
+          "rate_pct": 57.93,
+          "lift_pp": 20.45,
+          "n": 10
+        },
+        "25": {
+          "rate_pct": 55.56,
+          "lift_pp": 18.08,
+          "n": 25
+        },
+        "50": {
+          "rate_pct": 46.42,
+          "lift_pp": 8.94,
+          "n": 50
+        }
+      },
+      "analogs": [
+        {
+          "game_id": "2026_07_CLE_TEN",
+          "label": "2026-10-25 TEN vs CLE",
+          "similarity_pct": 76.8,
+          "outcome_occurred": false,
+          "focus_score": 24.0,
+          "opp_score": 27.0,
+          "pass_yards": 181.0,
+          "rush_yards": 141.0
+        },
+        {
+          "game_id": "2022_05_SF_CAR",
+          "label": "2022-10-09 CAR vs SF",
+          "similarity_pct": 75.8,
+          "outcome_occurred": false,
+          "focus_score": 15.0,
+          "opp_score": 37.0,
+          "pass_yards": 275.0,
+          "rush_yards": 64.0
+        },
+        {
+          "game_id": "2023_12_CLE_DEN",
+          "label": "2023-11-26 DEN vs CLE",
+          "similarity_pct": 74.5,
+          "outcome_occurred": true,
+          "focus_score": 29.0,
+          "opp_score": 12.0,
+          "pass_yards": 134.0,
+          "rush_yards": 169.0
+        },
+        {
+          "game_id": "2025_13_MIN_SEA",
+          "label": "2025-11-30 MIN vs SEA",
+          "similarity_pct": 74.2,
+          "outcome_occurred": true,
+          "focus_score": 0.0,
+          "opp_score": 26.0,
+          "pass_yards": 126.0,
+          "rush_yards": 66.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 ATL vs SEA",
+          "similarity_pct": 73.9,
+          "outcome_occurred": true,
+          "focus_score": 9.0,
+          "opp_score": 37.0,
+          "pass_yards": 162.0,
+          "rush_yards": 120.0
+        }
+      ],
+      "current_matches": [
+        {
+          "event_id": "2026_15_SEA_PHI",
+          "label": "Seattle Seahawks @ Philadelphia Eagles",
+          "focus_team": "PHI",
+          "opponent": "SEA"
+        }
+      ],
+      "recommended_poms": [],
+      "actionable_now": false,
+      "interpretation": "Across the closest historical analogs, this outcome occurred 55.6% of the time versus a 37.5% contextual baseline. The top-25 analog neighborhood averages 72.3% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
       "provenance": [
         {
           "source": "NFLVERSE_SCHEDULES",
@@ -6864,8 +6856,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -7334,8 +7326,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -7582,8 +7574,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -7680,6 +7672,254 @@
       "recommended_poms": [],
       "actionable_now": false,
       "interpretation": "Across the closest historical analogs, this outcome occurred 56.3% of the time versus a 38.5% contextual baseline. The top-25 analog neighborhood averages 72.3% similarity with effective sample 24.7. This is an association in comparable game states, not proof that any single condition causes the outcome.",
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "method": {
+        "similarity": "weighted mixed-feature Gower-like distance",
+        "neighborhood": "top 25 of top 50 historical analogs",
+        "raw_sample_gate": false,
+        "effective_sample_required": true
+      }
+    },
+    {
+      "signal_id": "ISPY-ABFA24D67AA6916C10",
+      "pattern_key": "1b3a41666ad2329a",
+      "status": "VALIDATED",
+      "direction": "CHALLENGE",
+      "league": "NFL",
+      "focus_team": "PHI",
+      "opponent": "SEA",
+      "title": "PHI — wins the game",
+      "outcome_code": "WIN",
+      "outcome": "wins the game",
+      "cohort_definition": "Games most similar to this measured state: passing efficiency -4.97, rushing efficiency -1.31, team passing form 182.4 yds, opponent pass-defense allowance 182.60.",
+      "conditions": [
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "low",
+          "value": -4.970995918734131,
+          "display": "-4.97"
+        },
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "low",
+          "value": -1.311755281578878,
+          "display": "-1.31"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "direction": "low",
+          "value": 182.4,
+          "display": "182.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "direction": "low",
+          "value": 182.6,
+          "display": "182.60"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "direction": "high",
+          "value": 8.08,
+          "display": "8.08"
+        }
+      ],
+      "current_state": [
+        {
+          "feature": "focus_rush_yards_l5",
+          "label": "team rushing form",
+          "value": 90.8,
+          "display": "90.8 yds"
+        },
+        {
+          "feature": "focus_pass_yards_l5",
+          "label": "team passing form",
+          "value": 182.4,
+          "display": "182.4 yds"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "value": 182.6,
+          "display": "182.60"
+        },
+        {
+          "feature": "opp_rush_yards_l5",
+          "label": "opponent rushing form",
+          "value": 145.0,
+          "display": "145.0 yds"
+        },
+        {
+          "feature": "focus_front7_activity_l5",
+          "label": "front-seven activity proxy",
+          "value": 8.08,
+          "display": "8.08"
+        },
+        {
+          "feature": "opp_front7_activity_l5",
+          "label": "opponent front-seven activity proxy",
+          "value": 7.88,
+          "display": "7.88"
+        },
+        {
+          "feature": "postseason_pressure_proxy",
+          "label": "postseason-pressure proxy",
+          "value": 0.6524886877828054,
+          "display": "65%"
+        },
+        {
+          "feature": "temperature_f",
+          "label": "temperature",
+          "value": 40.0,
+          "display": "40°F"
+        },
+        {
+          "feature": "wind_mph",
+          "label": "wind",
+          "value": 4.3,
+          "display": "4.3 mph"
+        },
+        {
+          "feature": "rain_in",
+          "label": "rain",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_in",
+          "label": "precipitation",
+          "value": 0.0,
+          "display": "0.0 in"
+        },
+        {
+          "feature": "precipitation_probability",
+          "label": "precipitation probability",
+          "value": 0.0,
+          "display": "0.0%"
+        },
+        {
+          "feature": "wind_gust_mph",
+          "label": "wind gust",
+          "value": 7.4,
+          "display": "7.4 mph"
+        }
+      ],
+      "sample_size": 25,
+      "effective_sample_size": 24.57,
+      "mean_similarity_pct": 72.31,
+      "closest_similarity_pct": 76.82,
+      "observed_rate_pct": 37.48,
+      "baseline_rate_pct": 54.13,
+      "baseline_sample_size": 883,
+      "lift_pp": -16.65,
+      "stability_score": 1.0,
+      "neighborhoods": {
+        "5": {
+          "rate_pct": 18.53,
+          "lift_pp": -35.61,
+          "n": 5
+        },
+        "10": {
+          "rate_pct": 18.03,
+          "lift_pp": -36.1,
+          "n": 10
+        },
+        "25": {
+          "rate_pct": 37.48,
+          "lift_pp": -16.65,
+          "n": 25
+        },
+        "50": {
+          "rate_pct": 36.65,
+          "lift_pp": -17.49,
+          "n": 50
+        }
+      },
+      "analogs": [
+        {
+          "game_id": "2026_07_CLE_TEN",
+          "label": "2026-10-25 TEN vs CLE",
+          "similarity_pct": 76.8,
+          "outcome_occurred": false,
+          "focus_score": 24.0,
+          "opp_score": 27.0,
+          "pass_yards": 181.0,
+          "rush_yards": 141.0
+        },
+        {
+          "game_id": "2022_05_SF_CAR",
+          "label": "2022-10-09 CAR vs SF",
+          "similarity_pct": 75.8,
+          "outcome_occurred": false,
+          "focus_score": 15.0,
+          "opp_score": 37.0,
+          "pass_yards": 275.0,
+          "rush_yards": 64.0
+        },
+        {
+          "game_id": "2023_12_CLE_DEN",
+          "label": "2023-11-26 DEN vs CLE",
+          "similarity_pct": 74.5,
+          "outcome_occurred": true,
+          "focus_score": 29.0,
+          "opp_score": 12.0,
+          "pass_yards": 134.0,
+          "rush_yards": 169.0
+        },
+        {
+          "game_id": "2025_13_MIN_SEA",
+          "label": "2025-11-30 MIN vs SEA",
+          "similarity_pct": 74.2,
+          "outcome_occurred": false,
+          "focus_score": 0.0,
+          "opp_score": 26.0,
+          "pass_yards": 126.0,
+          "rush_yards": 66.0
+        },
+        {
+          "game_id": "2025_14_SEA_ATL",
+          "label": "2025-12-07 ATL vs SEA",
+          "similarity_pct": 73.9,
+          "outcome_occurred": false,
+          "focus_score": 9.0,
+          "opp_score": 37.0,
+          "pass_yards": 162.0,
+          "rush_yards": 120.0
+        }
+      ],
+      "current_matches": [
+        {
+          "event_id": "2026_15_SEA_PHI",
+          "label": "Seattle Seahawks @ Philadelphia Eagles",
+          "focus_team": "PHI",
+          "opponent": "SEA"
+        }
+      ],
+      "recommended_poms": [],
+      "actionable_now": false,
+      "interpretation": "Across the closest historical analogs, this outcome occurred 37.5% of the time versus a 54.1% contextual baseline. The top-25 analog neighborhood averages 72.3% similarity with effective sample 24.6. This is an association in comparable game states, not proof that any single condition causes the outcome.",
       "provenance": [
         {
           "source": "NFLVERSE_SCHEDULES",
@@ -7837,8 +8077,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 13.6,
-          "display": "13.6 mph"
+          "value": 12.1,
+          "display": "12.1 mph"
         }
       ],
       "sample_size": 25,
@@ -8085,8 +8325,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -8340,8 +8580,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
@@ -9018,8 +9258,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 12.8,
-          "display": "12.8 mph"
+          "value": 36.7,
+          "display": "36.7 mph"
         }
       ],
       "sample_size": 25,
@@ -9273,8 +9513,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -9743,8 +9983,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -10206,8 +10446,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -10454,8 +10694,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -10709,8 +10949,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
@@ -11172,8 +11412,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -11420,8 +11660,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 11.4,
-          "display": "11.4 mph"
+          "value": 10.5,
+          "display": "10.5 mph"
         }
       ],
       "sample_size": 25,
@@ -11675,8 +11915,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
@@ -12138,8 +12378,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 29.3,
-          "display": "29.3 mph"
+          "value": 24.8,
+          "display": "24.8 mph"
         }
       ],
       "sample_size": 25,
@@ -12386,8 +12626,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -12634,8 +12874,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -12889,8 +13129,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
@@ -13137,8 +13377,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -13815,8 +14055,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -14278,8 +14518,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 7.2,
-          "display": "7.2 mph"
+          "value": 4.3,
+          "display": "4.3 mph"
         }
       ],
       "sample_size": 25,
@@ -14741,8 +14981,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -14989,8 +15229,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 9.4,
-          "display": "9.4 mph"
+          "value": 7.2,
+          "display": "7.2 mph"
         }
       ],
       "sample_size": 25,
@@ -15244,8 +15484,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
@@ -15499,8 +15739,8 @@
         {
           "feature": "wind_gust_mph",
           "label": "wind gust",
-          "value": 8.1,
-          "display": "8.1 mph"
+          "value": 10.1,
+          "display": "10.1 mph"
         }
       ],
       "sample_size": 25,
