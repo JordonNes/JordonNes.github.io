@@ -1,6 +1,6 @@
 {
   "schemaVersion": "0.2",
-  "generatedAt": "2026-12-17T22:52:29.097Z",
+  "generatedAt": "2026-12-18T02:25:49.080Z",
   "engine": {
     "name": "RICHFISH Condition Engine",
     "version": "0.2.2",
@@ -10,15 +10,15 @@
   },
   "sourceStatus": {
     "noaaAvailable": true,
-    "noaaGeneratedAt": "2026-12-17T22:50:56.092Z",
+    "noaaGeneratedAt": "2026-12-18T02:25:07.381Z",
     "usgsAvailable": true,
-    "usgsGeneratedAt": "2026-12-17T22:51:08.286Z",
-    "sfbofsAvailable": false,
-    "sfbofsGeneratedAt": null,
-    "sfbofsModelCycle": null,
-    "sfbofsModelFreshness": null,
-    "sfbofsForecastHorizonStatus": null,
-    "sfbofsMaxForecastHour": null
+    "usgsGeneratedAt": "2026-12-18T02:25:16.998Z",
+    "sfbofsAvailable": true,
+    "sfbofsGeneratedAt": "2026-12-18T02:25:45.820375+00:00",
+    "sfbofsModelCycle": "2026-12-17T21:00:00+00:00",
+    "sfbofsModelFreshness": "fresh",
+    "sfbofsForecastHorizonStatus": "complete",
+    "sfbofsMaxForecastHour": 48
   },
   "spots": {
     "point-pinole": {
@@ -33,63 +33,272 @@
       "observations": {
         "noaaStationId": "9414863",
         "noaaStationName": "Richmond, CA",
-        "waterLevelFt": 3.271,
+        "waterLevelFt": 4.751,
         "waterTemperatureF": 57.9,
         "salinityPsu": null,
-        "windMph": 7.39,
-        "windDirection": "NNW",
-        "windDegreesFrom": 332,
+        "windMph": 2.53,
+        "windDirection": "NW",
+        "windDegreesFrom": 306,
         "tide": {
-          "trend": "rising",
-          "nextTurnType": "high",
-          "nextTurnAt": "2026-12-17 17:54",
-          "minutesToTurn": 182,
-          "phaseFraction": 0.435
+          "trend": "falling",
+          "nextTurnType": "low",
+          "nextTurnAt": "2026-12-17 23:35",
+          "minutesToTurn": 310,
+          "phaseFraction": 0.091
         },
         "freshwater": {
           "stationId": "USGS-11447650",
-          "value": 8650,
+          "value": 11200,
           "unit": "ft^3/s",
-          "observedAt": "2026-12-17T22:15:00+00:00",
+          "observedAt": "2026-12-18T01:15:00+00:00",
           "freshnessStatus": "fresh",
-          "ageMinutes": 36,
+          "ageMinutes": 70,
           "baseline31dMean": null,
           "ratioTo31dMean": null,
           "approvalStatus": "Provisional",
           "qualifier": null
         },
-        "current": null,
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null
+        "current": {
+          "eastwardMps": 0.06233,
+          "northwardMps": -0.06922,
+          "speedMps": 0.09315,
+          "speedKnots": 0.181,
+          "speedMph": 0.208,
+          "towardDegreesTrue": 138,
+          "towardCardinal": "SE",
+          "directionReference": "true-north",
+          "cellConsistency": "same-horizontal-cell",
+          "rotationApplied": false,
+          "gridAngleRadians": null,
+          "eastCell": {
+            "value": 0.06233178824186325,
+            "lat": 38.0071907043457,
+            "lon": -122.35026550292969,
+            "distanceKm": 0.829,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 56010
+            }
+          },
+          "northCell": {
+            "value": -0.06921903043985367,
+            "lat": 38.0071907043457,
+            "lon": -122.35026550292969,
+            "distanceKm": 0.829,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 56010
+            }
+          },
+          "localShear": {
+            "available": true,
+            "radiusKm": 1.5,
+            "sampleCount": 32,
+            "p90VelocityGradientMpsPerKm": 0.2681,
+            "medianVelocityGradientMpsPerKm": 0.1084,
+            "p90DirectionDifferenceDegrees": 155.9,
+            "speedRangeKnots": 0.201,
+            "localShearIndex": 93,
+            "category": "very-high",
+            "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+          },
+          "validTime": "2026-12-18T02:00:00+00:00",
+          "forecastHour": 5,
+          "dataset": "sfbofs.t21z.20261217.fields.f005.nc",
+          "modelCycle": "2026-12-17T21:00:00+00:00",
+          "modelFreshness": "fresh",
+          "trend": {
+            "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+            "deltaKnots": 0.043,
+            "direction": "steady"
+          },
+          "forecastSeries": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "forecastHour": 5,
+              "requestedLeadHours": 0,
+              "speedKnots": 0.181,
+              "speedMph": 0.208,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 93,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.2681
+              }
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "forecastHour": 8,
+              "requestedLeadHours": 3,
+              "speedKnots": 0.316,
+              "speedMph": 0.364,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 99,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.2975
+              }
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "forecastHour": 11,
+              "requestedLeadHours": 6,
+              "speedKnots": 0.224,
+              "speedMph": 0.258,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 75,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.1925
+              }
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "forecastHour": 17,
+              "requestedLeadHours": 12,
+              "speedKnots": 0.279,
+              "speedMph": 0.322,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 100,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.4018
+              }
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "forecastHour": 29,
+              "requestedLeadHours": 24,
+              "speedKnots": 0.223,
+              "speedMph": 0.256,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 100,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.3195
+              }
+            },
+            {
+              "validTime": "2026-12-19T14:00:00+00:00",
+              "forecastHour": 41,
+              "requestedLeadHours": 36,
+              "speedKnots": 0.292,
+              "speedMph": 0.336,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 100,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.4027
+              }
+            },
+            {
+              "validTime": "2026-12-19T21:00:00+00:00",
+              "forecastHour": 48,
+              "requestedLeadHours": 48,
+              "speedKnots": 0.654,
+              "speedMph": 0.753,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 100,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.6151
+              }
+            }
+          ]
+        },
+        "currentStrength": {
+          "index": 6,
+          "category": "light",
+          "speedKnots": 0.181
+        },
+        "currentShear": {
+          "index": 93,
+          "category": "very-high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.2681,
+          "p90DirectionDifferenceDegrees": 155.9,
+          "speedRangeKnots": 0.201,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 0.1,
+          "category": "low",
+          "windDegreesFrom": 306,
+          "windTowardDegreesTrue": 126,
+          "currentTowardDegreesTrue": 138,
+          "angularDifferenceDegrees": 12,
+          "relationship": "following"
+        }
       },
       "operational": {
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null,
-        "currentTrend": null
+        "currentStrength": {
+          "index": 6,
+          "category": "light",
+          "speedKnots": 0.181
+        },
+        "currentShear": {
+          "index": 93,
+          "category": "very-high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.2681,
+          "p90DirectionDifferenceDegrees": 155.9,
+          "speedRangeKnots": 0.201,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 0.1,
+          "category": "low",
+          "windDegreesFrom": 306,
+          "windTowardDegreesTrue": 126,
+          "currentTowardDegreesTrue": 138,
+          "angularDifferenceDegrees": 12,
+          "relationship": "following"
+        },
+        "currentTrend": {
+          "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+          "deltaKnots": 0.043,
+          "direction": "steady"
+        }
       },
       "species": {
         "striped-bass": {
           "siteFit": 82,
-          "conditionFit": 92.4,
-          "dataConfidence": 70.5,
-          "recommendationScore": 75.9,
-          "availableFactorWeight": 0.65,
+          "conditionFit": 56.4,
+          "dataConfidence": 84.5,
+          "recommendationScore": 67.3,
+          "availableFactorWeight": 0.85,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 97.9,
+              "value": "falling",
+              "score": 28.2,
               "weight": 0.2,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -110,7 +319,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -124,11 +333,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -137,13 +346,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.181,
+              "score": 8.9,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.181,
+                "speedMph": 0.208,
+                "towardDegreesTrue": 138,
+                "towardCardinal": "SE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.043,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 6,
+                  "category": "light",
+                  "speedKnots": 0.181
+                },
+                "currentShear": {
+                  "index": 93,
+                  "category": "very-high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.2681,
+                  "p90DirectionDifferenceDegrees": 155.9,
+                  "speedRangeKnots": 0.201,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 138,
+                  "angularDifferenceDegrees": 12,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.06233178824186325,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                },
+                "northCell": {
+                  "value": -0.06921903043985367,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.316,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 47.4,
+              "shearIndex": 99,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "hoursAhead": 11.6,
+              "speedKnots": 0.279,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "currentFit": 36.9,
+              "shearIndex": 100,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "hoursAhead": 5.6,
+              "speedKnots": 0.224,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 21.1,
+              "shearIndex": 75,
+              "shearCategory": "very-high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -151,24 +452,24 @@
         },
         "california-halibut": {
           "siteFit": 69,
-          "conditionFit": 86.2,
-          "dataConfidence": 63.5,
-          "recommendationScore": 67,
-          "availableFactorWeight": 0.55,
+          "conditionFit": 79.5,
+          "dataConfidence": 77.5,
+          "recommendationScore": 68.4,
+          "availableFactorWeight": 0.75,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 49.4,
+              "value": "falling",
+              "score": 43.4,
               "weight": 0.15,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -189,7 +490,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed wind",
@@ -203,11 +504,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -216,13 +517,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.181,
+              "score": 65.5,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.181,
+                "speedMph": 0.208,
+                "towardDegreesTrue": 138,
+                "towardCardinal": "SE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.043,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 6,
+                  "category": "light",
+                  "speedKnots": 0.181
+                },
+                "currentShear": {
+                  "index": 93,
+                  "category": "very-high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.2681,
+                  "p90DirectionDifferenceDegrees": 155.9,
+                  "speedRangeKnots": 0.201,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 138,
+                  "angularDifferenceDegrees": 12,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.06233178824186325,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                },
+                "northCell": {
+                  "value": -0.06921903043985367,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "hoursAhead": 11.6,
+              "speedKnots": 0.279,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "currentFit": 100,
+              "shearIndex": 100,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.316,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 100,
+              "shearIndex": 99,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "hoursAhead": 5.6,
+              "speedKnots": 0.224,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 87,
+              "shearIndex": 75,
+              "shearCategory": "very-high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -230,24 +623,24 @@
         },
         "starry-flounder": {
           "siteFit": 64,
-          "conditionFit": 75.5,
-          "dataConfidence": 67,
-          "recommendationScore": 62.9,
-          "availableFactorWeight": 0.6,
+          "conditionFit": 94.4,
+          "dataConfidence": 77.5,
+          "recommendationScore": 71.4,
+          "availableFactorWeight": 0.75,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 2.1,
+              "value": "falling",
+              "score": 71.8,
               "weight": 0.15,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -268,7 +661,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed wind",
@@ -282,11 +675,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -295,13 +688,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.181,
+              "score": 100,
               "weight": 0.15,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.181,
+                "speedMph": 0.208,
+                "towardDegreesTrue": 138,
+                "towardCardinal": "SE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.043,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 6,
+                  "category": "light",
+                  "speedKnots": 0.181
+                },
+                "currentShear": {
+                  "index": 93,
+                  "category": "very-high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.2681,
+                  "p90DirectionDifferenceDegrees": 155.9,
+                  "speedRangeKnots": 0.201,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 138,
+                  "angularDifferenceDegrees": 12,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.06233178824186325,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                },
+                "northCell": {
+                  "value": -0.06921903043985367,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "hoursAhead": 11.6,
+              "speedKnots": 0.279,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "currentFit": 100,
+              "shearIndex": 100,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.223,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "currentFit": 100,
+              "shearIndex": 100,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.316,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 100,
+              "shearIndex": 99,
+              "shearCategory": "very-high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -309,24 +794,24 @@
         },
         "white-sturgeon": {
           "siteFit": 48,
-          "conditionFit": 92.3,
-          "dataConfidence": 70.5,
-          "recommendationScore": 62.6,
-          "availableFactorWeight": 0.65,
+          "conditionFit": 62.4,
+          "dataConfidence": 84.5,
+          "recommendationScore": 53.8,
+          "availableFactorWeight": 0.85,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 97.9,
+              "value": "falling",
+              "score": 28.2,
               "weight": 0.25,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -347,7 +832,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -361,11 +846,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -374,13 +859,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.181,
+              "score": 52.4,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.181,
+                "speedMph": 0.208,
+                "towardDegreesTrue": 138,
+                "towardCardinal": "SE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.043,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 6,
+                  "category": "light",
+                  "speedKnots": 0.181
+                },
+                "currentShear": {
+                  "index": 93,
+                  "category": "very-high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.2681,
+                  "p90DirectionDifferenceDegrees": 155.9,
+                  "speedRangeKnots": 0.201,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 138,
+                  "angularDifferenceDegrees": 12,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.06233178824186325,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                },
+                "northCell": {
+                  "value": -0.06921903043985367,
+                  "lat": 38.0071907043457,
+                  "lon": -122.35026550292969,
+                  "distanceKm": 0.829,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 56010
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.316,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 100,
+              "shearIndex": 99,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "hoursAhead": 11.6,
+              "speedKnots": 0.279,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "currentFit": 91.6,
+              "shearIndex": 100,
+              "shearCategory": "very-high"
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "hoursAhead": 5.6,
+              "speedKnots": 0.224,
+              "towardDegreesTrue": 318,
+              "towardCardinal": "NW",
+              "currentFit": 69.6,
+              "shearIndex": 75,
+              "shearCategory": "very-high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -400,63 +977,272 @@
       "observations": {
         "noaaStationId": "9415102",
         "noaaStationName": "Martinez-Amorco Pier, CA",
-        "waterLevelFt": 2.1,
+        "waterLevelFt": 3.911,
         "waterTemperatureF": null,
         "salinityPsu": null,
-        "windMph": 3.89,
-        "windDirection": "NNE",
-        "windDegreesFrom": 27,
+        "windMph": 1.17,
+        "windDirection": "SE",
+        "windDegreesFrom": 142,
         "tide": {
           "trend": "rising",
           "nextTurnType": "high",
           "nextTurnAt": "2026-12-17 19:36",
-          "minutesToTurn": 284,
-          "phaseFraction": 0.126
+          "minutesToTurn": 71,
+          "phaseFraction": 0.782
         },
         "freshwater": {
           "stationId": "USGS-11447650",
-          "value": 8650,
+          "value": 11200,
           "unit": "ft^3/s",
-          "observedAt": "2026-12-17T22:15:00+00:00",
+          "observedAt": "2026-12-18T01:15:00+00:00",
           "freshnessStatus": "fresh",
-          "ageMinutes": 36,
+          "ageMinutes": 70,
           "baseline31dMean": null,
           "ratioTo31dMean": null,
           "approvalStatus": "Provisional",
           "qualifier": null
         },
-        "current": null,
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null
+        "current": {
+          "eastwardMps": 0.47483,
+          "northwardMps": -0.05565,
+          "speedMps": 0.47808,
+          "speedKnots": 0.929,
+          "speedMph": 1.069,
+          "towardDegreesTrue": 96.7,
+          "towardCardinal": "E",
+          "directionReference": "true-north",
+          "cellConsistency": "same-horizontal-cell",
+          "rotationApplied": false,
+          "gridAngleRadians": null,
+          "eastCell": {
+            "value": 0.47482797503471375,
+            "lat": 38.05671310424805,
+            "lon": -122.22621154785156,
+            "distanceKm": 0.453,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 79800
+            }
+          },
+          "northCell": {
+            "value": -0.055648475885391235,
+            "lat": 38.05671310424805,
+            "lon": -122.22621154785156,
+            "distanceKm": 0.453,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 79800
+            }
+          },
+          "localShear": {
+            "available": true,
+            "radiusKm": 1.5,
+            "sampleCount": 32,
+            "p90VelocityGradientMpsPerKm": 0.8506,
+            "medianVelocityGradientMpsPerKm": 0.6298,
+            "p90DirectionDifferenceDegrees": 9.3,
+            "speedRangeKnots": 1.018,
+            "localShearIndex": 73,
+            "category": "high",
+            "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+          },
+          "validTime": "2026-12-18T02:00:00+00:00",
+          "forecastHour": 5,
+          "dataset": "sfbofs.t21z.20261217.fields.f005.nc",
+          "modelCycle": "2026-12-17T21:00:00+00:00",
+          "modelFreshness": "fresh",
+          "trend": {
+            "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+            "deltaKnots": -0.534,
+            "direction": "weakening"
+          },
+          "forecastSeries": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "forecastHour": 5,
+              "requestedLeadHours": 0,
+              "speedKnots": 0.929,
+              "speedMph": 1.069,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.8506
+              }
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "forecastHour": 8,
+              "requestedLeadHours": 3,
+              "speedKnots": 0.305,
+              "speedMph": 0.351,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.4415
+              }
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "forecastHour": 11,
+              "requestedLeadHours": 6,
+              "speedKnots": 0.395,
+              "speedMph": 0.455,
+              "towardDegreesTrue": 276.7,
+              "towardCardinal": "W",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 1.06
+              }
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "forecastHour": 17,
+              "requestedLeadHours": 12,
+              "speedKnots": 1.262,
+              "speedMph": 1.452,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 1.1883
+              }
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "forecastHour": 29,
+              "requestedLeadHours": 24,
+              "speedKnots": 0.716,
+              "speedMph": 0.824,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 74,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.5937
+              }
+            },
+            {
+              "validTime": "2026-12-19T14:00:00+00:00",
+              "forecastHour": 41,
+              "requestedLeadHours": 36,
+              "speedKnots": 1.216,
+              "speedMph": 1.399,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 1.1266
+              }
+            },
+            {
+              "validTime": "2026-12-19T21:00:00+00:00",
+              "forecastHour": 48,
+              "requestedLeadHours": 48,
+              "speedKnots": 0.68,
+              "speedMph": 0.783,
+              "towardDegreesTrue": 276.7,
+              "towardCardinal": "W",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 1.7108
+              }
+            }
+          ]
+        },
+        "currentStrength": {
+          "index": 31,
+          "category": "moderate",
+          "speedKnots": 0.929
+        },
+        "currentShear": {
+          "index": 73,
+          "category": "high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.8506,
+          "p90DirectionDifferenceDegrees": 9.3,
+          "speedRangeKnots": 1.018,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 2.2,
+          "category": "low",
+          "windDegreesFrom": 142,
+          "windTowardDegreesTrue": 322,
+          "currentTowardDegreesTrue": 96.7,
+          "angularDifferenceDegrees": 134.7,
+          "relationship": "crossing"
+        }
       },
       "operational": {
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null,
-        "currentTrend": null
+        "currentStrength": {
+          "index": 31,
+          "category": "moderate",
+          "speedKnots": 0.929
+        },
+        "currentShear": {
+          "index": 73,
+          "category": "high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.8506,
+          "p90DirectionDifferenceDegrees": 9.3,
+          "speedRangeKnots": 1.018,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 2.2,
+          "category": "low",
+          "windDegreesFrom": 142,
+          "windTowardDegreesTrue": 322,
+          "currentTowardDegreesTrue": 96.7,
+          "angularDifferenceDegrees": 134.7,
+          "relationship": "crossing"
+        },
+        "currentTrend": {
+          "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+          "deltaKnots": -0.534,
+          "direction": "weakening"
+        }
       },
       "species": {
         "striped-bass": {
           "siteFit": 85,
-          "conditionFit": 62.7,
-          "dataConfidence": 56.5,
-          "recommendationScore": 64.1,
-          "availableFactorWeight": 0.45,
+          "conditionFit": 81.8,
+          "dataConfidence": 70.5,
+          "recommendationScore": 73.7,
+          "availableFactorWeight": 0.65,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
               "value": "rising",
-              "score": 38.6,
+              "score": 63.3,
               "weight": 0.2,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
                 "trend": "rising",
                 "nextTurnType": "high",
                 "nextTurnAt": "2026-12-17 19:36",
-                "minutesToTurn": 284,
-                "phaseFraction": 0.126
+                "minutesToTurn": 71,
+                "phaseFraction": 0.782
               }
             },
             {
@@ -477,7 +1263,7 @@
             },
             {
               "id": "wind",
-              "value": 3.89,
+              "value": 1.17,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -491,11 +1277,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -504,13 +1290,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.929,
+              "score": 100,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.929,
+                "speedMph": 1.069,
+                "towardDegreesTrue": 96.7,
+                "towardCardinal": "E",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.534,
+                  "direction": "weakening"
+                },
+                "currentStrength": {
+                  "index": 31,
+                  "category": "moderate",
+                  "speedKnots": 0.929
+                },
+                "currentShear": {
+                  "index": 73,
+                  "category": "high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.8506,
+                  "p90DirectionDifferenceDegrees": 9.3,
+                  "speedRangeKnots": 1.018,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 2.2,
+                  "category": "low",
+                  "windDegreesFrom": 142,
+                  "windTowardDegreesTrue": 322,
+                  "currentTowardDegreesTrue": 96.7,
+                  "angularDifferenceDegrees": 134.7,
+                  "relationship": "crossing"
+                },
+                "eastCell": {
+                  "value": 0.47482797503471375,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                },
+                "northCell": {
+                  "value": -0.055648475885391235,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.716,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 74,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.929,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "hoursAhead": 11.6,
+              "speedKnots": 1.262,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -518,24 +1396,24 @@
         },
         "starry-flounder": {
           "siteFit": 70,
-          "conditionFit": 80.7,
-          "dataConfidence": 46,
-          "recommendationScore": 61.4,
-          "availableFactorWeight": 0.3,
+          "conditionFit": 78.9,
+          "dataConfidence": 56.5,
+          "recommendationScore": 63.6,
+          "availableFactorWeight": 0.45,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
               "value": "rising",
-              "score": 61.4,
+              "score": 36.7,
               "weight": 0.15,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
                 "trend": "rising",
                 "nextTurnType": "high",
                 "nextTurnAt": "2026-12-17 19:36",
-                "minutesToTurn": 284,
-                "phaseFraction": 0.126
+                "minutesToTurn": 71,
+                "phaseFraction": 0.782
               }
             },
             {
@@ -556,7 +1434,7 @@
             },
             {
               "id": "wind",
-              "value": 3.89,
+              "value": 1.17,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed wind",
@@ -570,11 +1448,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -583,13 +1461,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.929,
+              "score": 100,
               "weight": 0.15,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.929,
+                "speedMph": 1.069,
+                "towardDegreesTrue": 96.7,
+                "towardCardinal": "E",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.534,
+                  "direction": "weakening"
+                },
+                "currentStrength": {
+                  "index": 31,
+                  "category": "moderate",
+                  "speedKnots": 0.929
+                },
+                "currentShear": {
+                  "index": 73,
+                  "category": "high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.8506,
+                  "p90DirectionDifferenceDegrees": 9.3,
+                  "speedRangeKnots": 1.018,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 2.2,
+                  "category": "low",
+                  "windDegreesFrom": 142,
+                  "windTowardDegreesTrue": 322,
+                  "currentTowardDegreesTrue": 96.7,
+                  "angularDifferenceDegrees": 134.7,
+                  "relationship": "crossing"
+                },
+                "eastCell": {
+                  "value": 0.47482797503471375,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                },
+                "northCell": {
+                  "value": -0.055648475885391235,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.716,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 74,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.929,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.305,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -597,24 +1567,24 @@
         },
         "white-sturgeon": {
           "siteFit": 55,
-          "conditionFit": 60.3,
-          "dataConfidence": 60,
-          "recommendationScore": 54.4,
-          "availableFactorWeight": 0.5,
+          "conditionFit": 80.5,
+          "dataConfidence": 74,
+          "recommendationScore": 62.2,
+          "availableFactorWeight": 0.7,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
               "value": "rising",
-              "score": 38.6,
+              "score": 63.3,
               "weight": 0.25,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
                 "trend": "rising",
                 "nextTurnType": "high",
                 "nextTurnAt": "2026-12-17 19:36",
-                "minutesToTurn": 284,
-                "phaseFraction": 0.126
+                "minutesToTurn": 71,
+                "phaseFraction": 0.782
               }
             },
             {
@@ -635,7 +1605,7 @@
             },
             {
               "id": "wind",
-              "value": 3.89,
+              "value": 1.17,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -649,11 +1619,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -662,13 +1632,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.929,
+              "score": 100,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.929,
+                "speedMph": 1.069,
+                "towardDegreesTrue": 96.7,
+                "towardCardinal": "E",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.534,
+                  "direction": "weakening"
+                },
+                "currentStrength": {
+                  "index": 31,
+                  "category": "moderate",
+                  "speedKnots": 0.929
+                },
+                "currentShear": {
+                  "index": 73,
+                  "category": "high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.8506,
+                  "p90DirectionDifferenceDegrees": 9.3,
+                  "speedRangeKnots": 1.018,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 2.2,
+                  "category": "low",
+                  "windDegreesFrom": 142,
+                  "windTowardDegreesTrue": 322,
+                  "currentTowardDegreesTrue": 96.7,
+                  "angularDifferenceDegrees": 134.7,
+                  "relationship": "crossing"
+                },
+                "eastCell": {
+                  "value": 0.47482797503471375,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                },
+                "northCell": {
+                  "value": -0.055648475885391235,
+                  "lat": 38.05671310424805,
+                  "lon": -122.22621154785156,
+                  "distanceKm": 0.453,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 79800
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.716,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 74,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.929,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.305,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -688,63 +1750,272 @@
       "observations": {
         "noaaStationId": "9414863",
         "noaaStationName": "Richmond, CA",
-        "waterLevelFt": 3.271,
+        "waterLevelFt": 4.751,
         "waterTemperatureF": 57.9,
         "salinityPsu": null,
-        "windMph": 7.39,
-        "windDirection": "NNW",
-        "windDegreesFrom": 332,
+        "windMph": 2.53,
+        "windDirection": "NW",
+        "windDegreesFrom": 306,
         "tide": {
-          "trend": "rising",
-          "nextTurnType": "high",
-          "nextTurnAt": "2026-12-17 17:54",
-          "minutesToTurn": 182,
-          "phaseFraction": 0.435
+          "trend": "falling",
+          "nextTurnType": "low",
+          "nextTurnAt": "2026-12-17 23:35",
+          "minutesToTurn": 310,
+          "phaseFraction": 0.091
         },
         "freshwater": {
           "stationId": "USGS-11447650",
-          "value": 8650,
+          "value": 11200,
           "unit": "ft^3/s",
-          "observedAt": "2026-12-17T22:15:00+00:00",
+          "observedAt": "2026-12-18T01:15:00+00:00",
           "freshnessStatus": "fresh",
-          "ageMinutes": 36,
+          "ageMinutes": 70,
           "baseline31dMean": null,
           "ratioTo31dMean": null,
           "approvalStatus": "Provisional",
           "qualifier": null
         },
-        "current": null,
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null
+        "current": {
+          "eastwardMps": 0.00835,
+          "northwardMps": -0.01782,
+          "speedMps": 0.01968,
+          "speedKnots": 0.038,
+          "speedMph": 0.044,
+          "towardDegreesTrue": 154.9,
+          "towardCardinal": "SSE",
+          "directionReference": "true-north",
+          "cellConsistency": "same-horizontal-cell",
+          "rotationApplied": false,
+          "gridAngleRadians": null,
+          "eastCell": {
+            "value": 0.008348515257239342,
+            "lat": 37.91998291015625,
+            "lon": -122.36683654785156,
+            "distanceKm": 0.093,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 39681
+            }
+          },
+          "northCell": {
+            "value": -0.01781819760799408,
+            "lat": 37.91998291015625,
+            "lon": -122.36683654785156,
+            "distanceKm": 0.093,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 39681
+            }
+          },
+          "localShear": {
+            "available": true,
+            "radiusKm": 1.5,
+            "sampleCount": 32,
+            "p90VelocityGradientMpsPerKm": 0.0803,
+            "medianVelocityGradientMpsPerKm": 0.0226,
+            "p90DirectionDifferenceDegrees": 112.2,
+            "speedRangeKnots": 0.055,
+            "localShearIndex": 49,
+            "category": "moderate",
+            "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+          },
+          "validTime": "2026-12-18T02:00:00+00:00",
+          "forecastHour": 5,
+          "dataset": "sfbofs.t21z.20261217.fields.f005.nc",
+          "modelCycle": "2026-12-17T21:00:00+00:00",
+          "modelFreshness": "fresh",
+          "trend": {
+            "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+            "deltaKnots": -0.015,
+            "direction": "steady"
+          },
+          "forecastSeries": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "forecastHour": 5,
+              "requestedLeadHours": 0,
+              "speedKnots": 0.038,
+              "speedMph": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 49,
+                "category": "moderate",
+                "p90VelocityGradientMpsPerKm": 0.0803
+              }
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "forecastHour": 8,
+              "requestedLeadHours": 3,
+              "speedKnots": 0.044,
+              "speedMph": 0.051,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 53,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.0978
+              }
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "forecastHour": 11,
+              "requestedLeadHours": 6,
+              "speedKnots": 0.023,
+              "speedMph": 0.026,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 42,
+                "category": "moderate",
+                "p90VelocityGradientMpsPerKm": 0.0515
+              }
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "forecastHour": 17,
+              "requestedLeadHours": 12,
+              "speedKnots": 0.01,
+              "speedMph": 0.012,
+              "towardDegreesTrue": 334.9,
+              "towardCardinal": "NNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 28,
+                "category": "moderate",
+                "p90VelocityGradientMpsPerKm": 0.0247
+              }
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "forecastHour": 29,
+              "requestedLeadHours": 24,
+              "speedKnots": 0.066,
+              "speedMph": 0.076,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 61,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.1323
+              }
+            },
+            {
+              "validTime": "2026-12-19T14:00:00+00:00",
+              "forecastHour": 41,
+              "requestedLeadHours": 36,
+              "speedKnots": 0.022,
+              "speedMph": 0.026,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 42,
+                "category": "moderate",
+                "p90VelocityGradientMpsPerKm": 0.0503
+              }
+            },
+            {
+              "validTime": "2026-12-19T21:00:00+00:00",
+              "forecastHour": 48,
+              "requestedLeadHours": 48,
+              "speedKnots": 0.107,
+              "speedMph": 0.123,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 82,
+                "category": "very-high",
+                "p90VelocityGradientMpsPerKm": 0.2249
+              }
+            }
+          ]
+        },
+        "currentStrength": {
+          "index": 1.3,
+          "category": "slack",
+          "speedKnots": 0.038
+        },
+        "currentShear": {
+          "index": 49,
+          "category": "moderate",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.0803,
+          "p90DirectionDifferenceDegrees": 112.2,
+          "speedRangeKnots": 0.055,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 0.1,
+          "category": "low",
+          "windDegreesFrom": 306,
+          "windTowardDegreesTrue": 126,
+          "currentTowardDegreesTrue": 154.9,
+          "angularDifferenceDegrees": 28.9,
+          "relationship": "following"
+        }
       },
       "operational": {
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null,
-        "currentTrend": null
+        "currentStrength": {
+          "index": 1.3,
+          "category": "slack",
+          "speedKnots": 0.038
+        },
+        "currentShear": {
+          "index": 49,
+          "category": "moderate",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.0803,
+          "p90DirectionDifferenceDegrees": 112.2,
+          "speedRangeKnots": 0.055,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 0.1,
+          "category": "low",
+          "windDegreesFrom": 306,
+          "windTowardDegreesTrue": 126,
+          "currentTowardDegreesTrue": 154.9,
+          "angularDifferenceDegrees": 28.9,
+          "relationship": "following"
+        },
+        "currentTrend": {
+          "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+          "deltaKnots": -0.015,
+          "direction": "steady"
+        }
       },
       "species": {
         "striped-bass": {
           "siteFit": 75,
-          "conditionFit": 92.4,
-          "dataConfidence": 70.5,
-          "recommendationScore": 73.2,
-          "availableFactorWeight": 0.65,
+          "conditionFit": 54.3,
+          "dataConfidence": 84.5,
+          "recommendationScore": 63.2,
+          "availableFactorWeight": 0.85,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 97.9,
+              "value": "falling",
+              "score": 28.2,
               "weight": 0.2,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -765,7 +2036,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -779,11 +2050,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -792,13 +2063,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.038,
+              "score": 0,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.038,
+                "speedMph": 0.044,
+                "towardDegreesTrue": 154.9,
+                "towardCardinal": "SSE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.015,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 1.3,
+                  "category": "slack",
+                  "speedKnots": 0.038
+                },
+                "currentShear": {
+                  "index": 49,
+                  "category": "moderate",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.0803,
+                  "p90DirectionDifferenceDegrees": 112.2,
+                  "speedRangeKnots": 0.055,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 154.9,
+                  "angularDifferenceDegrees": 28.9,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.008348515257239342,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                },
+                "northCell": {
+                  "value": -0.01781819760799408,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.066,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 0,
+              "shearIndex": 61,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 0,
+              "shearIndex": 53,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.038,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 0,
+              "shearIndex": 49,
+              "shearCategory": "moderate"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -806,24 +2169,24 @@
         },
         "california-halibut": {
           "siteFit": 77,
-          "conditionFit": 86.2,
-          "dataConfidence": 63.5,
-          "recommendationScore": 69.8,
-          "availableFactorWeight": 0.55,
+          "conditionFit": 62,
+          "dataConfidence": 77.5,
+          "recommendationScore": 65.7,
+          "availableFactorWeight": 0.75,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 49.4,
+              "value": "falling",
+              "score": 43.4,
               "weight": 0.15,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -844,7 +2207,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed wind",
@@ -858,11 +2221,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -871,13 +2234,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.038,
+              "score": 0,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.038,
+                "speedMph": 0.044,
+                "towardDegreesTrue": 154.9,
+                "towardCardinal": "SSE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.015,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 1.3,
+                  "category": "slack",
+                  "speedKnots": 0.038
+                },
+                "currentShear": {
+                  "index": 49,
+                  "category": "moderate",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.0803,
+                  "p90DirectionDifferenceDegrees": 112.2,
+                  "speedRangeKnots": 0.055,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 154.9,
+                  "angularDifferenceDegrees": 28.9,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.008348515257239342,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                },
+                "northCell": {
+                  "value": -0.01781819760799408,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.066,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 8,
+              "shearIndex": 61,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 0,
+              "shearIndex": 53,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.038,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 0,
+              "shearIndex": 49,
+              "shearCategory": "moderate"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -885,24 +2340,24 @@
         },
         "starry-flounder": {
           "siteFit": 58,
-          "conditionFit": 75.5,
-          "dataConfidence": 67,
-          "recommendationScore": 60.6,
-          "availableFactorWeight": 0.6,
+          "conditionFit": 82,
+          "dataConfidence": 77.5,
+          "recommendationScore": 64.6,
+          "availableFactorWeight": 0.75,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
-              "value": "rising",
-              "score": 2.1,
+              "value": "falling",
+              "score": 71.8,
               "weight": 0.15,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
-                "trend": "rising",
-                "nextTurnType": "high",
-                "nextTurnAt": "2026-12-17 17:54",
-                "minutesToTurn": 182,
-                "phaseFraction": 0.435
+                "trend": "falling",
+                "nextTurnType": "low",
+                "nextTurnAt": "2026-12-17 23:35",
+                "minutesToTurn": 310,
+                "phaseFraction": 0.091
               }
             },
             {
@@ -923,7 +2378,7 @@
             },
             {
               "id": "wind",
-              "value": 7.39,
+              "value": 2.53,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed wind",
@@ -937,11 +2392,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11447650",
-                "value": 8650,
+                "value": 11200,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T22:15:00+00:00",
+                "observedAt": "2026-12-18T01:15:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 36,
+                "ageMinutes": 70,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -950,13 +2405,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.038,
+              "score": 38,
               "weight": 0.15,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.038,
+                "speedMph": 0.044,
+                "towardDegreesTrue": 154.9,
+                "towardCardinal": "SSE",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": -0.015,
+                  "direction": "steady"
+                },
+                "currentStrength": {
+                  "index": 1.3,
+                  "category": "slack",
+                  "speedKnots": 0.038
+                },
+                "currentShear": {
+                  "index": 49,
+                  "category": "moderate",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.0803,
+                  "p90DirectionDifferenceDegrees": 112.2,
+                  "speedRangeKnots": 0.055,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 0.1,
+                  "category": "low",
+                  "windDegreesFrom": 306,
+                  "windTowardDegreesTrue": 126,
+                  "currentTowardDegreesTrue": 154.9,
+                  "angularDifferenceDegrees": 28.9,
+                  "relationship": "following"
+                },
+                "eastCell": {
+                  "value": 0.008348515257239342,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                },
+                "northCell": {
+                  "value": -0.01781819760799408,
+                  "lat": 37.91998291015625,
+                  "lon": -122.36683654785156,
+                  "distanceKm": 0.093,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 39681
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 0.066,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 66,
+              "shearIndex": 61,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "hoursAhead": 2.6,
+              "speedKnots": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 44,
+              "shearIndex": 53,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.038,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "currentFit": 38,
+              "shearIndex": 49,
+              "shearCategory": "moderate"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -977,69 +2524,278 @@
       "observations": {
         "noaaStationId": "9415144",
         "noaaStationName": "Port Chicago, CA",
-        "waterLevelFt": 1.638,
-        "waterTemperatureF": 52.9,
+        "waterLevelFt": 3.232,
+        "waterTemperatureF": 52.2,
         "salinityPsu": null,
-        "windMph": 5.83,
-        "windDirection": "E",
-        "windDegreesFrom": 84,
+        "windMph": 2.92,
+        "windDirection": "SW",
+        "windDegreesFrom": 214,
         "tide": {
           "trend": "rising",
           "nextTurnType": "high",
           "nextTurnAt": "2026-12-17 20:00",
-          "minutesToTurn": 308,
-          "phaseFraction": 0.072
+          "minutesToTurn": 95,
+          "phaseFraction": 0.714
         },
         "freshwater": {
           "stationId": "USGS-11455420",
-          "value": 92300,
+          "value": 57500,
           "unit": "ft^3/s",
-          "observedAt": "2026-12-17T21:30:00+00:00",
+          "observedAt": "2026-12-18T01:30:00+00:00",
           "freshnessStatus": "fresh",
-          "ageMinutes": 81,
+          "ageMinutes": 55,
           "baseline31dMean": null,
           "ratioTo31dMean": null,
           "approvalStatus": "Provisional",
           "qualifier": null
         },
-        "current": null,
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null
+        "current": {
+          "eastwardMps": -0.44268,
+          "northwardMps": 0.15152,
+          "speedMps": 0.46789,
+          "speedKnots": 0.91,
+          "speedMph": 1.047,
+          "towardDegreesTrue": 288.9,
+          "towardCardinal": "WNW",
+          "directionReference": "true-north",
+          "cellConsistency": "same-horizontal-cell",
+          "rotationApplied": false,
+          "gridAngleRadians": null,
+          "eastCell": {
+            "value": -0.4426794946193695,
+            "lat": 38.059810638427734,
+            "lon": -121.82243347167969,
+            "distanceKm": 0.268,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 100913
+            }
+          },
+          "northCell": {
+            "value": 0.15152107179164886,
+            "lat": 38.059810638427734,
+            "lon": -121.82243347167969,
+            "distanceKm": 0.268,
+            "latVariable": "latc",
+            "lonVariable": "lonc",
+            "indices": {
+              "nele": 100913
+            }
+          },
+          "localShear": {
+            "available": true,
+            "radiusKm": 1.5,
+            "sampleCount": 32,
+            "p90VelocityGradientMpsPerKm": 0.3057,
+            "medianVelocityGradientMpsPerKm": 0.1236,
+            "p90DirectionDifferenceDegrees": 7.7,
+            "speedRangeKnots": 0.28,
+            "localShearIndex": 73,
+            "category": "high",
+            "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+          },
+          "validTime": "2026-12-18T02:00:00+00:00",
+          "forecastHour": 5,
+          "dataset": "sfbofs.t21z.20261217.fields.f005.nc",
+          "modelCycle": "2026-12-17T21:00:00+00:00",
+          "modelFreshness": "fresh",
+          "trend": {
+            "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+            "deltaKnots": 0.701,
+            "direction": "strengthening"
+          },
+          "forecastSeries": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "forecastHour": 5,
+              "requestedLeadHours": 0,
+              "speedKnots": 0.91,
+              "speedMph": 1.047,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 73,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.3057
+              }
+            },
+            {
+              "validTime": "2026-12-18T05:00:00+00:00",
+              "forecastHour": 8,
+              "requestedLeadHours": 3,
+              "speedKnots": 0.787,
+              "speedMph": 0.905,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 60,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.2457
+              }
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "forecastHour": 11,
+              "requestedLeadHours": 6,
+              "speedKnots": 1.611,
+              "speedMph": 1.854,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 72,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.4675
+              }
+            },
+            {
+              "validTime": "2026-12-18T14:00:00+00:00",
+              "forecastHour": 17,
+              "requestedLeadHours": 12,
+              "speedKnots": 0.58,
+              "speedMph": 0.668,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 49,
+                "category": "moderate",
+                "p90VelocityGradientMpsPerKm": 0.1995
+              }
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "forecastHour": 29,
+              "requestedLeadHours": 24,
+              "speedKnots": 1.305,
+              "speedMph": 1.502,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 72,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.378
+              }
+            },
+            {
+              "validTime": "2026-12-19T14:00:00+00:00",
+              "forecastHour": 41,
+              "requestedLeadHours": 36,
+              "speedKnots": 0.778,
+              "speedMph": 0.895,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 62,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.2568
+              }
+            },
+            {
+              "validTime": "2026-12-19T21:00:00+00:00",
+              "forecastHour": 48,
+              "requestedLeadHours": 48,
+              "speedKnots": 1.765,
+              "speedMph": 2.031,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "localShear": {
+                "localShearIndex": 72,
+                "category": "high",
+                "p90VelocityGradientMpsPerKm": 0.5138
+              }
+            }
+          ]
+        },
+        "currentStrength": {
+          "index": 30.3,
+          "category": "moderate",
+          "speedKnots": 0.91
+        },
+        "currentShear": {
+          "index": 73,
+          "category": "high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.3057,
+          "p90DirectionDifferenceDegrees": 7.7,
+          "speedRangeKnots": 0.28,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 5,
+          "category": "low",
+          "windDegreesFrom": 214,
+          "windTowardDegreesTrue": 34,
+          "currentTowardDegreesTrue": 288.9,
+          "angularDifferenceDegrees": 105.1,
+          "relationship": "crossing"
+        }
       },
       "operational": {
-        "currentStrength": null,
-        "currentShear": null,
-        "windCurrentInteraction": null,
-        "currentTrend": null
+        "currentStrength": {
+          "index": 30.3,
+          "category": "moderate",
+          "speedKnots": 0.91
+        },
+        "currentShear": {
+          "index": 73,
+          "category": "high",
+          "radiusKm": 1.5,
+          "sampleCount": 32,
+          "p90VelocityGradientMpsPerKm": 0.3057,
+          "p90DirectionDifferenceDegrees": 7.7,
+          "speedRangeKnots": 0.28,
+          "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+        },
+        "windCurrentInteraction": {
+          "difficultyIndex": 5,
+          "category": "low",
+          "windDegreesFrom": 214,
+          "windTowardDegreesTrue": 34,
+          "currentTowardDegreesTrue": 288.9,
+          "angularDifferenceDegrees": 105.1,
+          "relationship": "crossing"
+        },
+        "currentTrend": {
+          "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+          "deltaKnots": 0.701,
+          "direction": "strengthening"
+        }
       },
       "species": {
         "striped-bass": {
           "siteFit": 79,
-          "conditionFit": 62.7,
-          "dataConfidence": 70.5,
-          "recommendationScore": 65.3,
-          "availableFactorWeight": 0.65,
+          "conditionFit": 83,
+          "dataConfidence": 84.5,
+          "recommendationScore": 76,
+          "availableFactorWeight": 0.85,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
               "value": "rising",
-              "score": 22.4,
+              "score": 78.2,
               "weight": 0.2,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
                 "trend": "rising",
                 "nextTurnType": "high",
                 "nextTurnAt": "2026-12-17 20:00",
-                "minutesToTurn": 308,
-                "phaseFraction": 0.072
+                "minutesToTurn": 95,
+                "phaseFraction": 0.714
               }
             },
             {
               "id": "temperature",
-              "value": 52.9,
-              "score": 79,
+              "value": 52.2,
+              "score": 72,
               "weight": 0.2,
               "source": "NOAA CO-OPS observed water temperature",
               "unit": "degF"
@@ -1054,7 +2810,7 @@
             },
             {
               "id": "wind",
-              "value": 5.83,
+              "value": 2.92,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -1068,11 +2824,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11455420",
-                "value": 92300,
+                "value": 57500,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T21:30:00+00:00",
+                "observedAt": "2026-12-18T01:30:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 81,
+                "ageMinutes": 55,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -1081,13 +2837,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.91,
+              "score": 100,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.91,
+                "speedMph": 1.047,
+                "towardDegreesTrue": 288.9,
+                "towardCardinal": "WNW",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.701,
+                  "direction": "strengthening"
+                },
+                "currentStrength": {
+                  "index": 30.3,
+                  "category": "moderate",
+                  "speedKnots": 0.91
+                },
+                "currentShear": {
+                  "index": 73,
+                  "category": "high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.3057,
+                  "p90DirectionDifferenceDegrees": 7.7,
+                  "speedRangeKnots": 0.28,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 5,
+                  "category": "low",
+                  "windDegreesFrom": 214,
+                  "windTowardDegreesTrue": 34,
+                  "currentTowardDegreesTrue": 288.9,
+                  "angularDifferenceDegrees": 105.1,
+                  "relationship": "crossing"
+                },
+                "eastCell": {
+                  "value": -0.4426794946193695,
+                  "lat": 38.059810638427734,
+                  "lon": -121.82243347167969,
+                  "distanceKm": 0.268,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 100913
+                  }
+                },
+                "northCell": {
+                  "value": 0.15152107179164886,
+                  "lat": 38.059810638427734,
+                  "lon": -121.82243347167969,
+                  "distanceKm": 0.268,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 100913
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.91,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "hoursAhead": 5.6,
+              "speedKnots": 1.611,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 72,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 1.305,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 72,
+              "shearCategory": "high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -1095,29 +2943,29 @@
         },
         "white-sturgeon": {
           "siteFit": 52,
-          "conditionFit": 63.2,
-          "dataConfidence": 70.5,
-          "recommendationScore": 55,
-          "availableFactorWeight": 0.65,
+          "conditionFit": 88.3,
+          "dataConfidence": 84.5,
+          "recommendationScore": 65.5,
+          "availableFactorWeight": 0.85,
           "totalFactorWeight": 1,
           "factors": [
             {
               "id": "tide",
               "value": "rising",
-              "score": 22.4,
+              "score": 78.2,
               "weight": 0.25,
               "source": "NOAA CO-OPS tide predictions",
               "details": {
                 "trend": "rising",
                 "nextTurnType": "high",
                 "nextTurnAt": "2026-12-17 20:00",
-                "minutesToTurn": 308,
-                "phaseFraction": 0.072
+                "minutesToTurn": 95,
+                "phaseFraction": 0.714
               }
             },
             {
               "id": "temperature",
-              "value": 52.9,
+              "value": 52.2,
               "score": 100,
               "weight": 0.15,
               "source": "NOAA CO-OPS observed water temperature",
@@ -1133,7 +2981,7 @@
             },
             {
               "id": "wind",
-              "value": 5.83,
+              "value": 2.92,
               "score": 100,
               "weight": 0.1,
               "source": "NOAA CO-OPS observed wind",
@@ -1147,11 +2995,11 @@
               "source": "USGS discharge IV compared with DV baseline",
               "details": {
                 "stationId": "USGS-11455420",
-                "value": 92300,
+                "value": 57500,
                 "unit": "ft^3/s",
-                "observedAt": "2026-12-17T21:30:00+00:00",
+                "observedAt": "2026-12-18T01:30:00+00:00",
                 "freshnessStatus": "fresh",
-                "ageMinutes": 81,
+                "ageMinutes": 55,
                 "baseline31dMean": null,
                 "ratioTo31dMean": null,
                 "approvalStatus": "Provisional",
@@ -1160,13 +3008,105 @@
             },
             {
               "id": "current",
-              "value": null,
-              "score": null,
+              "value": 0.91,
+              "score": 100,
               "weight": 0.2,
-              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+              "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+              "unit": "knots",
+              "details": {
+                "speedKnots": 0.91,
+                "speedMph": 1.047,
+                "towardDegreesTrue": 288.9,
+                "towardCardinal": "WNW",
+                "directionReference": "true-north",
+                "validTime": "2026-12-18T02:00:00+00:00",
+                "modelCycle": "2026-12-17T21:00:00+00:00",
+                "trend": {
+                  "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                  "deltaKnots": 0.701,
+                  "direction": "strengthening"
+                },
+                "currentStrength": {
+                  "index": 30.3,
+                  "category": "moderate",
+                  "speedKnots": 0.91
+                },
+                "currentShear": {
+                  "index": 73,
+                  "category": "high",
+                  "radiusKm": 1.5,
+                  "sampleCount": 32,
+                  "p90VelocityGradientMpsPerKm": 0.3057,
+                  "p90DirectionDifferenceDegrees": 7.7,
+                  "speedRangeKnots": 0.28,
+                  "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+                },
+                "windCurrentInteraction": {
+                  "difficultyIndex": 5,
+                  "category": "low",
+                  "windDegreesFrom": 214,
+                  "windTowardDegreesTrue": 34,
+                  "currentTowardDegreesTrue": 288.9,
+                  "angularDifferenceDegrees": 105.1,
+                  "relationship": "crossing"
+                },
+                "eastCell": {
+                  "value": -0.4426794946193695,
+                  "lat": 38.059810638427734,
+                  "lon": -121.82243347167969,
+                  "distanceKm": 0.268,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 100913
+                  }
+                },
+                "northCell": {
+                  "value": 0.15152107179164886,
+                  "lat": 38.059810638427734,
+                  "lon": -121.82243347167969,
+                  "distanceKm": 0.268,
+                  "latVariable": "latc",
+                  "lonVariable": "lonc",
+                  "indices": {
+                    "nele": 100913
+                  }
+                }
+              }
             }
           ],
-          "bestCurrentWindows": [],
+          "bestCurrentWindows": [
+            {
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "hoursAhead": -0.4,
+              "speedKnots": 0.91,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 73,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-18T08:00:00+00:00",
+              "hoursAhead": 5.6,
+              "speedKnots": 1.611,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 72,
+              "shearCategory": "high"
+            },
+            {
+              "validTime": "2026-12-19T02:00:00+00:00",
+              "hoursAhead": 23.6,
+              "speedKnots": 1.305,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "currentFit": 100,
+              "shearIndex": 72,
+              "shearCategory": "high"
+            }
+          ],
           "activeCaveats": [
             "USGS discharge is provisional and subject to revision."
           ],
@@ -1178,195 +3118,33 @@
   "rankings": {
     "striped-bass": [
       {
-        "spotId": "point-pinole",
-        "spotName": "Point Pinole Regional Shoreline",
-        "siteFit": 82,
-        "conditionFit": 92.4,
-        "dataConfidence": 70.5,
-        "recommendationScore": 75.9,
-        "availableFactorWeight": 0.65,
-        "totalFactorWeight": 1,
-        "factors": [
-          {
-            "id": "tide",
-            "value": "rising",
-            "score": 97.9,
-            "weight": 0.2,
-            "source": "NOAA CO-OPS tide predictions",
-            "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
-            }
-          },
-          {
-            "id": "temperature",
-            "value": 57.9,
-            "score": 100,
-            "weight": 0.2,
-            "source": "NOAA CO-OPS observed water temperature",
-            "unit": "degF"
-          },
-          {
-            "id": "salinity",
-            "value": null,
-            "score": null,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS observed salinity",
-            "unit": "PSU"
-          },
-          {
-            "id": "wind",
-            "value": 7.39,
-            "score": 100,
-            "weight": 0.1,
-            "source": "NOAA CO-OPS observed wind",
-            "unit": "mph"
-          },
-          {
-            "id": "freshwater",
-            "value": null,
-            "score": 70,
-            "weight": 0.15,
-            "source": "USGS discharge IV compared with DV baseline",
-            "details": {
-              "stationId": "USGS-11447650",
-              "value": 8650,
-              "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
-              "freshnessStatus": "fresh",
-              "ageMinutes": 36,
-              "baseline31dMean": null,
-              "ratioTo31dMean": null,
-              "approvalStatus": "Provisional",
-              "qualifier": null
-            }
-          },
-          {
-            "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
-          }
-        ],
-        "bestCurrentWindows": [],
-        "activeCaveats": [
-          "USGS discharge is provisional and subject to revision."
-        ],
-        "legalGate": null
-      },
-      {
-        "spotId": "richmond-inner-harbor",
-        "spotName": "Richmond Inner Harbor",
-        "siteFit": 75,
-        "conditionFit": 92.4,
-        "dataConfidence": 70.5,
-        "recommendationScore": 73.2,
-        "availableFactorWeight": 0.65,
-        "totalFactorWeight": 1,
-        "factors": [
-          {
-            "id": "tide",
-            "value": "rising",
-            "score": 97.9,
-            "weight": 0.2,
-            "source": "NOAA CO-OPS tide predictions",
-            "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
-            }
-          },
-          {
-            "id": "temperature",
-            "value": 57.9,
-            "score": 100,
-            "weight": 0.2,
-            "source": "NOAA CO-OPS observed water temperature",
-            "unit": "degF"
-          },
-          {
-            "id": "salinity",
-            "value": null,
-            "score": null,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS observed salinity",
-            "unit": "PSU"
-          },
-          {
-            "id": "wind",
-            "value": 7.39,
-            "score": 100,
-            "weight": 0.1,
-            "source": "NOAA CO-OPS observed wind",
-            "unit": "mph"
-          },
-          {
-            "id": "freshwater",
-            "value": null,
-            "score": 70,
-            "weight": 0.15,
-            "source": "USGS discharge IV compared with DV baseline",
-            "details": {
-              "stationId": "USGS-11447650",
-              "value": 8650,
-              "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
-              "freshnessStatus": "fresh",
-              "ageMinutes": 36,
-              "baseline31dMean": null,
-              "ratioTo31dMean": null,
-              "approvalStatus": "Provisional",
-              "qualifier": null
-            }
-          },
-          {
-            "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
-          }
-        ],
-        "bestCurrentWindows": [],
-        "activeCaveats": [
-          "USGS discharge is provisional and subject to revision."
-        ],
-        "legalGate": null
-      },
-      {
         "spotId": "sherman-island",
         "spotName": "Sherman Island",
         "siteFit": 79,
-        "conditionFit": 62.7,
-        "dataConfidence": 70.5,
-        "recommendationScore": 65.3,
-        "availableFactorWeight": 0.65,
+        "conditionFit": 83,
+        "dataConfidence": 84.5,
+        "recommendationScore": 76,
+        "availableFactorWeight": 0.85,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
             "value": "rising",
-            "score": 22.4,
+            "score": 78.2,
             "weight": 0.2,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
               "trend": "rising",
               "nextTurnType": "high",
               "nextTurnAt": "2026-12-17 20:00",
-              "minutesToTurn": 308,
-              "phaseFraction": 0.072
+              "minutesToTurn": 95,
+              "phaseFraction": 0.714
             }
           },
           {
             "id": "temperature",
-            "value": 52.9,
-            "score": 79,
+            "value": 52.2,
+            "score": 72,
             "weight": 0.2,
             "source": "NOAA CO-OPS observed water temperature",
             "unit": "degF"
@@ -1381,7 +3159,7 @@
           },
           {
             "id": "wind",
-            "value": 5.83,
+            "value": 2.92,
             "score": 100,
             "weight": 0.1,
             "source": "NOAA CO-OPS observed wind",
@@ -1395,11 +3173,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11455420",
-              "value": 92300,
+              "value": 57500,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T21:30:00+00:00",
+              "observedAt": "2026-12-18T01:30:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 81,
+              "ageMinutes": 55,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -1408,13 +3186,105 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.91,
+            "score": 100,
             "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.91,
+              "speedMph": 1.047,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.701,
+                "direction": "strengthening"
+              },
+              "currentStrength": {
+                "index": 30.3,
+                "category": "moderate",
+                "speedKnots": 0.91
+              },
+              "currentShear": {
+                "index": 73,
+                "category": "high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.3057,
+                "p90DirectionDifferenceDegrees": 7.7,
+                "speedRangeKnots": 0.28,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 5,
+                "category": "low",
+                "windDegreesFrom": 214,
+                "windTowardDegreesTrue": 34,
+                "currentTowardDegreesTrue": 288.9,
+                "angularDifferenceDegrees": 105.1,
+                "relationship": "crossing"
+              },
+              "eastCell": {
+                "value": -0.4426794946193695,
+                "lat": 38.059810638427734,
+                "lon": -121.82243347167969,
+                "distanceKm": 0.268,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 100913
+                }
+              },
+              "northCell": {
+                "value": 0.15152107179164886,
+                "lat": 38.059810638427734,
+                "lon": -121.82243347167969,
+                "distanceKm": 0.268,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 100913
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.91,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T08:00:00+00:00",
+            "hoursAhead": 5.6,
+            "speedKnots": 1.611,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 72,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 1.305,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 72,
+            "shearCategory": "high"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -1424,24 +3294,24 @@
         "spotId": "eckley-pier",
         "spotName": "Eckley Pier and Shoreline",
         "siteFit": 85,
-        "conditionFit": 62.7,
-        "dataConfidence": 56.5,
-        "recommendationScore": 64.1,
-        "availableFactorWeight": 0.45,
+        "conditionFit": 81.8,
+        "dataConfidence": 70.5,
+        "recommendationScore": 73.7,
+        "availableFactorWeight": 0.65,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
             "value": "rising",
-            "score": 38.6,
+            "score": 63.3,
             "weight": 0.2,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
               "trend": "rising",
               "nextTurnType": "high",
               "nextTurnAt": "2026-12-17 19:36",
-              "minutesToTurn": 284,
-              "phaseFraction": 0.126
+              "minutesToTurn": 71,
+              "phaseFraction": 0.782
             }
           },
           {
@@ -1462,7 +3332,7 @@
           },
           {
             "id": "wind",
-            "value": 3.89,
+            "value": 1.17,
             "score": 100,
             "weight": 0.1,
             "source": "NOAA CO-OPS observed wind",
@@ -1476,11 +3346,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11447650",
-              "value": 8650,
+              "value": 11200,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
+              "observedAt": "2026-12-18T01:15:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 36,
+              "ageMinutes": 70,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -1489,96 +3359,105 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.929,
+            "score": 100,
             "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.929,
+              "speedMph": 1.069,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.534,
+                "direction": "weakening"
+              },
+              "currentStrength": {
+                "index": 31,
+                "category": "moderate",
+                "speedKnots": 0.929
+              },
+              "currentShear": {
+                "index": 73,
+                "category": "high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.8506,
+                "p90DirectionDifferenceDegrees": 9.3,
+                "speedRangeKnots": 1.018,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 2.2,
+                "category": "low",
+                "windDegreesFrom": 142,
+                "windTowardDegreesTrue": 322,
+                "currentTowardDegreesTrue": 96.7,
+                "angularDifferenceDegrees": 134.7,
+                "relationship": "crossing"
+              },
+              "eastCell": {
+                "value": 0.47482797503471375,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              },
+              "northCell": {
+                "value": -0.055648475885391235,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
-        "activeCaveats": [
-          "USGS discharge is provisional and subject to revision."
-        ],
-        "legalGate": null
-      }
-    ],
-    "california-halibut": [
-      {
-        "spotId": "richmond-inner-harbor",
-        "spotName": "Richmond Inner Harbor",
-        "siteFit": 77,
-        "conditionFit": 86.2,
-        "dataConfidence": 63.5,
-        "recommendationScore": 69.8,
-        "availableFactorWeight": 0.55,
-        "totalFactorWeight": 1,
-        "factors": [
+        "bestCurrentWindows": [
           {
-            "id": "tide",
-            "value": "rising",
-            "score": 49.4,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS tide predictions",
-            "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
-            }
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.716,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 74,
+            "shearCategory": "high"
           },
           {
-            "id": "temperature",
-            "value": 57.9,
-            "score": 100,
-            "weight": 0.25,
-            "source": "NOAA CO-OPS observed water temperature",
-            "unit": "degF"
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.929,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
           },
           {
-            "id": "salinity",
-            "value": null,
-            "score": null,
-            "weight": 0.25,
-            "source": "NOAA CO-OPS observed salinity",
-            "unit": "PSU"
-          },
-          {
-            "id": "wind",
-            "value": 7.39,
-            "score": 100,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS observed wind",
-            "unit": "mph"
-          },
-          {
-            "id": "freshwater",
-            "value": null,
-            "score": 70,
-            "weight": 0,
-            "source": "USGS discharge IV compared with DV baseline",
-            "details": {
-              "stationId": "USGS-11447650",
-              "value": 8650,
-              "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
-              "freshnessStatus": "fresh",
-              "ageMinutes": 36,
-              "baseline31dMean": null,
-              "ratioTo31dMean": null,
-              "approvalStatus": "Provisional",
-              "qualifier": null
-            }
-          },
-          {
-            "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "validTime": "2026-12-18T14:00:00+00:00",
+            "hoursAhead": 11.6,
+            "speedKnots": 1.262,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
           }
         ],
-        "bestCurrentWindows": [],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -1587,25 +3466,373 @@
       {
         "spotId": "point-pinole",
         "spotName": "Point Pinole Regional Shoreline",
-        "siteFit": 69,
-        "conditionFit": 86.2,
-        "dataConfidence": 63.5,
-        "recommendationScore": 67,
-        "availableFactorWeight": 0.55,
+        "siteFit": 82,
+        "conditionFit": 56.4,
+        "dataConfidence": 84.5,
+        "recommendationScore": 67.3,
+        "availableFactorWeight": 0.85,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
-            "value": "rising",
-            "score": 49.4,
+            "value": "falling",
+            "score": 28.2,
+            "weight": 0.2,
+            "source": "NOAA CO-OPS tide predictions",
+            "details": {
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
+            }
+          },
+          {
+            "id": "temperature",
+            "value": 57.9,
+            "score": 100,
+            "weight": 0.2,
+            "source": "NOAA CO-OPS observed water temperature",
+            "unit": "degF"
+          },
+          {
+            "id": "salinity",
+            "value": null,
+            "score": null,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed salinity",
+            "unit": "PSU"
+          },
+          {
+            "id": "wind",
+            "value": 2.53,
+            "score": 100,
+            "weight": 0.1,
+            "source": "NOAA CO-OPS observed wind",
+            "unit": "mph"
+          },
+          {
+            "id": "freshwater",
+            "value": null,
+            "score": 70,
+            "weight": 0.15,
+            "source": "USGS discharge IV compared with DV baseline",
+            "details": {
+              "stationId": "USGS-11447650",
+              "value": 11200,
+              "unit": "ft^3/s",
+              "observedAt": "2026-12-18T01:15:00+00:00",
+              "freshnessStatus": "fresh",
+              "ageMinutes": 70,
+              "baseline31dMean": null,
+              "ratioTo31dMean": null,
+              "approvalStatus": "Provisional",
+              "qualifier": null
+            }
+          },
+          {
+            "id": "current",
+            "value": 0.181,
+            "score": 8.9,
+            "weight": 0.2,
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.181,
+              "speedMph": 0.208,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.043,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 6,
+                "category": "light",
+                "speedKnots": 0.181
+              },
+              "currentShear": {
+                "index": 93,
+                "category": "very-high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.2681,
+                "p90DirectionDifferenceDegrees": 155.9,
+                "speedRangeKnots": 0.201,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 138,
+                "angularDifferenceDegrees": 12,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.06233178824186325,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              },
+              "northCell": {
+                "value": -0.06921903043985367,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              }
+            }
+          }
+        ],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.316,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 47.4,
+            "shearIndex": 99,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T14:00:00+00:00",
+            "hoursAhead": 11.6,
+            "speedKnots": 0.279,
+            "towardDegreesTrue": 138,
+            "towardCardinal": "SE",
+            "currentFit": 36.9,
+            "shearIndex": 100,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T08:00:00+00:00",
+            "hoursAhead": 5.6,
+            "speedKnots": 0.224,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 21.1,
+            "shearIndex": 75,
+            "shearCategory": "very-high"
+          }
+        ],
+        "activeCaveats": [
+          "USGS discharge is provisional and subject to revision."
+        ],
+        "legalGate": null
+      },
+      {
+        "spotId": "richmond-inner-harbor",
+        "spotName": "Richmond Inner Harbor",
+        "siteFit": 75,
+        "conditionFit": 54.3,
+        "dataConfidence": 84.5,
+        "recommendationScore": 63.2,
+        "availableFactorWeight": 0.85,
+        "totalFactorWeight": 1,
+        "factors": [
+          {
+            "id": "tide",
+            "value": "falling",
+            "score": 28.2,
+            "weight": 0.2,
+            "source": "NOAA CO-OPS tide predictions",
+            "details": {
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
+            }
+          },
+          {
+            "id": "temperature",
+            "value": 57.9,
+            "score": 100,
+            "weight": 0.2,
+            "source": "NOAA CO-OPS observed water temperature",
+            "unit": "degF"
+          },
+          {
+            "id": "salinity",
+            "value": null,
+            "score": null,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed salinity",
+            "unit": "PSU"
+          },
+          {
+            "id": "wind",
+            "value": 2.53,
+            "score": 100,
+            "weight": 0.1,
+            "source": "NOAA CO-OPS observed wind",
+            "unit": "mph"
+          },
+          {
+            "id": "freshwater",
+            "value": null,
+            "score": 70,
+            "weight": 0.15,
+            "source": "USGS discharge IV compared with DV baseline",
+            "details": {
+              "stationId": "USGS-11447650",
+              "value": 11200,
+              "unit": "ft^3/s",
+              "observedAt": "2026-12-18T01:15:00+00:00",
+              "freshnessStatus": "fresh",
+              "ageMinutes": 70,
+              "baseline31dMean": null,
+              "ratioTo31dMean": null,
+              "approvalStatus": "Provisional",
+              "qualifier": null
+            }
+          },
+          {
+            "id": "current",
+            "value": 0.038,
+            "score": 0,
+            "weight": 0.2,
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.038,
+              "speedMph": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.015,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 1.3,
+                "category": "slack",
+                "speedKnots": 0.038
+              },
+              "currentShear": {
+                "index": 49,
+                "category": "moderate",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.0803,
+                "p90DirectionDifferenceDegrees": 112.2,
+                "speedRangeKnots": 0.055,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 154.9,
+                "angularDifferenceDegrees": 28.9,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.008348515257239342,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              },
+              "northCell": {
+                "value": -0.01781819760799408,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              }
+            }
+          }
+        ],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.066,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 0,
+            "shearIndex": 61,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.044,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 0,
+            "shearIndex": 53,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.038,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 0,
+            "shearIndex": 49,
+            "shearCategory": "moderate"
+          }
+        ],
+        "activeCaveats": [
+          "USGS discharge is provisional and subject to revision."
+        ],
+        "legalGate": null
+      }
+    ],
+    "california-halibut": [
+      {
+        "spotId": "point-pinole",
+        "spotName": "Point Pinole Regional Shoreline",
+        "siteFit": 69,
+        "conditionFit": 79.5,
+        "dataConfidence": 77.5,
+        "recommendationScore": 68.4,
+        "availableFactorWeight": 0.75,
+        "totalFactorWeight": 1,
+        "factors": [
+          {
+            "id": "tide",
+            "value": "falling",
+            "score": 43.4,
             "weight": 0.15,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
             }
           },
           {
@@ -1626,7 +3853,7 @@
           },
           {
             "id": "wind",
-            "value": 7.39,
+            "value": 2.53,
             "score": 100,
             "weight": 0.15,
             "source": "NOAA CO-OPS observed wind",
@@ -1640,11 +3867,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11447650",
-              "value": 8650,
+              "value": 11200,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
+              "observedAt": "2026-12-18T01:15:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 36,
+              "ageMinutes": 70,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -1653,13 +3880,278 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.181,
+            "score": 65.5,
             "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.181,
+              "speedMph": 0.208,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.043,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 6,
+                "category": "light",
+                "speedKnots": 0.181
+              },
+              "currentShear": {
+                "index": 93,
+                "category": "very-high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.2681,
+                "p90DirectionDifferenceDegrees": 155.9,
+                "speedRangeKnots": 0.201,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 138,
+                "angularDifferenceDegrees": 12,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.06233178824186325,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              },
+              "northCell": {
+                "value": -0.06921903043985367,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T14:00:00+00:00",
+            "hoursAhead": 11.6,
+            "speedKnots": 0.279,
+            "towardDegreesTrue": 138,
+            "towardCardinal": "SE",
+            "currentFit": 100,
+            "shearIndex": 100,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.316,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 100,
+            "shearIndex": 99,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T08:00:00+00:00",
+            "hoursAhead": 5.6,
+            "speedKnots": 0.224,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 87,
+            "shearIndex": 75,
+            "shearCategory": "very-high"
+          }
+        ],
+        "activeCaveats": [
+          "USGS discharge is provisional and subject to revision."
+        ],
+        "legalGate": null
+      },
+      {
+        "spotId": "richmond-inner-harbor",
+        "spotName": "Richmond Inner Harbor",
+        "siteFit": 77,
+        "conditionFit": 62,
+        "dataConfidence": 77.5,
+        "recommendationScore": 65.7,
+        "availableFactorWeight": 0.75,
+        "totalFactorWeight": 1,
+        "factors": [
+          {
+            "id": "tide",
+            "value": "falling",
+            "score": 43.4,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS tide predictions",
+            "details": {
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
+            }
+          },
+          {
+            "id": "temperature",
+            "value": 57.9,
+            "score": 100,
+            "weight": 0.25,
+            "source": "NOAA CO-OPS observed water temperature",
+            "unit": "degF"
+          },
+          {
+            "id": "salinity",
+            "value": null,
+            "score": null,
+            "weight": 0.25,
+            "source": "NOAA CO-OPS observed salinity",
+            "unit": "PSU"
+          },
+          {
+            "id": "wind",
+            "value": 2.53,
+            "score": 100,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed wind",
+            "unit": "mph"
+          },
+          {
+            "id": "freshwater",
+            "value": null,
+            "score": 70,
+            "weight": 0,
+            "source": "USGS discharge IV compared with DV baseline",
+            "details": {
+              "stationId": "USGS-11447650",
+              "value": 11200,
+              "unit": "ft^3/s",
+              "observedAt": "2026-12-18T01:15:00+00:00",
+              "freshnessStatus": "fresh",
+              "ageMinutes": 70,
+              "baseline31dMean": null,
+              "ratioTo31dMean": null,
+              "approvalStatus": "Provisional",
+              "qualifier": null
+            }
+          },
+          {
+            "id": "current",
+            "value": 0.038,
+            "score": 0,
+            "weight": 0.2,
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.038,
+              "speedMph": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.015,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 1.3,
+                "category": "slack",
+                "speedKnots": 0.038
+              },
+              "currentShear": {
+                "index": 49,
+                "category": "moderate",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.0803,
+                "p90DirectionDifferenceDegrees": 112.2,
+                "speedRangeKnots": 0.055,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 154.9,
+                "angularDifferenceDegrees": 28.9,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.008348515257239342,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              },
+              "northCell": {
+                "value": -0.01781819760799408,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              }
+            }
+          }
+        ],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.066,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 8,
+            "shearIndex": 61,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.044,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 0,
+            "shearIndex": 53,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.038,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 0,
+            "shearIndex": 49,
+            "shearCategory": "moderate"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -1671,24 +4163,24 @@
         "spotId": "point-pinole",
         "spotName": "Point Pinole Regional Shoreline",
         "siteFit": 64,
-        "conditionFit": 75.5,
-        "dataConfidence": 67,
-        "recommendationScore": 62.9,
-        "availableFactorWeight": 0.6,
+        "conditionFit": 94.4,
+        "dataConfidence": 77.5,
+        "recommendationScore": 71.4,
+        "availableFactorWeight": 0.75,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
-            "value": "rising",
-            "score": 2.1,
+            "value": "falling",
+            "score": 71.8,
             "weight": 0.15,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
             }
           },
           {
@@ -1709,7 +4201,7 @@
           },
           {
             "id": "wind",
-            "value": 7.39,
+            "value": 2.53,
             "score": 100,
             "weight": 0.15,
             "source": "NOAA CO-OPS observed wind",
@@ -1723,11 +4215,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11447650",
-              "value": 8650,
+              "value": 11200,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
+              "observedAt": "2026-12-18T01:15:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 36,
+              "ageMinutes": 70,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -1736,94 +4228,105 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.15,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
-          }
-        ],
-        "bestCurrentWindows": [],
-        "activeCaveats": [
-          "USGS discharge is provisional and subject to revision."
-        ],
-        "legalGate": null
-      },
-      {
-        "spotId": "eckley-pier",
-        "spotName": "Eckley Pier and Shoreline",
-        "siteFit": 70,
-        "conditionFit": 80.7,
-        "dataConfidence": 46,
-        "recommendationScore": 61.4,
-        "availableFactorWeight": 0.3,
-        "totalFactorWeight": 1,
-        "factors": [
-          {
-            "id": "tide",
-            "value": "rising",
-            "score": 61.4,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS tide predictions",
-            "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 19:36",
-              "minutesToTurn": 284,
-              "phaseFraction": 0.126
-            }
-          },
-          {
-            "id": "temperature",
-            "value": null,
-            "score": null,
-            "weight": 0.3,
-            "source": "NOAA CO-OPS observed water temperature",
-            "unit": "degF"
-          },
-          {
-            "id": "salinity",
-            "value": null,
-            "score": null,
-            "weight": 0.25,
-            "source": "NOAA CO-OPS observed salinity",
-            "unit": "PSU"
-          },
-          {
-            "id": "wind",
-            "value": 3.89,
+            "value": 0.181,
             "score": 100,
             "weight": 0.15,
-            "source": "NOAA CO-OPS observed wind",
-            "unit": "mph"
-          },
-          {
-            "id": "freshwater",
-            "value": null,
-            "score": 70,
-            "weight": 0,
-            "source": "USGS discharge IV compared with DV baseline",
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
             "details": {
-              "stationId": "USGS-11447650",
-              "value": 8650,
-              "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
-              "freshnessStatus": "fresh",
-              "ageMinutes": 36,
-              "baseline31dMean": null,
-              "ratioTo31dMean": null,
-              "approvalStatus": "Provisional",
-              "qualifier": null
+              "speedKnots": 0.181,
+              "speedMph": 0.208,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.043,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 6,
+                "category": "light",
+                "speedKnots": 0.181
+              },
+              "currentShear": {
+                "index": 93,
+                "category": "very-high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.2681,
+                "p90DirectionDifferenceDegrees": 155.9,
+                "speedRangeKnots": 0.201,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 138,
+                "angularDifferenceDegrees": 12,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.06233178824186325,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              },
+              "northCell": {
+                "value": -0.06921903043985367,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              }
             }
-          },
-          {
-            "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.15,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T14:00:00+00:00",
+            "hoursAhead": 11.6,
+            "speedKnots": 0.279,
+            "towardDegreesTrue": 138,
+            "towardCardinal": "SE",
+            "currentFit": 100,
+            "shearIndex": 100,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.223,
+            "towardDegreesTrue": 138,
+            "towardCardinal": "SE",
+            "currentFit": 100,
+            "shearIndex": 100,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.316,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 100,
+            "shearIndex": 99,
+            "shearCategory": "very-high"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -1833,24 +4336,24 @@
         "spotId": "richmond-inner-harbor",
         "spotName": "Richmond Inner Harbor",
         "siteFit": 58,
-        "conditionFit": 75.5,
-        "dataConfidence": 67,
-        "recommendationScore": 60.6,
-        "availableFactorWeight": 0.6,
+        "conditionFit": 82,
+        "dataConfidence": 77.5,
+        "recommendationScore": 64.6,
+        "availableFactorWeight": 0.75,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
-            "value": "rising",
-            "score": 2.1,
+            "value": "falling",
+            "score": 71.8,
             "weight": 0.15,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
             }
           },
           {
@@ -1871,7 +4374,7 @@
           },
           {
             "id": "wind",
-            "value": 7.39,
+            "value": 2.53,
             "score": 100,
             "weight": 0.15,
             "source": "NOAA CO-OPS observed wind",
@@ -1885,11 +4388,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11447650",
-              "value": 8650,
+              "value": 11200,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
+              "observedAt": "2026-12-18T01:15:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 36,
+              "ageMinutes": 70,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -1898,13 +4401,278 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.038,
+            "score": 38,
             "weight": 0.15,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.038,
+              "speedMph": 0.044,
+              "towardDegreesTrue": 154.9,
+              "towardCardinal": "SSE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.015,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 1.3,
+                "category": "slack",
+                "speedKnots": 0.038
+              },
+              "currentShear": {
+                "index": 49,
+                "category": "moderate",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.0803,
+                "p90DirectionDifferenceDegrees": 112.2,
+                "speedRangeKnots": 0.055,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 154.9,
+                "angularDifferenceDegrees": 28.9,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.008348515257239342,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              },
+              "northCell": {
+                "value": -0.01781819760799408,
+                "lat": 37.91998291015625,
+                "lon": -122.36683654785156,
+                "distanceKm": 0.093,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 39681
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.066,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 66,
+            "shearIndex": 61,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.044,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 44,
+            "shearIndex": 53,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.038,
+            "towardDegreesTrue": 154.9,
+            "towardCardinal": "SSE",
+            "currentFit": 38,
+            "shearIndex": 49,
+            "shearCategory": "moderate"
+          }
+        ],
+        "activeCaveats": [
+          "USGS discharge is provisional and subject to revision."
+        ],
+        "legalGate": null
+      },
+      {
+        "spotId": "eckley-pier",
+        "spotName": "Eckley Pier and Shoreline",
+        "siteFit": 70,
+        "conditionFit": 78.9,
+        "dataConfidence": 56.5,
+        "recommendationScore": 63.6,
+        "availableFactorWeight": 0.45,
+        "totalFactorWeight": 1,
+        "factors": [
+          {
+            "id": "tide",
+            "value": "rising",
+            "score": 36.7,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS tide predictions",
+            "details": {
+              "trend": "rising",
+              "nextTurnType": "high",
+              "nextTurnAt": "2026-12-17 19:36",
+              "minutesToTurn": 71,
+              "phaseFraction": 0.782
+            }
+          },
+          {
+            "id": "temperature",
+            "value": null,
+            "score": null,
+            "weight": 0.3,
+            "source": "NOAA CO-OPS observed water temperature",
+            "unit": "degF"
+          },
+          {
+            "id": "salinity",
+            "value": null,
+            "score": null,
+            "weight": 0.25,
+            "source": "NOAA CO-OPS observed salinity",
+            "unit": "PSU"
+          },
+          {
+            "id": "wind",
+            "value": 1.17,
+            "score": 100,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed wind",
+            "unit": "mph"
+          },
+          {
+            "id": "freshwater",
+            "value": null,
+            "score": 70,
+            "weight": 0,
+            "source": "USGS discharge IV compared with DV baseline",
+            "details": {
+              "stationId": "USGS-11447650",
+              "value": 11200,
+              "unit": "ft^3/s",
+              "observedAt": "2026-12-18T01:15:00+00:00",
+              "freshnessStatus": "fresh",
+              "ageMinutes": 70,
+              "baseline31dMean": null,
+              "ratioTo31dMean": null,
+              "approvalStatus": "Provisional",
+              "qualifier": null
+            }
+          },
+          {
+            "id": "current",
+            "value": 0.929,
+            "score": 100,
+            "weight": 0.15,
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.929,
+              "speedMph": 1.069,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.534,
+                "direction": "weakening"
+              },
+              "currentStrength": {
+                "index": 31,
+                "category": "moderate",
+                "speedKnots": 0.929
+              },
+              "currentShear": {
+                "index": 73,
+                "category": "high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.8506,
+                "p90DirectionDifferenceDegrees": 9.3,
+                "speedRangeKnots": 1.018,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 2.2,
+                "category": "low",
+                "windDegreesFrom": 142,
+                "windTowardDegreesTrue": 322,
+                "currentTowardDegreesTrue": 96.7,
+                "angularDifferenceDegrees": 134.7,
+                "relationship": "crossing"
+              },
+              "eastCell": {
+                "value": 0.47482797503471375,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              },
+              "northCell": {
+                "value": -0.055648475885391235,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              }
+            }
+          }
+        ],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.716,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 74,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.929,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.305,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -1913,113 +4681,32 @@
     ],
     "white-sturgeon": [
       {
-        "spotId": "point-pinole",
-        "spotName": "Point Pinole Regional Shoreline",
-        "siteFit": 48,
-        "conditionFit": 92.3,
-        "dataConfidence": 70.5,
-        "recommendationScore": 62.6,
-        "availableFactorWeight": 0.65,
-        "totalFactorWeight": 1,
-        "factors": [
-          {
-            "id": "tide",
-            "value": "rising",
-            "score": 97.9,
-            "weight": 0.25,
-            "source": "NOAA CO-OPS tide predictions",
-            "details": {
-              "trend": "rising",
-              "nextTurnType": "high",
-              "nextTurnAt": "2026-12-17 17:54",
-              "minutesToTurn": 182,
-              "phaseFraction": 0.435
-            }
-          },
-          {
-            "id": "temperature",
-            "value": 57.9,
-            "score": 100,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS observed water temperature",
-            "unit": "degF"
-          },
-          {
-            "id": "salinity",
-            "value": null,
-            "score": null,
-            "weight": 0.15,
-            "source": "NOAA CO-OPS observed salinity",
-            "unit": "PSU"
-          },
-          {
-            "id": "wind",
-            "value": 7.39,
-            "score": 100,
-            "weight": 0.1,
-            "source": "NOAA CO-OPS observed wind",
-            "unit": "mph"
-          },
-          {
-            "id": "freshwater",
-            "value": null,
-            "score": 70,
-            "weight": 0.15,
-            "source": "USGS discharge IV compared with DV baseline",
-            "details": {
-              "stationId": "USGS-11447650",
-              "value": 8650,
-              "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
-              "freshnessStatus": "fresh",
-              "ageMinutes": 36,
-              "baseline31dMean": null,
-              "ratioTo31dMean": null,
-              "approvalStatus": "Provisional",
-              "qualifier": null
-            }
-          },
-          {
-            "id": "current",
-            "value": null,
-            "score": null,
-            "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
-          }
-        ],
-        "bestCurrentWindows": [],
-        "activeCaveats": [
-          "USGS discharge is provisional and subject to revision."
-        ],
-        "legalGate": "Always verify current CDFW season, possession, report-card and emergency rules before presenting a fish-now recommendation."
-      },
-      {
         "spotId": "sherman-island",
         "spotName": "Sherman Island",
         "siteFit": 52,
-        "conditionFit": 63.2,
-        "dataConfidence": 70.5,
-        "recommendationScore": 55,
-        "availableFactorWeight": 0.65,
+        "conditionFit": 88.3,
+        "dataConfidence": 84.5,
+        "recommendationScore": 65.5,
+        "availableFactorWeight": 0.85,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
             "value": "rising",
-            "score": 22.4,
+            "score": 78.2,
             "weight": 0.25,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
               "trend": "rising",
               "nextTurnType": "high",
               "nextTurnAt": "2026-12-17 20:00",
-              "minutesToTurn": 308,
-              "phaseFraction": 0.072
+              "minutesToTurn": 95,
+              "phaseFraction": 0.714
             }
           },
           {
             "id": "temperature",
-            "value": 52.9,
+            "value": 52.2,
             "score": 100,
             "weight": 0.15,
             "source": "NOAA CO-OPS observed water temperature",
@@ -2035,7 +4722,7 @@
           },
           {
             "id": "wind",
-            "value": 5.83,
+            "value": 2.92,
             "score": 100,
             "weight": 0.1,
             "source": "NOAA CO-OPS observed wind",
@@ -2049,11 +4736,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11455420",
-              "value": 92300,
+              "value": 57500,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T21:30:00+00:00",
+              "observedAt": "2026-12-18T01:30:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 81,
+              "ageMinutes": 55,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -2062,13 +4749,105 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.91,
+            "score": 100,
             "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.91,
+              "speedMph": 1.047,
+              "towardDegreesTrue": 288.9,
+              "towardCardinal": "WNW",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.701,
+                "direction": "strengthening"
+              },
+              "currentStrength": {
+                "index": 30.3,
+                "category": "moderate",
+                "speedKnots": 0.91
+              },
+              "currentShear": {
+                "index": 73,
+                "category": "high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.3057,
+                "p90DirectionDifferenceDegrees": 7.7,
+                "speedRangeKnots": 0.28,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 5,
+                "category": "low",
+                "windDegreesFrom": 214,
+                "windTowardDegreesTrue": 34,
+                "currentTowardDegreesTrue": 288.9,
+                "angularDifferenceDegrees": 105.1,
+                "relationship": "crossing"
+              },
+              "eastCell": {
+                "value": -0.4426794946193695,
+                "lat": 38.059810638427734,
+                "lon": -121.82243347167969,
+                "distanceKm": 0.268,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 100913
+                }
+              },
+              "northCell": {
+                "value": 0.15152107179164886,
+                "lat": 38.059810638427734,
+                "lon": -121.82243347167969,
+                "distanceKm": 0.268,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 100913
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.91,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T08:00:00+00:00",
+            "hoursAhead": 5.6,
+            "speedKnots": 1.611,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 72,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 1.305,
+            "towardDegreesTrue": 288.9,
+            "towardCardinal": "WNW",
+            "currentFit": 100,
+            "shearIndex": 72,
+            "shearCategory": "high"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
@@ -2078,24 +4857,24 @@
         "spotId": "eckley-pier",
         "spotName": "Eckley Pier and Shoreline",
         "siteFit": 55,
-        "conditionFit": 60.3,
-        "dataConfidence": 60,
-        "recommendationScore": 54.4,
-        "availableFactorWeight": 0.5,
+        "conditionFit": 80.5,
+        "dataConfidence": 74,
+        "recommendationScore": 62.2,
+        "availableFactorWeight": 0.7,
         "totalFactorWeight": 1,
         "factors": [
           {
             "id": "tide",
             "value": "rising",
-            "score": 38.6,
+            "score": 63.3,
             "weight": 0.25,
             "source": "NOAA CO-OPS tide predictions",
             "details": {
               "trend": "rising",
               "nextTurnType": "high",
               "nextTurnAt": "2026-12-17 19:36",
-              "minutesToTurn": 284,
-              "phaseFraction": 0.126
+              "minutesToTurn": 71,
+              "phaseFraction": 0.782
             }
           },
           {
@@ -2116,7 +4895,7 @@
           },
           {
             "id": "wind",
-            "value": 3.89,
+            "value": 1.17,
             "score": 100,
             "weight": 0.1,
             "source": "NOAA CO-OPS observed wind",
@@ -2130,11 +4909,11 @@
             "source": "USGS discharge IV compared with DV baseline",
             "details": {
               "stationId": "USGS-11447650",
-              "value": 8650,
+              "value": 11200,
               "unit": "ft^3/s",
-              "observedAt": "2026-12-17T22:15:00+00:00",
+              "observedAt": "2026-12-18T01:15:00+00:00",
               "freshnessStatus": "fresh",
-              "ageMinutes": 36,
+              "ageMinutes": 70,
               "baseline31dMean": null,
               "ratioTo31dMean": null,
               "approvalStatus": "Provisional",
@@ -2143,13 +4922,278 @@
           },
           {
             "id": "current",
-            "value": null,
-            "score": null,
+            "value": 0.929,
+            "score": 100,
             "weight": 0.2,
-            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP"
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.929,
+              "speedMph": 1.069,
+              "towardDegreesTrue": 96.7,
+              "towardCardinal": "E",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": -0.534,
+                "direction": "weakening"
+              },
+              "currentStrength": {
+                "index": 31,
+                "category": "moderate",
+                "speedKnots": 0.929
+              },
+              "currentShear": {
+                "index": 73,
+                "category": "high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.8506,
+                "p90DirectionDifferenceDegrees": 9.3,
+                "speedRangeKnots": 1.018,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 2.2,
+                "category": "low",
+                "windDegreesFrom": 142,
+                "windTowardDegreesTrue": 322,
+                "currentTowardDegreesTrue": 96.7,
+                "angularDifferenceDegrees": 134.7,
+                "relationship": "crossing"
+              },
+              "eastCell": {
+                "value": 0.47482797503471375,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              },
+              "northCell": {
+                "value": -0.055648475885391235,
+                "lat": 38.05671310424805,
+                "lon": -122.22621154785156,
+                "distanceKm": 0.453,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 79800
+                }
+              }
+            }
           }
         ],
-        "bestCurrentWindows": [],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-19T02:00:00+00:00",
+            "hoursAhead": 23.6,
+            "speedKnots": 0.716,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 74,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T02:00:00+00:00",
+            "hoursAhead": -0.4,
+            "speedKnots": 0.929,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          },
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.305,
+            "towardDegreesTrue": 96.7,
+            "towardCardinal": "E",
+            "currentFit": 100,
+            "shearIndex": 73,
+            "shearCategory": "high"
+          }
+        ],
+        "activeCaveats": [
+          "USGS discharge is provisional and subject to revision."
+        ],
+        "legalGate": "Always verify current CDFW season, possession, report-card and emergency rules before presenting a fish-now recommendation."
+      },
+      {
+        "spotId": "point-pinole",
+        "spotName": "Point Pinole Regional Shoreline",
+        "siteFit": 48,
+        "conditionFit": 62.4,
+        "dataConfidence": 84.5,
+        "recommendationScore": 53.8,
+        "availableFactorWeight": 0.85,
+        "totalFactorWeight": 1,
+        "factors": [
+          {
+            "id": "tide",
+            "value": "falling",
+            "score": 28.2,
+            "weight": 0.25,
+            "source": "NOAA CO-OPS tide predictions",
+            "details": {
+              "trend": "falling",
+              "nextTurnType": "low",
+              "nextTurnAt": "2026-12-17 23:35",
+              "minutesToTurn": 310,
+              "phaseFraction": 0.091
+            }
+          },
+          {
+            "id": "temperature",
+            "value": 57.9,
+            "score": 100,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed water temperature",
+            "unit": "degF"
+          },
+          {
+            "id": "salinity",
+            "value": null,
+            "score": null,
+            "weight": 0.15,
+            "source": "NOAA CO-OPS observed salinity",
+            "unit": "PSU"
+          },
+          {
+            "id": "wind",
+            "value": 2.53,
+            "score": 100,
+            "weight": 0.1,
+            "source": "NOAA CO-OPS observed wind",
+            "unit": "mph"
+          },
+          {
+            "id": "freshwater",
+            "value": null,
+            "score": 70,
+            "weight": 0.15,
+            "source": "USGS discharge IV compared with DV baseline",
+            "details": {
+              "stationId": "USGS-11447650",
+              "value": 11200,
+              "unit": "ft^3/s",
+              "observedAt": "2026-12-18T01:15:00+00:00",
+              "freshnessStatus": "fresh",
+              "ageMinutes": 70,
+              "baseline31dMean": null,
+              "ratioTo31dMean": null,
+              "approvalStatus": "Provisional",
+              "qualifier": null
+            }
+          },
+          {
+            "id": "current",
+            "value": 0.181,
+            "score": 52.4,
+            "weight": 0.2,
+            "source": "NOAA SFBOFS surface current via THREDDS/OPeNDAP",
+            "unit": "knots",
+            "details": {
+              "speedKnots": 0.181,
+              "speedMph": 0.208,
+              "towardDegreesTrue": 138,
+              "towardCardinal": "SE",
+              "directionReference": "true-north",
+              "validTime": "2026-12-18T02:00:00+00:00",
+              "modelCycle": "2026-12-17T21:00:00+00:00",
+              "trend": {
+                "comparisonValidTime": "2026-12-18T08:00:00+00:00",
+                "deltaKnots": 0.043,
+                "direction": "steady"
+              },
+              "currentStrength": {
+                "index": 6,
+                "category": "light",
+                "speedKnots": 0.181
+              },
+              "currentShear": {
+                "index": 93,
+                "category": "very-high",
+                "radiusKm": 1.5,
+                "sampleCount": 32,
+                "p90VelocityGradientMpsPerKm": 0.2681,
+                "p90DirectionDifferenceDegrees": 155.9,
+                "speedRangeKnots": 0.201,
+                "interpretation": "Model-scale current-shear/seam potential; not proof of a visible micro-scale shoreline seam."
+              },
+              "windCurrentInteraction": {
+                "difficultyIndex": 0.1,
+                "category": "low",
+                "windDegreesFrom": 306,
+                "windTowardDegreesTrue": 126,
+                "currentTowardDegreesTrue": 138,
+                "angularDifferenceDegrees": 12,
+                "relationship": "following"
+              },
+              "eastCell": {
+                "value": 0.06233178824186325,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              },
+              "northCell": {
+                "value": -0.06921903043985367,
+                "lat": 38.0071907043457,
+                "lon": -122.35026550292969,
+                "distanceKm": 0.829,
+                "latVariable": "latc",
+                "lonVariable": "lonc",
+                "indices": {
+                  "nele": 56010
+                }
+              }
+            }
+          }
+        ],
+        "bestCurrentWindows": [
+          {
+            "validTime": "2026-12-18T05:00:00+00:00",
+            "hoursAhead": 2.6,
+            "speedKnots": 0.316,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 100,
+            "shearIndex": 99,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T14:00:00+00:00",
+            "hoursAhead": 11.6,
+            "speedKnots": 0.279,
+            "towardDegreesTrue": 138,
+            "towardCardinal": "SE",
+            "currentFit": 91.6,
+            "shearIndex": 100,
+            "shearCategory": "very-high"
+          },
+          {
+            "validTime": "2026-12-18T08:00:00+00:00",
+            "hoursAhead": 5.6,
+            "speedKnots": 0.224,
+            "towardDegreesTrue": 318,
+            "towardCardinal": "NW",
+            "currentFit": 69.6,
+            "shearIndex": 75,
+            "shearCategory": "very-high"
+          }
+        ],
         "activeCaveats": [
           "USGS discharge is provisional and subject to revision."
         ],
