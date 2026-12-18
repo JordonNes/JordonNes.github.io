@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-12-17",
+  "verifiedOn": "2026-12-18",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -301,25 +301,11 @@ window.LJ_FIBA_FIXTURES={
       "track": "men",
       "competition": "FIBA Europe Cup",
       "date": "2026-12-23",
-      "publishedTime": "15:00",
+      "publishedTime": "13:00",
       "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
       "home": "LANL",
       "away": "SLB",
       "group": "G",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-23-FIBAEUROPECUP-NFT-LPBC",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-23",
-      "publishedTime": "15:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "NFT",
-      "away": "LPBC",
-      "group": "H",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -335,6 +321,34 @@ window.LJ_FIBA_FIXTURES={
       "away": "NBW",
       "group": "D",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2026-12-23-FIBAEUROPECUP-NFT-LPBC",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2026-12-23",
+      "publishedTime": "16:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "NFT",
+      "away": "LPBC",
+      "group": "H",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2026-12-23-BASKETBALLCHAMPIONSLEAGUE-HERZ-AJB",
+      "track": "men",
+      "competition": "Basketball Champions League",
+      "date": "2026-12-23",
+      "publishedTime": "16:45",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "HERZ",
+      "away": "AJB",
+      "group": "H",
+      "source": "https://www.championsleague.basketball/en",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
     },
@@ -376,20 +390,6 @@ window.LJ_FIBA_FIXTURES={
       "home": "AEK",
       "away": "IRA",
       "group": "E",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-23-FIBAEUROPECUP-OPAV-PROM",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-23",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "OPAV",
-      "away": "PROM",
-      "group": "A",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -437,20 +437,6 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
-      "id": "FIBA-2026-12-23-BASKETBALLCHAMPIONSLEAGUE-HERZ-AJB",
-      "track": "men",
-      "competition": "Basketball Champions League",
-      "date": "2026-12-23",
-      "publishedTime": "17:30",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "HERZ",
-      "away": "AJB",
-      "group": "H",
-      "source": "https://www.championsleague.basketball/en",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
       "id": "FIBA-2026-12-23-FIBAEUROPECUP-BEARS-DENI",
       "track": "men",
       "competition": "FIBA Europe Cup",
@@ -474,6 +460,34 @@ window.LJ_FIBA_FIXTURES={
       "home": "KLV",
       "away": "ELAN",
       "group": "F",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2026-12-23-FIBAEUROPECUP-OPAV-PROM",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2026-12-23",
+      "publishedTime": "17:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "OPAV",
+      "away": "PROM",
+      "group": "A",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2026-12-23-FIBAEUROPECUP-SPL-BAT",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2026-12-23",
+      "publishedTime": "17:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "SPL",
+      "away": "BAT",
+      "group": "A",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -530,20 +544,6 @@ window.LJ_FIBA_FIXTURES={
       "home": "KING",
       "away": "PARNU",
       "group": "D",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2026-12-23-FIBAEUROPECUP-SPL-BAT",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2026-12-23",
-      "publishedTime": "18:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "SPL",
-      "away": "BAT",
-      "group": "A",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
