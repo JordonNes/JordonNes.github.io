@@ -1,6 +1,6 @@
 {
   "schema_version": "LSI-PARLAYAPI-RETAIL-1",
-  "checked_at_utc": "2026-12-18T01:06:18.363666+00:00",
+  "checked_at_utc": "2026-12-20T01:28:11.187726+00:00",
   "provider": "ParlayAPI",
   "retail_sources": [
     "PrizePicks",
@@ -10,7 +10,7 @@
   "credit_cycle_started_at": "2026-11-25T14:58:39.516673+00:00",
   "league_last_success_utc": {
     "NFL": "2026-12-16T12:56:54.131576+00:00",
-    "NCAA_Football": "2026-11-16T10:23:01.516609+00:00",
+    "NCAA_Football": "2026-12-20T01:28:11.187726+00:00",
     "MLB": "2026-11-14T21:33:21.866773+00:00",
     "NHL": "2026-11-15T17:40:26.438325+00:00",
     "WNBA": "2026-12-18T01:06:18.363666+00:00",
@@ -25,37 +25,42 @@
     "max_sport_calls_per_run": 3
   },
   "status": "OK",
-  "credits_estimated_this_cycle": 9,
-  "provider_reported_remaining": 94,
+  "credits_estimated_this_cycle": 12,
+  "provider_reported_remaining": 31,
   "requested_leagues": [
     "NFL",
+    "NCAA_Football",
     "WNBA"
   ],
   "refreshed_leagues": [
-    "WNBA"
+    "NCAA_Football"
   ],
   "authoritative_complete_leagues": [
-    "WNBA"
+    "NCAA_Football"
   ],
   "diagnostics": {
-    "WNBA": {
+    "NCAA_Football": {
       "status": "OK",
-      "raw_rows": 0,
-      "normalized_side_offers": 0,
+      "raw_rows": 1007,
+      "normalized_side_offers": 802,
       "result_has_more": false,
       "result_truncated": false,
       "result_truncated_hint": null,
       "result_degraded": null,
-      "provider_reported_remaining": 94
+      "provider_reported_remaining": 31
     },
     "NFL": {
       "status": "SKIPPED_PROVIDER_CREDIT_RESERVE",
-      "reported_remaining": 94
+      "reported_remaining": 31
+    },
+    "WNBA": {
+      "status": "SKIPPED_PROVIDER_CREDIT_RESERVE",
+      "reported_remaining": 31
     }
   },
   "errors": {},
-  "raw_side_offers": 0,
-  "consolidated_exact_poms": 0,
-  "market_history_rows_added": 0,
+  "raw_side_offers": 802,
+  "consolidated_exact_poms": 739,
+  "market_history_rows_added": 802,
   "policy": "Exact retail POMs only. Provider projection classes are preserved. DFS normalized comparison prices never masquerade as native sportsbook odds."
 }
