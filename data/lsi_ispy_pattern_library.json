@@ -1,6 +1,6 @@
 {
   "schema_version": "LJ-ISPY-PATTERN-LIBRARY-2",
-  "generated_at_utc": "2026-12-23T20:23:38.447557+00:00",
+  "generated_at_utc": "2026-12-23T22:32:47.572665+00:00",
   "policy": "Validated recurring analog patterns persist independently of current sportsbook availability.",
   "patterns": [
     {
@@ -122,14 +122,14 @@
           "display": "14%"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-AE0B0CD639FADE45E5",
       "last_evidence": {
-        "observed_rate_pct": 83.72,
+        "observed_rate_pct": 71.45,
         "baseline_rate_pct": 39.06,
-        "lift_pp": 44.66,
-        "effective_sample_size": 24.66,
-        "mean_similarity_pct": 74.57,
+        "lift_pp": 32.39,
+        "effective_sample_size": 24.58,
+        "mean_similarity_pct": 74.21,
         "stability_score": 1.0
       },
       "max_lift_pp": 44.73,
@@ -150,6 +150,10 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "first_seen_utc": "2026-12-21T22:33:57.880807+00:00",
@@ -999,14 +1003,14 @@
           "display": "14%"
         }
       ],
-      "last_seen_utc": "2026-12-23T08:58:28.551368+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-60E587C3B5C509FB9A",
       "last_evidence": {
-        "observed_rate_pct": 61.11,
+        "observed_rate_pct": 57.68,
         "baseline_rate_pct": 36.13,
-        "lift_pp": 24.97,
-        "effective_sample_size": 24.61,
-        "mean_similarity_pct": 74.18,
+        "lift_pp": 21.55,
+        "effective_sample_size": 24.58,
+        "mean_similarity_pct": 74.21,
         "stability_score": 1.0
       },
       "max_lift_pp": 38.07,
@@ -3701,6 +3705,86 @@
       "times_observed": 1
     },
     {
+      "pattern_key": "8d462022beac99fc",
+      "league": "NFL",
+      "title": "PIT — finishes at least 10% above its entering passing-yard form",
+      "outcome": "finishes at least 10% above its entering passing-yard form",
+      "outcome_code": "PASS_SURGE",
+      "conditions": [
+        {
+          "feature": "focus_rushing_epa_l5",
+          "label": "rushing efficiency",
+          "direction": "low",
+          "value": -5.22624959269953,
+          "display": "-5.23"
+        },
+        {
+          "feature": "focus_passing_epa_l5",
+          "label": "passing efficiency",
+          "direction": "low",
+          "value": -2.685912059034712,
+          "display": "-2.69"
+        },
+        {
+          "feature": "opp_pass_allowed_l5",
+          "label": "opponent pass-defense allowance",
+          "direction": "high",
+          "value": 315.4,
+          "display": "315.40"
+        },
+        {
+          "feature": "focus_pass_allowed_l5",
+          "label": "pass-defense allowance",
+          "direction": "low",
+          "value": 180.8,
+          "display": "180.80"
+        },
+        {
+          "feature": "opp_pass_yards_l5",
+          "label": "opponent passing form",
+          "direction": "high",
+          "value": 296.4,
+          "display": "296.4 yds"
+        }
+      ],
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
+      "last_signal_id": "ISPY-43153DCB460F95599F",
+      "last_evidence": {
+        "observed_rate_pct": 69.53,
+        "baseline_rate_pct": 36.13,
+        "lift_pp": 33.4,
+        "effective_sample_size": 24.69,
+        "mean_similarity_pct": 71.19,
+        "stability_score": 1.0
+      },
+      "max_lift_pp": 33.4,
+      "max_abs_lift_pp": 33.4,
+      "observed_event_ids": [
+        "2026_16_CAR_PIT"
+      ],
+      "distinct_current_events": 1,
+      "provenance": [
+        {
+          "source": "NFLVERSE_SCHEDULES",
+          "detail": "scores, division, rest, roof, temperature, wind and market total"
+        },
+        {
+          "source": "NFLVERSE_TEAM_WEEKLY",
+          "detail": "offense and defensive activity measurements"
+        },
+        {
+          "source": "LSI_FUTURE_MARKET_BOARD",
+          "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
+        }
+      ],
+      "first_seen_utc": "2026-12-23T03:55:16.467120+00:00",
+      "times_observed": 1
+    },
+    {
       "pattern_key": "1a73671d6a296960",
       "league": "NFL",
       "title": "NYG — wins the game",
@@ -5991,14 +6075,14 @@
           "display": "180.80"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-B6B72B35AF455A0CC1",
       "last_evidence": {
-        "observed_rate_pct": 14.75,
+        "observed_rate_pct": 10.98,
         "baseline_rate_pct": 38.3,
-        "lift_pp": -23.54,
-        "effective_sample_size": 24.6,
-        "mean_similarity_pct": 70.49,
+        "lift_pp": -27.32,
+        "effective_sample_size": 24.64,
+        "mean_similarity_pct": 70.88,
         "stability_score": 1.0
       },
       "max_lift_pp": -23.4,
@@ -6019,6 +6103,10 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "first_seen_utc": "2026-12-21T22:33:57.880807+00:00",
@@ -6479,14 +6567,14 @@
           "display": "14%"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-F3A68B6DF8DF69B552",
       "last_evidence": {
-        "observed_rate_pct": 72.73,
+        "observed_rate_pct": 64.44,
         "baseline_rate_pct": 42.11,
-        "lift_pp": 30.62,
-        "effective_sample_size": 24.66,
-        "mean_similarity_pct": 74.57,
+        "lift_pp": 22.33,
+        "effective_sample_size": 24.58,
+        "mean_similarity_pct": 74.21,
         "stability_score": 1.0
       },
       "max_lift_pp": 30.69,
@@ -6507,85 +6595,13 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "first_seen_utc": "2026-12-22T02:02:25.546549+00:00",
-      "times_observed": 1
-    },
-    {
-      "pattern_key": "8d462022beac99fc",
-      "league": "NFL",
-      "title": "PIT — finishes at least 10% above its entering passing-yard form",
-      "outcome": "finishes at least 10% above its entering passing-yard form",
-      "outcome_code": "PASS_SURGE",
-      "conditions": [
-        {
-          "feature": "focus_rushing_epa_l5",
-          "label": "rushing efficiency",
-          "direction": "low",
-          "value": -5.22624959269953,
-          "display": "-5.23"
-        },
-        {
-          "feature": "focus_passing_epa_l5",
-          "label": "passing efficiency",
-          "direction": "low",
-          "value": -2.685912059034712,
-          "display": "-2.69"
-        },
-        {
-          "feature": "opp_pass_allowed_l5",
-          "label": "opponent pass-defense allowance",
-          "direction": "high",
-          "value": 315.4,
-          "display": "315.40"
-        },
-        {
-          "feature": "focus_pass_allowed_l5",
-          "label": "pass-defense allowance",
-          "direction": "low",
-          "value": 180.8,
-          "display": "180.80"
-        },
-        {
-          "feature": "opp_pass_yards_l5",
-          "label": "opponent passing form",
-          "direction": "high",
-          "value": 296.4,
-          "display": "296.4 yds"
-        }
-      ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
-      "last_signal_id": "ISPY-43153DCB460F95599F",
-      "last_evidence": {
-        "observed_rate_pct": 58.6,
-        "baseline_rate_pct": 36.13,
-        "lift_pp": 22.47,
-        "effective_sample_size": 24.65,
-        "mean_similarity_pct": 70.77,
-        "stability_score": 1.0
-      },
-      "max_lift_pp": 30.68,
-      "max_abs_lift_pp": 30.68,
-      "observed_event_ids": [
-        "2026_16_CAR_PIT"
-      ],
-      "distinct_current_events": 1,
-      "provenance": [
-        {
-          "source": "NFLVERSE_SCHEDULES",
-          "detail": "scores, division, rest, roof, temperature, wind and market total"
-        },
-        {
-          "source": "NFLVERSE_TEAM_WEEKLY",
-          "detail": "offense and defensive activity measurements"
-        },
-        {
-          "source": "LSI_FUTURE_MARKET_BOARD",
-          "detail": "current event and evaluated offered POMs"
-        }
-      ],
-      "first_seen_utc": "2026-12-23T03:55:16.467120+00:00",
       "times_observed": 1
     },
     {
@@ -8246,14 +8262,14 @@
           "display": "8.70"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-B24658C1C9C8069CFF",
       "last_evidence": {
-        "observed_rate_pct": 64.27,
+        "observed_rate_pct": 68.12,
         "baseline_rate_pct": 46.56,
-        "lift_pp": 17.71,
-        "effective_sample_size": 24.61,
-        "mean_similarity_pct": 73.28,
+        "lift_pp": 21.55,
+        "effective_sample_size": 24.63,
+        "mean_similarity_pct": 73.32,
         "stability_score": 1.0
       },
       "max_lift_pp": 30.1,
@@ -8274,6 +8290,10 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "first_seen_utc": "2026-12-20T23:44:33.748764+00:00",
@@ -10865,14 +10885,14 @@
           "display": "yes"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-5A1A675557B34996CD",
       "last_evidence": {
-        "observed_rate_pct": 30.96,
+        "observed_rate_pct": 30.88,
         "baseline_rate_pct": 41.09,
-        "lift_pp": -10.13,
-        "effective_sample_size": 24.75,
-        "mean_similarity_pct": 74.64,
+        "lift_pp": -10.21,
+        "effective_sample_size": 24.72,
+        "mean_similarity_pct": 74.96,
         "stability_score": 1.0
       },
       "max_lift_pp": -9.83,
@@ -10893,6 +10913,10 @@
         {
           "source": "LSI_FUTURE_MARKET_BOARD",
           "detail": "current event and evaluated offered POMs"
+        },
+        {
+          "source": "OPEN_METEO",
+          "detail": "current event-hour weather measurements"
         }
       ],
       "first_seen_utc": "2026-12-22T20:45:13.747134+00:00",
@@ -12090,7 +12114,7 @@
           "display": "21%"
         }
       ],
-      "last_seen_utc": "2026-12-23T20:23:38.447557+00:00",
+      "last_seen_utc": "2026-12-23T22:32:47.572665+00:00",
       "last_signal_id": "ISPY-1AB1BAA17A59C50B28",
       "last_evidence": {
         "observed_rate_pct": 64.48,
