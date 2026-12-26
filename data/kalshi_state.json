@@ -1,14 +1,14 @@
 {
   "schema_version": "LSI-KALSHI-STATE-1",
-  "checked_at_utc": "2026-12-26T01:35:17.926273+00:00",
+  "checked_at_utc": "2026-12-26T23:08:27.794420+00:00",
   "status": "OK",
-  "raw_market_count": 4129,
-  "normalized_props": 106,
-  "history_rows_added": 106,
+  "raw_market_count": 4734,
+  "normalized_props": 891,
+  "history_rows_added": 891,
   "skip_reasons": {
     "ambiguous_matchup": 65,
-    "ambiguous_participant_threshold": 567,
-    "ok": 106,
+    "ambiguous_participant_threshold": 387,
+    "ok": 891,
     "unknown_sport": 3203,
     "unsupported_market": 188
   },
@@ -136,32 +136,40 @@
       "KXNBAPTS"
     ],
     "series_errors": {
+      "KXNCAAFTOTALFG": "HTTP Error 429: Too Many Requests",
+      "KXNFLWEEKMOSTRSHYDS": "HTTP Error 429: Too Many Requests",
+      "KXWTAACES": "HTTP Error 429: Too Many Requests",
       "KXWNBAREB": "HTTP Error 429: Too Many Requests",
       "KXUFCOCCUR": "HTTP Error 429: Too Many Requests",
       "KXNBAREB": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBTEAMMOSTPTS": "HTTP Error 429: Too Many Requests",
       "KXNCAAFTOTAL": "HTTP Error 429: Too Many Requests",
-      "KXNFLWEEKMOSTRECYDS": "HTTP Error 429: Too Many Requests",
+      "KXNHLTOTAL": "HTTP Error 429: Too Many Requests",
       "KXATPACES": "HTTP Error 429: Too Many Requests",
-      "KXMLBTB": "HTTP Error 429: Too Many Requests",
+      "KXWNBAPTS": "HTTP Error 429: Too Many Requests",
       "KXNBAAST": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBRACE": "HTTP Error 429: Too Many Requests",
       "KXNCAAFTEAMTOTAL": "HTTP Error 429: Too Many Requests",
       "KXNFLWEEKMOSTPASSYDS": "HTTP Error 429: Too Many Requests",
-      "KXNHLTEAMTOTAL": "HTTP Error 429: Too Many Requests",
+      "KXWNBAH2HPTS": "HTTP Error 429: Too Many Requests",
       "KXMLBSERIESHR": "HTTP Error 429: Too Many Requests",
-      "KXNBAWHATTEND": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBFIRST50": "HTTP Error 429: Too Many Requests",
       "KXNCAAFTEAMTO": "HTTP Error 429: Too Many Requests",
       "KXNFLTOTAL": "HTTP Error 429: Too Many Requests",
       "KXNHLSERIESTOTALGOALS": "HTTP Error 429: Too Many Requests",
-      "KXMLBSEASONHR": "HTTP Error 429: Too Many Requests",
+      "KXWNBAAST": "HTTP Error 429: Too Many Requests",
       "KXNBATOTALPRECISE": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBFIRST3PT": "HTTP Error 429: Too Many Requests",
       "KXNCAAFTEAMRSHYDS": "HTTP Error 429: Too Many Requests",
       "KXNFLTEAMTOTAL": "HTTP Error 429: Too Many Requests",
-      "KXWNBA40PTS": "HTTP Error 429: Too Many Requests",
+      "KXNHLSERIESTOTALGOAL": "HTTP Error 429: Too Many Requests",
       "KXMLBSB": "HTTP Error 429: Too Many Requests",
       "KXNBASUMMERPTS": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBFIRST25": "HTTP Error 429: Too Many Requests",
       "KXNCAAFTEAMRSHATT": "HTTP Error 429: Too Many Requests",
       "KXNFLTEAMTO": "HTTP Error 429: Too Many Requests",
-      "KXWNBA3PTROUND": "HTTP Error 429: Too Many Requests"
+      "KXNHLSEASONPTS": "HTTP Error 429: Too Many Requests",
+      "KXMLBRBI": "HTTP Error 429: Too Many Requests"
     }
   },
   "targeted_series_diagnostics": {
@@ -241,12 +249,26 @@
       "skip_samples": {}
     },
     "KXNBAPTS": {
-      "raw": 106,
-      "normalized": 106,
+      "raw": 326,
+      "normalized": 322,
       "skip_reasons": {
-        "ok": 106
+        "ambiguous_participant_threshold": 4,
+        "ok": 322
       },
-      "skip_samples": {}
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNBAPTS-26DEC26INDUTA-UTAABAILEY19-10",
+          "event_ticker": "KXNBAPTS-26DEC26INDUTA",
+          "event_title": "Indiana vs Utah: Points",
+          "title": "Ace Bailey: 10+ points",
+          "subtitle": null,
+          "yes_sub_title": "Ace Bailey: 10+",
+          "primary_participant_key": "basketball_player",
+          "floor_strike": 9.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-27T01:00:00Z"
+        }
+      }
     },
     "KXNBAREB": {
       "raw": 0,
@@ -267,10 +289,25 @@
       "skip_samples": {}
     },
     "KXNBAWHATTEND": {
-      "raw": 0,
+      "raw": 1,
       "normalized": 0,
-      "skip_reasons": {},
-      "skip_samples": {}
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 1
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNBAWHATTEND-26NYK-Y",
+          "event_ticker": "KXNBAWHATTEND-26NYK",
+          "event_title": "Will the New York Pro Basketball team visit the White House?",
+          "title": "Will the New York Pro Basketball team visit the White House before Dec 31, 2026?",
+          "subtitle": null,
+          "yes_sub_title": "New York Pro Basketball team to visit the White House",
+          "primary_participant_key": null,
+          "floor_strike": null,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-31T15:00:00Z"
+        }
+      }
     },
     "KXNCAAFTEAMRSHATT": {
       "raw": 0,
@@ -339,23 +376,23 @@
       "skip_samples": {}
     },
     "KXNCAAMBTOTAL": {
-      "raw": 38,
+      "raw": 128,
       "normalized": 0,
       "skip_reasons": {
-        "ambiguous_participant_threshold": 38
+        "ambiguous_participant_threshold": 128
       },
       "skip_samples": {
         "ambiguous_participant_threshold": {
-          "ticker": "KXNCAAMBTOTAL-26DEC29UVACLEM-116",
-          "event_ticker": "KXNCAAMBTOTAL-26DEC29UVACLEM",
-          "event_title": "Virginia vs Clemson: Point Total",
-          "title": "Full Game: Over 115.5 points scored",
+          "ticker": "KXNCAAMBTOTAL-26DEC28CAMPMSST-133",
+          "event_ticker": "KXNCAAMBTOTAL-26DEC28CAMPMSST",
+          "event_title": "Campbell vs Mississippi St.: Point Total",
+          "title": "Full Game: Over 132.5 points scored",
           "subtitle": null,
-          "yes_sub_title": "Over 115.5 points",
+          "yes_sub_title": "Over 132.5 points",
           "primary_participant_key": null,
-          "floor_strike": 115.5,
+          "floor_strike": 132.5,
           "functional_strike": null,
-          "occurrence_datetime": "2026-12-29T20:00:00Z"
+          "occurrence_datetime": "2026-12-29T03:30:00Z"
         }
       }
     },
@@ -384,25 +421,19 @@
       "skip_samples": {}
     },
     "KXNFLWEEKMOSTRECYDS": {
-      "raw": 0,
-      "normalized": 0,
-      "skip_reasons": {},
-      "skip_samples": {}
-    },
-    "KXNFLWEEKMOSTRSHYDS": {
-      "raw": 27,
+      "raw": 53,
       "normalized": 0,
       "skip_reasons": {
-        "ambiguous_participant_threshold": 27
+        "ambiguous_participant_threshold": 53
       },
       "skip_samples": {
         "ambiguous_participant_threshold": {
-          "ticker": "KXNFLWEEKMOSTRSHYDS-26W16-HOUWMARKS4",
-          "event_ticker": "KXNFLWEEKMOSTRSHYDS-26W16",
-          "event_title": "Pro Football Week 16: Most Rushing Yards",
-          "title": "Woody Marks: most rushing yards in Pro Football Week 16",
+          "ticker": "KXNFLWEEKMOSTRECYDS-26W16-HOUNCOLLINS12",
+          "event_ticker": "KXNFLWEEKMOSTRECYDS-26W16",
+          "event_title": "Pro Football Week 16: Most Receiving Yards",
+          "title": "Nico Collins: most receiving yards in Pro Football Week 16",
           "subtitle": null,
-          "yes_sub_title": "Woody Marks",
+          "yes_sub_title": "Nico Collins",
           "primary_participant_key": "football_player",
           "floor_strike": null,
           "functional_strike": null,
@@ -410,32 +441,25 @@
         }
       }
     },
-    "KXNHLPTS": {
+    "KXNFLWEEKMOSTRSHYDS": {
       "raw": 0,
       "normalized": 0,
       "skip_reasons": {},
       "skip_samples": {}
     },
-    "KXNHLSEASONPTS": {
-      "raw": 320,
-      "normalized": 0,
+    "KXNHLPTS": {
+      "raw": 569,
+      "normalized": 569,
       "skip_reasons": {
-        "ambiguous_participant_threshold": 320
+        "ok": 569
       },
-      "skip_samples": {
-        "ambiguous_participant_threshold": {
-          "ticker": "KXNHLSEASONPTS-27ANA-70",
-          "event_ticker": "KXNHLSEASONPTS-27ANA",
-          "event_title": "NHL: ANA Ducks Total Points",
-          "title": "Will the ANA Ducks NHL team earn at least 70 points in the 2026-27 regular season?",
-          "subtitle": null,
-          "yes_sub_title": "70+ points",
-          "primary_participant_key": null,
-          "floor_strike": 70,
-          "functional_strike": null,
-          "occurrence_datetime": "2027-04-18T14:00:00Z"
-        }
-      }
+      "skip_samples": {}
+    },
+    "KXNHLSEASONPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
     },
     "KXNHLSERIESTOTALGOAL": {
       "raw": 0,
@@ -450,31 +474,31 @@
       "skip_samples": {}
     },
     "KXNHLTEAMTOTAL": {
-      "raw": 0,
-      "normalized": 0,
-      "skip_reasons": {},
-      "skip_samples": {}
-    },
-    "KXNHLTOTAL": {
-      "raw": 171,
+      "raw": 190,
       "normalized": 0,
       "skip_reasons": {
-        "ambiguous_participant_threshold": 171
+        "ambiguous_participant_threshold": 190
       },
       "skip_samples": {
         "ambiguous_participant_threshold": {
-          "ticker": "KXNHLTOTAL-26DEC26TBFLA-2",
-          "event_ticker": "KXNHLTOTAL-26DEC26TBFLA",
-          "event_title": "Tampa Bay vs Florida: Total Goals",
-          "title": "Full Game: Over 1.5 goals scored",
+          "ticker": "KXNHLTEAMTOTAL-26DEC26TBFLA-FLA2",
+          "event_ticker": "KXNHLTEAMTOTAL-26DEC26TBFLA",
+          "event_title": "Tampa Bay vs Florida: Team Total",
+          "title": "Florida over 1.5 goals scored",
           "subtitle": null,
-          "yes_sub_title": "Over 1.5 goals scored",
+          "yes_sub_title": "Florida over 1.5",
           "primary_participant_key": null,
           "floor_strike": 1.5,
           "functional_strike": null,
           "occurrence_datetime": "2026-12-27T02:00:00Z"
         }
       }
+    },
+    "KXNHLTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
     },
     "KXUFCOCCUR": {
       "raw": 0,
@@ -532,7 +556,8 @@
     }
   },
   "leagues": {
-    "NBA": 106
+    "NBA": 322,
+    "NHL": 569
   },
   "policy": "Externally offered exact Kalshi contracts only; prices are economic/market evidence and never LJPC."
 }
