@@ -1,15 +1,16 @@
 {
   "schema_version": "LSI-KALSHI-STATE-1",
-  "checked_at_utc": "2026-12-27T17:42:13.353024+00:00",
+  "checked_at_utc": "2026-12-28T10:41:08.839430+00:00",
   "status": "OK",
-  "raw_market_count": 3463,
-  "normalized_props": 0,
-  "history_rows_added": 0,
+  "raw_market_count": 8348,
+  "normalized_props": 378,
+  "history_rows_added": 378,
   "skip_reasons": {
     "ambiguous_matchup": 65,
-    "ambiguous_participant_threshold": 11,
+    "ambiguous_participant_threshold": 4512,
+    "ok": 378,
     "unknown_sport": 3205,
-    "unsupported_market": 182
+    "unsupported_market": 188
   },
   "skip_samples": {
     "unknown_sport": {
@@ -66,12 +67,518 @@
     }
   },
   "targeted_series": {
-    "selected": [],
-    "by_league": {},
-    "forced": [],
-    "error": "HTTP Error 429: Too Many Requests"
+    "selected": [
+      "KXBOXINGOCCUR",
+      "KXMLBWALKOFFS",
+      "KXUFCWHITEHOUSE",
+      "KXNBAPTS",
+      "KXNCAAMBTOTAL",
+      "KXNCAAFTOTALFG",
+      "KXNFLWEEKMOSTRSHYDS",
+      "KXNHLPTS",
+      "KXWTAACES",
+      "KXWNBAREB",
+      "KXMLBTOTAL",
+      "KXUFCOCCUR",
+      "KXNBAREB",
+      "KXNCAAMBTEAMMOSTPTS",
+      "KXNCAAFTOTAL",
+      "KXNFLWEEKMOSTRECYDS",
+      "KXNHLTOTAL",
+      "KXATPACES",
+      "KXWNBAPTS",
+      "KXMLBTB",
+      "KXNBAAST",
+      "KXNCAAMBRACE",
+      "KXNCAAFTEAMTOTAL",
+      "KXNFLWEEKMOSTPASSYDS",
+      "KXNHLTEAMTOTAL",
+      "KXWNBAH2HPTS",
+      "KXMLBSERIESHR",
+      "KXNBAWHATTEND",
+      "KXNCAAMBFIRST50",
+      "KXNCAAFTEAMTO",
+      "KXNFLTOTAL",
+      "KXNHLSERIESTOTALGOALS",
+      "KXWNBAAST",
+      "KXMLBSEASONHR",
+      "KXNBATOTALPRECISE",
+      "KXNCAAMBFIRST3PT",
+      "KXNCAAFTEAMRSHYDS",
+      "KXNFLTEAMTOTAL",
+      "KXNHLSERIESTOTALGOAL",
+      "KXWNBA40PTS",
+      "KXMLBSB",
+      "KXNBASUMMERPTS",
+      "KXNCAAMBFIRST25",
+      "KXNCAAFTEAMRSHATT",
+      "KXNFLTEAMTO",
+      "KXNHLSEASONPTS",
+      "KXWNBA3PTROUND",
+      "KXMLBRBI"
+    ],
+    "by_league": {
+      "Boxing": 1,
+      "MLB": 7,
+      "MMA": 2,
+      "NBA": 6,
+      "NCAA_Basketball": 6,
+      "NCAA_Football": 6,
+      "NFL": 6,
+      "NHL": 6,
+      "Tennis": 2,
+      "WNBA": 6
+    },
+    "forced": [
+      "KXNHLPTS",
+      "KXNBAAST",
+      "KXNBAREB",
+      "KXNBAPTS"
+    ],
+    "series_errors": {
+      "KXNBAREB": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBTEAMMOSTPTS": "HTTP Error 429: Too Many Requests",
+      "KXNHLTOTAL": "HTTP Error 429: Too Many Requests",
+      "KXWNBAPTS": "HTTP Error 429: Too Many Requests",
+      "KXMLBTB": "HTTP Error 429: Too Many Requests",
+      "KXNCAAFTEAMTOTAL": "HTTP Error 429: Too Many Requests",
+      "KXNFLWEEKMOSTPASSYDS": "HTTP Error 429: Too Many Requests",
+      "KXMLBSERIESHR": "HTTP Error 429: Too Many Requests",
+      "KXNBAWHATTEND": "HTTP Error 429: Too Many Requests",
+      "KXNCAAFTEAMTO": "HTTP Error 429: Too Many Requests",
+      "KXNFLTOTAL": "HTTP Error 429: Too Many Requests",
+      "KXWNBAAST": "HTTP Error 429: Too Many Requests",
+      "KXMLBSEASONHR": "HTTP Error 429: Too Many Requests",
+      "KXNFLTEAMTOTAL": "HTTP Error 429: Too Many Requests",
+      "KXWNBA40PTS": "HTTP Error 429: Too Many Requests",
+      "KXMLBSB": "HTTP Error 429: Too Many Requests",
+      "KXNCAAMBFIRST25": "HTTP Error 429: Too Many Requests",
+      "KXNCAAFTEAMRSHATT": "HTTP Error 429: Too Many Requests",
+      "KXNHLSEASONPTS": "HTTP Error 429: Too Many Requests",
+      "KXWNBA3PTROUND": "HTTP Error 429: Too Many Requests"
+    }
   },
-  "targeted_series_diagnostics": {},
-  "leagues": {},
+  "targeted_series_diagnostics": {
+    "KXATPACES": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXBOXINGOCCUR": {
+      "raw": 6,
+      "normalized": 0,
+      "skip_reasons": {
+        "unsupported_market": 6
+      },
+      "skip_samples": {
+        "unsupported_market": {
+          "ticker": "KXBOXINGOCCUR-FMRG27-01MAR27",
+          "event_ticker": "KXBOXINGOCCUR-FMRG27",
+          "event_title": "Floyd Mayweather Jr. vs Ryan Garcia: Fight To Occur",
+          "title": "Floyd Mayweather Jr. vs Ryan Garcia: Fight before Mar 1, 2027?",
+          "subtitle": "By Mar 1, 2027",
+          "yes_sub_title": "Before Mar 1, 2027",
+          "primary_participant_key": null,
+          "floor_strike": null,
+          "functional_strike": null,
+          "occurrence_datetime": "2027-03-02T05:00:00Z"
+        }
+      }
+    },
+    "KXMLBRBI": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBSB": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBSEASONHR": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBSERIESHR": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBTB": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXMLBWALKOFFS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNBAAST": {
+      "raw": 144,
+      "normalized": 144,
+      "skip_reasons": {
+        "ok": 144
+      },
+      "skip_samples": {}
+    },
+    "KXNBAPTS": {
+      "raw": 180,
+      "normalized": 180,
+      "skip_reasons": {
+        "ok": 180
+      },
+      "skip_samples": {}
+    },
+    "KXNBAREB": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNBASUMMERPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNBATOTALPRECISE": {
+      "raw": 3406,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 3406
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNBATOTALPRECISE-26DEC28NOPTOR-100",
+          "event_ticker": "KXNBATOTALPRECISE-26DEC28NOPTOR",
+          "event_title": "New Orleans vs Toronto: Total Points",
+          "title": "Full Game: Over 99.5 points scored",
+          "subtitle": null,
+          "yes_sub_title": "Over 99.5 points",
+          "primary_participant_key": null,
+          "floor_strike": 99.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-29T03:30:00Z"
+        }
+      }
+    },
+    "KXNBAWHATTEND": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAFTEAMRSHATT": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAFTEAMRSHYDS": {
+      "raw": 56,
+      "normalized": 14,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 42,
+        "ok": 14
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNCAAFTEAMRSHYDS-26DEC28ARMYVT-ARMY100",
+          "event_ticker": "KXNCAAFTEAMRSHYDS-26DEC28ARMYVT",
+          "event_title": "Army vs Virginia Tech: Team Rushing Yards",
+          "title": "Army: 100+ rushing yards",
+          "subtitle": null,
+          "yes_sub_title": "Army: 100+",
+          "primary_participant_key": null,
+          "floor_strike": 99.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-28T22:00:00Z"
+        }
+      }
+    },
+    "KXNCAAFTEAMTO": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAFTEAMTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAFTOTAL": {
+      "raw": 361,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 361
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-30",
+          "event_ticker": "KXNCAAFTOTAL-26DEC28ARMYVT",
+          "event_title": "Army vs Virginia Tech: Total Points",
+          "title": "Full Game: Over 29.5 points scored",
+          "subtitle": null,
+          "yes_sub_title": "Over 29.5 points",
+          "primary_participant_key": null,
+          "floor_strike": 29.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-28T22:00:00Z"
+        }
+      }
+    },
+    "KXNCAAFTOTALFG": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBFIRST25": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBFIRST3PT": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBFIRST50": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBRACE": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBTEAMMOSTPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNCAAMBTOTAL": {
+      "raw": 432,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 432
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX-129",
+          "event_ticker": "KXNCAAMBTOTAL-26DEC28CAIRDREX",
+          "event_title": "Cairn vs Drexel: Point Total",
+          "title": "Full Game: Over 128.5 points scored",
+          "subtitle": null,
+          "yes_sub_title": "Over 128.5 points",
+          "primary_participant_key": null,
+          "floor_strike": 128.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-28T20:00:00Z"
+        }
+      }
+    },
+    "KXNFLTEAMTO": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNFLTEAMTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNFLTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNFLWEEKMOSTPASSYDS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNFLWEEKMOSTRECYDS": {
+      "raw": 53,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 53
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNFLWEEKMOSTRECYDS-26W16-HOUNCOLLINS12",
+          "event_ticker": "KXNFLWEEKMOSTRECYDS-26W16",
+          "event_title": "Pro Football Week 16: Most Receiving Yards",
+          "title": "Nico Collins: most receiving yards in Pro Football Week 16",
+          "subtitle": null,
+          "yes_sub_title": "Nico Collins",
+          "primary_participant_key": "football_player",
+          "floor_strike": null,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-29T01:15:00Z"
+        }
+      }
+    },
+    "KXNFLWEEKMOSTRSHYDS": {
+      "raw": 27,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 27
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNFLWEEKMOSTRSHYDS-26W16-HOUWMARKS4",
+          "event_ticker": "KXNFLWEEKMOSTRSHYDS-26W16",
+          "event_title": "Pro Football Week 16: Most Rushing Yards",
+          "title": "Woody Marks: most rushing yards in Pro Football Week 16",
+          "subtitle": null,
+          "yes_sub_title": "Woody Marks",
+          "primary_participant_key": "football_player",
+          "floor_strike": null,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-29T01:15:00Z"
+        }
+      }
+    },
+    "KXNHLPTS": {
+      "raw": 40,
+      "normalized": 40,
+      "skip_reasons": {
+        "ok": 40
+      },
+      "skip_samples": {}
+    },
+    "KXNHLSEASONPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNHLSERIESTOTALGOAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNHLSERIESTOTALGOALS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXNHLTEAMTOTAL": {
+      "raw": 180,
+      "normalized": 0,
+      "skip_reasons": {
+        "ambiguous_participant_threshold": 180
+      },
+      "skip_samples": {
+        "ambiguous_participant_threshold": {
+          "ticker": "KXNHLTEAMTOTAL-26DEC28VGKMIN-MIN2",
+          "event_ticker": "KXNHLTEAMTOTAL-26DEC28VGKMIN",
+          "event_title": "Vegas vs Minnesota: Team Total",
+          "title": "Minnesota over 1.5 goals scored",
+          "subtitle": null,
+          "yes_sub_title": "Minnesota over 1.5",
+          "primary_participant_key": null,
+          "floor_strike": 1.5,
+          "functional_strike": null,
+          "occurrence_datetime": "2026-12-28T22:00:00Z"
+        }
+      }
+    },
+    "KXNHLTOTAL": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXUFCOCCUR": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXUFCWHITEHOUSE": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBA3PTROUND": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBA40PTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBAAST": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBAH2HPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBAPTS": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWNBAREB": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    },
+    "KXWTAACES": {
+      "raw": 0,
+      "normalized": 0,
+      "skip_reasons": {},
+      "skip_samples": {}
+    }
+  },
+  "leagues": {
+    "NBA": 324,
+    "NCAA_Football": 14,
+    "NHL": 40
+  },
   "policy": "Externally offered exact Kalshi contracts only; prices are economic/market evidence and never LJPC."
 }
