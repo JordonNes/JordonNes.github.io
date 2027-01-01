@@ -1,7 +1,7 @@
 /* Official FIBA fixture-only import. No generated betting lines or model predictions. */
 window.LJ_FIBA_FIXTURES={
   "schema": "FIBA-FIXTURE-SNAPSHOT-1",
-  "verifiedOn": "2026-12-31",
+  "verifiedOn": "2027-01-01",
   "publishedBy": "LJDP scheduled official FIBA calendar fetch",
   "warning": "Official scheduled matchups only; clocks use unspecified FIBA display zone. Source does not validate odds, live status, scores or LJPC.",
   "sources": [
@@ -55,7 +55,7 @@ window.LJ_FIBA_FIXTURES={
     {
       "competition": "FIBA Europe Cup",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "parsed_fixtures": 42,
+      "parsed_fixtures": 48,
       "status": "FIXTURES_VERIFIED"
     },
     {
@@ -339,6 +339,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-01-13-FIBAEUROPECUP-KRFZ-BEARS",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-13",
+      "publishedTime": "16:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KRFZ",
+      "away": "BEARS",
+      "group": "J",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-01-13-EUROLEAGUEWOMEN-FENER-USK",
       "track": "women",
       "competition": "EuroLeague Women",
@@ -376,6 +390,20 @@ window.LJ_FIBA_FIXTURES={
       "home": "DZIK",
       "away": "SLB",
       "group": "L",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-13-FIBAEUROPECUP-KING-BCO",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-13",
+      "publishedTime": "18:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KING",
+      "away": "BCO",
+      "group": "J",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -535,6 +563,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-01-20-FIBAEUROPECUP-RIGA-TRIER",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-20",
+      "publishedTime": "17:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "RIGA",
+      "away": "TRIER",
+      "group": "I",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-01-20-FIBAEUROPECUP-TREPC-SLB",
       "track": "men",
       "competition": "FIBA Europe Cup",
@@ -563,6 +605,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-01-20-FIBAEUROPECUP-KING-KRFZ",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-20",
+      "publishedTime": "18:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KING",
+      "away": "KRFZ",
+      "group": "J",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-01-20-EUROLEAGUEWOMEN-SCH-BLA",
       "track": "women",
       "competition": "EuroLeague Women",
@@ -587,20 +643,6 @@ window.LJ_FIBA_FIXTURES={
       "away": "FENER",
       "group": "F",
       "source": "https://www.fiba.basketball/en/events/euroleague-women-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2027-01-20-FIBAEUROPECUP-TRIER-RIGA",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2027-01-20",
-      "publishedTime": "19:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "TRIER",
-      "away": "RIGA",
-      "group": "I",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
     },
@@ -689,6 +731,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-01-27-FIBAEUROPECUP-KRFZ-BCO",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-27",
+      "publishedTime": "16:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KRFZ",
+      "away": "BCO",
+      "group": "J",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-01-27-EUROLEAGUEWOMEN-KIB-SCH",
       "track": "women",
       "competition": "EuroLeague Women",
@@ -712,6 +768,20 @@ window.LJ_FIBA_FIXTURES={
       "home": "DZIK",
       "away": "TREPC",
       "group": "L",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-01-27-FIBAEUROPECUP-KING-BEARS",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-01-27",
+      "publishedTime": "18:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KING",
+      "away": "BEARS",
+      "group": "J",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -829,6 +899,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-02-02-FIBAEUROPECUP-MYK-ELAN",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-02-02",
+      "publishedTime": "17:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "MYK",
+      "away": "ELAN",
+      "group": "K",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-02-02-EUROLEAGUEWOMEN-USK-FENER",
       "track": "women",
       "competition": "EuroLeague Women",
@@ -880,20 +964,6 @@ window.LJ_FIBA_FIXTURES={
       "home": "BCO",
       "away": "KING",
       "group": "J",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2027-02-03-FIBAEUROPECUP-MYK-ELAN",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2027-02-03",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "MYK",
-      "away": "ELAN",
-      "group": "K",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
@@ -983,6 +1053,20 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
+      "id": "FIBA-2027-02-09-FIBAEUROPECUP-MYK-GIR",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-02-09",
+      "publishedTime": "17:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "MYK",
+      "away": "GIR",
+      "group": "K",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
       "id": "FIBA-2027-02-09-FIBAEUROPECUP-WUE-KOL",
       "track": "men",
       "competition": "FIBA Europe Cup",
@@ -1035,6 +1119,20 @@ window.LJ_FIBA_FIXTURES={
       "away": "LUX",
       "group": "M",
       "source": "https://www.fiba.basketball/en/events/fiba-womens-eurobasket-2027-qualifiers",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-02-10-FIBAEUROPECUP-KRFZ-KING",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-02-10",
+      "publishedTime": "16:30",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "KRFZ",
+      "away": "KING",
+      "group": "J",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
     },
@@ -1137,34 +1235,6 @@ window.LJ_FIBA_FIXTURES={
       "marketStatus": "NOT_VERIFIED"
     },
     {
-      "id": "FIBA-2027-02-10-FIBAEUROPECUP-MYK-GIR",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2027-02-10",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "MYK",
-      "away": "GIR",
-      "group": "K",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
-      "id": "FIBA-2027-02-10-FIBAEUROPECUP-RIGA-TRIER",
-      "track": "men",
-      "competition": "FIBA Europe Cup",
-      "date": "2027-02-10",
-      "publishedTime": "17:00",
-      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
-      "home": "RIGA",
-      "away": "TRIER",
-      "group": "I",
-      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
-      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
-      "marketStatus": "NOT_VERIFIED"
-    },
-    {
       "id": "FIBA-2027-02-10-2027WOMENSEUROBASKETQUALIFIERS-LAT-AUT",
       "track": "women",
       "competition": "2027 Women’s EuroBasket Qualifiers",
@@ -1230,6 +1300,20 @@ window.LJ_FIBA_FIXTURES={
       "home": "ELAN",
       "away": "EROK",
       "group": "K",
+      "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
+      "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
+      "marketStatus": "NOT_VERIFIED"
+    },
+    {
+      "id": "FIBA-2027-02-10-FIBAEUROPECUP-TRIER-RIGA",
+      "track": "men",
+      "competition": "FIBA Europe Cup",
+      "date": "2027-02-10",
+      "publishedTime": "19:00",
+      "timeZone": "FIBA_SITE_DISPLAY_NOT_INDEPENDENTLY_VERIFIED",
+      "home": "TRIER",
+      "away": "RIGA",
+      "group": "I",
       "source": "https://www.fiba.basketball/en/events/fiba-europe-cup-26-27",
       "evidence": "OFFICIAL_FIBA_FIXTURE_LIST",
       "marketStatus": "NOT_VERIFIED"
