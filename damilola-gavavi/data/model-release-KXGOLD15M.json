@@ -8,11 +8,11 @@
   "trading_enabled": false,
   "execution_verified": false,
   "net_profit_validated": false,
-  "source_rows": 795,
-  "strict_verified_rows": 795,
+  "source_rows": 810,
+  "strict_verified_rows": 810,
   "rejected_rows": 0,
   "rejection_counts": {},
-  "training_cutoff_utc": "2026-11-24T11:35:00.000Z",
+  "training_cutoff_utc": "2026-11-27T17:20:00.000Z",
   "training_tickers": [
     "KXGOLD15M-26OCT051645-45",
     "KXGOLD15M-26OCT051700-00",
@@ -708,45 +708,60 @@
     "KXGOLD15M-26NOV240545-45",
     "KXGOLD15M-26NOV240600-00",
     "KXGOLD15M-26NOV240615-15",
-    "KXGOLD15M-26NOV240630-30"
+    "KXGOLD15M-26NOV240630-30",
+    "KXGOLD15M-26NOV240645-45",
+    "KXGOLD15M-26NOV240700-00",
+    "KXGOLD15M-26NOV240715-15",
+    "KXGOLD15M-26NOV240730-30",
+    "KXGOLD15M-26NOV240745-45",
+    "KXGOLD15M-26NOV240800-00",
+    "KXGOLD15M-26NOV240815-15",
+    "KXGOLD15M-26NOV240830-30",
+    "KXGOLD15M-26NOV240845-45",
+    "KXGOLD15M-26NOV240900-00",
+    "KXGOLD15M-26NOV271115-15",
+    "KXGOLD15M-26NOV271130-30",
+    "KXGOLD15M-26NOV271145-45",
+    "KXGOLD15M-26NOV271200-00",
+    "KXGOLD15M-26NOV271215-15"
   ],
-  "training_rows": 695,
+  "training_rows": 710,
   "bins": [
     {
-      "n": 23,
+      "n": 24,
       "yes": 1
     },
     {
-      "n": 60,
+      "n": 61,
       "yes": 6
     },
     {
-      "n": 91,
+      "n": 92,
       "yes": 18
     },
     {
-      "n": 89,
-      "yes": 19
+      "n": 93,
+      "yes": 20
     },
     {
-      "n": 85,
-      "yes": 34
+      "n": 86,
+      "yes": 35
+    },
+    {
+      "n": 90,
+      "yes": 43
+    },
+    {
+      "n": 88,
+      "yes": 65
     },
     {
       "n": 87,
-      "yes": 40
-    },
-    {
-      "n": 86,
-      "yes": 64
-    },
-    {
-      "n": 86,
       "yes": 70
     },
     {
-      "n": 65,
-      "yes": 54
+      "n": 66,
+      "yes": 55
     },
     {
       "n": 23,
@@ -766,39 +781,39 @@
     "audit_version": 2,
     "holdout_training_frozen": true,
     "series_ticker": "KXGOLD15M",
-    "source_samples": 795,
-    "verified_settlement_timestamp_rows": 795,
+    "source_samples": 810,
+    "verified_settlement_timestamp_rows": 810,
     "label_availability_fully_verified": true,
-    "evaluable_forecasts": 735,
+    "evaluable_forecasts": 750,
     "earliest_asof_utc": "2026-10-05T20:35:00.000Z",
-    "latest_asof_utc": "2026-12-18T21:50:00.000Z",
+    "latest_asof_utc": "2026-12-31T21:50:00.000Z",
     "historical_source_observations_only": true,
-    "tuning_samples": 635,
+    "tuning_samples": 650,
     "holdout_samples": 100,
     "selected_model": "bucket",
     "tuning_brier": {
-      "market": 0.173878,
-      "bucket": 0.171956,
-      "shrink85": 0.178183
+      "market": 0.174234,
+      "bucket": 0.17294,
+      "shrink85": 0.178498
     },
     "holdout_brier": {
-      "market": 0.180986,
-      "bucket": 0.179736,
-      "shrink85": 0.183346
+      "market": 0.18823,
+      "bucket": 0.183673,
+      "shrink85": 0.18968
     },
-    "holdout_improvement_brier": 0.00125,
+    "holdout_improvement_brier": 0.004557,
     "improvement_95pct_block_interval": [
-      -0.00813,
-      0.013311
+      -0.002142,
+      0.013958
     ],
     "block_size": 8,
     "selection_policy": "model chosen on prior resolved tuning only; no selecting best test model; holdout never trains or selects",
     "warning": "Even a historical positive locked holdout is not sufficient for live signals: forward tests, fees, liquidity, regime consistency, and risk policy remain unverified."
   },
   "warning": "Historical gate only. No live probability may be advertised as validated; prospective performance and execution economics remain unverified.",
-  "source_dataset_sha256": "decd63e3d8e0c3a2cf721293146544e1eb65f17763a1b198119ee0fbbdaec5d6",
-  "frozen_training_sha256": "4e5628dd9ed6bc993e694014a1aa2e1563725e7b553257ce8523795103faa659",
+  "source_dataset_sha256": "e94bee6afe3c45eb5352e75f7673e1e12ee10d206805b12a947161a3a9aac435",
+  "frozen_training_sha256": "4185ae338970fd95f550c32e8fe80ff1eb50aa10c94a574aabacf1f09d78f568",
   "engine_sha256": "d54850cdfa02eb681e9fe61de93341c26e0cdda3ba0de17ccc8b370b0a1d2eb9",
-  "artifact_id": "damilola-calibration-r1-KXGOLD15M-f343b1ad1306f4cf61f3",
-  "built_at_utc": "2027-01-01T20:12:44.214Z"
+  "artifact_id": "damilola-calibration-r1-KXGOLD15M-64b9535463aac59e86ca",
+  "built_at_utc": "2027-01-02T01:26:08.356Z"
 }
